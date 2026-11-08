@@ -108,9 +108,15 @@ def _anthropic_client(who: str) -> Any:
     except ImportError:
         raise ValueError(f'The {who} needs the Anthropic SDK: pip install "trialmark[anthropic]"') from None
     try:
-        return anthropic.Anthropic()
+        client = anthropic.Anthropic()
     except Exception as e:  # the SDK's error when no credentials are found
         raise ValueError(f"The {who} could not create an Anthropic client: {e} Set ANTHROPIC_API_KEY.") from None
+    # Newer SDKs make a client without credentials and fail only on the first
+    # call, which let a run buy every answer and then score each one 0 because
+    # the judge could not sign in. Stop here instead, before any call.
+    if not (getattr(client, "api_key", None) or getattr(client, "auth_token", None)):
+        raise ValueError(f"The {who} found no Anthropic credentials. Set ANTHROPIC_API_KEY.")
+    return client
 
 
 def _openai_client(who: str) -> Any:

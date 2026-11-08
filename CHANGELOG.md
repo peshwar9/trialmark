@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.2, 8 November 2026
+
+- A run whose Anthropic judge or runner has no credentials now stops before any call, with
+  "found no Anthropic credentials. Set ANTHROPIC_API_KEY." Newer Anthropic SDKs create a client
+  without credentials and fail only on the first call, so such a run paid for every answer and
+  then scored each one 0. No change to formats.
+
 ## 0.5.1, 6 November 2026
 
 - Documentation only, so the package page shows the current README: a Documentation section

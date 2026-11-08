@@ -152,6 +152,15 @@ def test_judge_needs_a_model():
         make_scorer("judge", {"client": FakeAnthropic()})
 
 
+def test_a_judge_without_credentials_stops_before_any_call(monkeypatch):
+    pytest.importorskip("anthropic")
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.delenv("ANTHROPIC_AUTH_TOKEN", raising=False)
+    judge = make_scorer("judge", {"model": "claude-opus-5-5"})
+    with pytest.raises(ValueError, match="no Anthropic credentials"):
+        judge.prepare()
+
+
 def test_a_full_trial_with_runner_and_judge():
     ts = parse_test_set({"name": "t", "version": "1", "cases": [
         {"id": "a", "input": "Q1", "reference": "R1", "tags": ["factual"]},
