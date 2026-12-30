@@ -26,10 +26,14 @@ def takeaway(summary: dict[str, Any]) -> str:
     finding = summary["headline"]["finding"]
     if summary["headline"]["fully_correct_runs"] == summary["headline"]["runs"] and summary["headline"]["runs"]:
         return "Every run agreed with the hand-checked list. Keep this same 20-run check when the model or prompt changes."
-    if "day-31" in finding or "O6" in finding:
+    if summary.get("failed_runs"):
+        return "Fix the failed calls first, then rerun. A failed call is scored as missing every obligation."
+    if "day-31" in finding:
         return "If runs disagree on when a hold may be released, send that point to a human reviewer before the task list is used."
-    if summary["recall"]["intermittent"] or summary["recall"]["never_found"]:
+    if summary["recall"]["intermittent"]:
         return "If an obligation appears in only some runs, do not rely on a single extraction; compare repeated runs and fill any gap by hand."
+    if summary["recall"]["never_found"]:
+        return "If an obligation is missing from every run, check the saved answers before treating the task list as complete."
     if summary["hallucinations"]["rate"]:
         return "If a run adds a requirement that is not in the circular, reject that item before it becomes a task."
     return "Compare repeated runs with the hand-checked list before treating the extracted tasks as complete."
@@ -55,6 +59,10 @@ def render_markdown(
         "",
         f"**First run: {h['first_run_found']}/8 obligations. Fully correct across repeated tests: {h['fully_correct_runs']}/{runs} runs.** {h['finding']}",
         "",
+    ]
+    if summary.get("failed_runs"):
+        lines += [f"Failed calls: {len(summary['failed_runs'])} of {runs}. A failed call is scored as missing every obligation.", ""]
+    lines += [
         "## Four checks across the runs",
         "",
         "| Recall consistency | Deadline exact match | Owner assignment drift | Hallucinated clause rate |",
@@ -226,6 +234,7 @@ def render_html(
   <h1>{escape(md_title)}</h1>
   <p class="sub">RBI/2026-27/311, issued November 27, 2026 · Independent mock test using Trialmark · {escape(str(meta.get("mode_label", "")))}</p>
   <p class="headline"><strong>First run: {h["first_run_found"]}/8 obligations. Fully correct across repeated tests: {h["fully_correct_runs"]}/{runs} runs.</strong> {escape(h["finding"])}</p>
+  {f'<p>Failed calls: {len(summary["failed_runs"])} of {runs}. A failed call is scored as missing every obligation.</p>' if summary.get("failed_runs") else ""}
   <div class="metrics">{box_html}</div>
   <p>Changed conditions, deadlines or mandatory status, counted separately: {hall["altered_conditions"]}.</p>
   <table class="grid">

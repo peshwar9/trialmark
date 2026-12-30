@@ -169,7 +169,7 @@ def plan_text(args, provider: str, model: str) -> str:
 
 def run_bank(args, provider: str, model: str, mock: bool):
     runner = ExtractionRunner(mock=mock, provider=provider, temperature=args.temperature)
-    settings = {"temperature": args.temperature, "max_tokens": 8000, "expected_output_tokens": 2000}
+    settings = {"temperature": args.temperature, "max_tokens": 32000, "expected_output_tokens": 4000}
     return run_trial(
         bank_test_set(),
         PASS_MARK,
@@ -189,7 +189,7 @@ def run_bank(args, provider: str, model: str, mock: bool):
 
 def run_control(args, provider: str, model: str, mock: bool):
     runner = ExtractionRunner(mock=mock, provider=provider, temperature=args.temperature)
-    settings = {"temperature": args.temperature, "max_tokens": 2000, "expected_output_tokens": 400}
+    settings = {"temperature": args.temperature, "max_tokens": 8000, "expected_output_tokens": 800}
     return run_trial(
         control_test_set(),
         PassMark(metric="fully_correct", choose="best"),
@@ -204,7 +204,7 @@ def run_control(args, provider: str, model: str, mock: bool):
 
 def run_checker(args, provider: str, model: str, mock: bool, bank_record):
     runner = CheckerRunner(mock=mock, provider=provider, temperature=args.temperature)
-    settings = {"temperature": args.temperature, "max_tokens": 8000, "expected_output_tokens": 2000}
+    settings = {"temperature": args.temperature, "max_tokens": 32000, "expected_output_tokens": 4000}
     return run_trial(
         checker_test_set(bank_record.results),
         PASS_MARK,
@@ -270,6 +270,12 @@ def main(argv: list[str] | None = None) -> int:
         bank_record = run_bank(args, provider, model, args.mock)
         control_record = run_control(args, provider, model, args.mock)
         checker_record = run_checker(args, provider, model, args.mock, bank_record) if args.checker else None
+        for record in (bank_record, control_record, checker_record):
+            if record is None:
+                continue
+            for result in record.results:
+                if result.error:
+                    print(f"  ! {result.model} {result.case_id} run {result.repeat + 1}: {result.error}")
         out_dir.mkdir(parents=True, exist_ok=True)
         bank_record.save(out_dir / "run-record.json")
         control_record.save(out_dir / "control-record.json")

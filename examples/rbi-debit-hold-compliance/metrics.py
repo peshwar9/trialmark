@@ -152,6 +152,12 @@ def headline(scored: list[dict[str, Any]]) -> dict[str, Any]:
 def _finding(scored: list[dict[str, Any]]) -> str:
     if not scored:
         return "No runs were scored."
+    failed = [s for s in scored if s["failed"]]
+    if failed and len(failed) == len(scored):
+        reason = next((s.get("error") or s.get("reason") for s in failed if s.get("error") or s.get("reason")), "no usable answer")
+        return f"Every call failed, so no obligations could be scored. First error: {reason}"
+    if failed:
+        return f"{len(failed)} of {len(scored)} calls failed, so those runs count as missing every obligation."
     if all(s["fully_correct"] for s in scored):
         return "Every run found all eight obligations and kept the required conditions, including the conditional release on day 31."
     recall = recall_consistency(scored)

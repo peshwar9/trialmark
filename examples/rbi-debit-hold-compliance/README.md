@@ -57,6 +57,13 @@ The first command prints the plan and spends nothing. Add `--yes` to call the
 model. Other useful flags: `--runs 20`, `--temperature 0`, `--checker`,
 `--output-dir path`.
 
+`--temperature` is sent to OpenAI only. Claude Sonnet 5.5 and later reject
+`temperature` and return an error, so the demo leaves that setting off for
+Anthropic.
+
+If a live call fails, the terminal prints the error and the scorecard says the
+calls failed. A failed call is scored as missing every obligation.
+
 `--checker` sends each extraction through a second review pass and shows the
 four checks before and after that pass.
 

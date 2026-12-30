@@ -62,7 +62,9 @@ class ExtractionRunner:
         assert self._inner is not None
         settings = dict(model.settings)
         extra = dict(settings.get("extra") or {})
-        extra.setdefault("temperature", self.temperature)
+        # Claude Sonnet 5.5 and later reject temperature with a 400 error.
+        if self.provider != "anthropic":
+            extra.setdefault("temperature", self.temperature)
         settings["extra"] = extra
         live = ModelEntry(id=model.id, provider=model.provider, settings=settings, runner=self.provider)
         return self._inner.run(live, case)
@@ -113,7 +115,8 @@ class CheckerRunner:
         live_case = Case(id=case.id, input=prompt, reference=case.reference, tags=case.tags)
         settings = dict(model.settings)
         extra = dict(settings.get("extra") or {})
-        extra.setdefault("temperature", self.temperature)
+        if self.provider != "anthropic":
+            extra.setdefault("temperature", self.temperature)
         settings["extra"] = extra
         live = ModelEntry(id=model.id, provider=model.provider, settings=settings, runner=self.provider)
         assert self._inner is not None

@@ -103,6 +103,50 @@ def test_mock_demo_writes_a_scorecard(tmp_path):
     assert "RBI debit-hold circular" in scorecard
 
 
+def test_anthropic_live_call_does_not_send_temperature():
+    from extract import ExtractionRunner
+    from trialmark import ModelEntry, RunOutput
+    from trialmark.testset import Case
+
+    seen = {}
+
+    class FakeInner:
+        def run(self, model, case):
+            seen["extra"] = dict(model.settings.get("extra") or {})
+            return RunOutput(output="{}")
+
+    runner = ExtractionRunner(mock=False, provider="anthropic", temperature=0.0)
+    runner._inner = FakeInner()
+    runner.run(
+        ModelEntry(id="claude-sonnet-5-5", settings={}, runner="extract"),
+        Case(id="c", input="prompt", reference="", tags=()),
+    )
+    assert "temperature" not in seen["extra"]
+
+
+def test_failed_live_calls_are_reported_on_the_scorecard():
+    from metrics import score_bank_runs, summarise_bank
+    from scorecard import render_markdown, takeaway
+
+    class R:
+        def __init__(self, repeat):
+            self.repeat = repeat
+            self.output = None
+            self.error = "BadRequestError: temperature is not supported"
+
+    summary = summarise_bank(score_bank_runs([R(i) for i in range(20)]))
+    assert summary["failed_runs"] == list(range(1, 21))
+    assert "Every call failed" in summary["headline"]["finding"]
+    text = render_markdown(
+        summary,
+        {"runs": 2, "correct": 0, "details": []},
+        {"kind": "empty"},
+        {"mode_label": "Live model run", "source": "", "model": "m", "provider": "anthropic", "temperature": 0, "test_date": "2026-12-30", "settings": ""},
+    )
+    assert "Failed calls: 20 of 20" in text
+    assert "Fix the failed calls first" in takeaway(summary)
+
+
 def test_trialmark_validate_generated_set():
     # The committed test set is optional until --write-test-sets; generate if needed.
     testset = DEMO / "testset.json"
