@@ -200,7 +200,10 @@ def _material_ok(oid: str, text: str) -> bool:
         return discretionary and suspicion and approval and mechanical and not forced
     if oid == "O2":
         return (_has_calendar_days(text, 7) or re.search(r"\b(one week|1 week)\b", text)) and not _has_working_days_instead(text, 7) and (
-            "from the date of the debit hold" in text or "from the debit hold" in text or "from debit hold" in text
+            "from the date of the debit hold" in text
+            or "from the date of debit hold" in text
+            or "from the debit hold" in text
+            or "from debit hold" in text
         )
     if oid == "O3":
         from_receipt = "receipt" in text and (_has_calendar_days(text, 7) or "seven calendar" in text)

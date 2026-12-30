@@ -44,6 +44,20 @@ def test_working_days_are_not_accepted_for_the_decision_deadline():
     assert detail["checkpoints"]["C3"]["ok"]
 
 
+def test_circular_wording_for_the_customer_clock_is_accepted():
+    data = json.loads(json.dumps(PERFECT))
+    data["obligations"][1]["timing"] = (
+        "Promptly if notified digitally; otherwise by the end of the next working day. "
+        "The customer has 7 calendar days from the date of debit hold to explain."
+    )
+    data["obligations"][1]["conditions"] = "Digital notice if a mobile number or email address is on record."
+    data["obligations"][1]["supporting_quote"] = "within seven calendar days' time from the date of debit hold"
+    detail = score_bank(json.dumps(data))
+    assert detail["obligations"]["O2"]["status"] == "correct"
+    assert detail["checkpoints"]["C3"]["ok"]
+    assert detail["fully_correct"]
+
+
 def test_two_seven_day_clocks_are_scored_separately():
     detail = score_bank(json.dumps(PERFECT))
     assert detail["checkpoints"]["C3"]["answer"] != detail["checkpoints"]["C4"]["answer"]
