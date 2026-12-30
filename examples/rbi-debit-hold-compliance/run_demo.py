@@ -2,11 +2,11 @@
 """Run the RBI debit-hold extraction demo through Trialmark and write a scorecard.
 
 Offline:
-    python examples/rbi-debit-hold-compliance/run_demo.py --mock
+    python3 examples/rbi-debit-hold-compliance/run_demo.py --mock
 
 Live (needs a key, and --yes before any paid call):
-    python examples/rbi-debit-hold-compliance/run_demo.py --provider anthropic
-    python examples/rbi-debit-hold-compliance/run_demo.py --provider anthropic --yes
+    python3 examples/rbi-debit-hold-compliance/run_demo.py --provider anthropic
+    python3 examples/rbi-debit-hold-compliance/run_demo.py --provider anthropic --yes
 """
 
 from __future__ import annotations

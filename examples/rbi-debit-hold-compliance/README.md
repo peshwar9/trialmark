@@ -17,8 +17,10 @@ No API key is needed. From the repository root:
 
 ```bash
 pip install -e .
-python examples/rbi-debit-hold-compliance/run_demo.py --mock
+python3 examples/rbi-debit-hold-compliance/run_demo.py --mock
 ```
+
+Use `python3`. That is the command macOS installs by default.
 
 That runs 20 identical commercial-bank extractions through Trialmark, plus 2
 NBFC control runs, then writes:
@@ -47,8 +49,8 @@ Optional settings:
 | `TRIALMARK_MODEL` | Model id. Defaults: `claude-sonnet-5-5` or `gpt-4o-mini`. |
 
 ```bash
-python examples/rbi-debit-hold-compliance/run_demo.py --provider anthropic
-python examples/rbi-debit-hold-compliance/run_demo.py --provider anthropic --yes
+python3 examples/rbi-debit-hold-compliance/run_demo.py --provider anthropic
+python3 examples/rbi-debit-hold-compliance/run_demo.py --provider anthropic --yes
 ```
 
 The first command prints the plan and spends nothing. Add `--yes` to call the
