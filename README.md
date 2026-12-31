@@ -69,11 +69,13 @@ Trialmark runs on your own machines. Your test sets, reference answers and recor
 |---|---|
 | [What makes Trialmark different](docs/design.md) | The design decisions: the decision registered before the results, one method for every task with plugins for the marking, practice from experimental work, and a record others can check |
 | [What you can test](docs/tasks.md) | Each kind of task (questions over documents, extraction, classification, writing, calculation, structured output, your own system): how it is marked, what your test cases look like, and its starter |
+| [Why each feature](docs/why-each-feature.md) | What is built today, who has the problem, and how each feature answers it |
 | [Which models](docs/models.md) | The models Trialmark can call today, what a new kind of model would need, and how to add one with plugins, with a worked example for speech to text |
 | [Deployment](docs/deployment.md) | Where Trialmark runs (a laptop, a build pipeline, a schedule, your own servers), what it reads and writes, and when testing a model needs servers or storage |
 | [Starters](examples/starters) | Ten ready-to-run examples, one per kind of task, for Anthropic or OpenAI models |
 | [Architecture](ARCHITECTURE.md) | How a run works, what is fixed in the core, and how to write a plugin |
 | [Launch post](docs/blog/2026-11-05-trialmark-0-5.md) | Why Trialmark exists and how it differs from other evaluation tools |
+| [Roadmap](ROADMAP.md) | Planned features, the problem each one answers, and why they are in this order |
 | [Changelog](CHANGELOG.md) and [Releasing](RELEASING.md) | What changed in each version, and how a release is published |
 
 ## Where it comes from
@@ -86,7 +88,8 @@ available to any developer or team, with or without Forge.
 
 ## Status
 
-Trialmark is at an early stage.
+Trialmark is at an early stage. Planned work, and the thinking behind it, is in the
+[roadmap](ROADMAP.md).
 
 | Built | Planned |
 |---|---|
@@ -154,6 +157,19 @@ like, and how to set it up.
 | Calculating figures | the number, within a tolerance | `trialmark init calculation` |
 | Structured output (JSON of a given shape) | a JSON Schema | part of `extraction` |
 | Your own system, such as your own retrieval pipeline | any of the above | see [docs/tasks.md](docs/tasks.md) |
+
+### What Trialmark tests
+
+These are kinds of AI system. Agents are one of them. A fuller version of this table is in
+[docs/tasks.md](docs/tasks.md).
+
+| Kind of system | Status | What the report shows |
+|---|---|---|
+| Q&A and retrieval | Supported today | Grounding, whether declining was right when the documents do not say, and results by question type |
+| Extraction and classification, plus summarising and calculating | Supported today, each with a starter | Per-field accuracy, label checks, checklist scores, and numbers within a tolerance |
+| Tool-calling agents | Planned ([#10](https://github.com/peshwar9/trialmark/issues/10), [#2](https://github.com/peshwar9/trialmark/issues/2)) | Step-by-step tool calls, forbidden actions, and whether it stops at approval limits |
+| Multi-turn conversations | Planned ([#10](https://github.com/peshwar9/trialmark/issues/10)) | The turn where it broke |
+| Multi-agent pipelines | Planned ([#15](https://github.com/peshwar9/trialmark/issues/15)) | Per-agent consistency, and the agent a failure traces back to |
 
 Conversations and agents (several turns, tool calls) are not supported yet.
 
