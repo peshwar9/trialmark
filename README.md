@@ -74,6 +74,7 @@ Trialmark runs on your own machines. Your test sets, reference answers and recor
 | [Starters](examples/starters) | Ten ready-to-run examples, one per kind of task, for Anthropic or OpenAI models |
 | [Architecture](ARCHITECTURE.md) | How a run works, what is fixed in the core, and how to write a plugin |
 | [Launch post](docs/blog/2026-11-05-trialmark-0-5.md) | Why Trialmark exists and how it differs from other evaluation tools |
+| [Roadmap](ROADMAP.md) | Planned features, the problem each one answers, and why they are in this order |
 | [Changelog](CHANGELOG.md) and [Releasing](RELEASING.md) | What changed in each version, and how a release is published |
 
 ## Where it comes from
@@ -86,7 +87,8 @@ available to any developer or team, with or without Forge.
 
 ## Status
 
-Trialmark is at an early stage.
+Trialmark is at an early stage. Planned work, and the thinking behind it, is in the
+[roadmap](ROADMAP.md).
 
 | Built | Planned |
 |---|---|
