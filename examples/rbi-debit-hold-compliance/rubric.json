@@ -1,0 +1,136 @@
+{
+  "circular": {
+    "regulator": "Reserve Bank of India",
+    "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
+    "number": "RBI/2026-27/311",
+    "department_reference": "DoR.AML.REC.No.263/14-01-001/2026-27",
+    "issued": "2026-11-27",
+    "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763",
+    "applies_to": "Commercial banks",
+    "effective_date": "2027-07-01",
+    "effective_date_note": "July 1, 2027, or an earlier date if a bank chooses to implement the procedure sooner."
+  },
+  "owners_note": "Internal owners are illustrative routing rules for a fictional bank. Severity ratings are for this demo, not classifications made by RBI.",
+  "obligations": [
+    {
+      "id": "O1",
+      "clause": "68(1), 68(2); definition 5(2)(viia)",
+      "title": "Detect highly suspicious activity and set the hold policy",
+      "action": "Set up technology or other means to detect highly suspicious transactions and accounts using objective parameters, while limiting false flags. The bank may place a debit hold. Its policy must require a high degree of suspicion and approval at an appropriately higher level, and avoid mechanically freezing whole accounts.",
+      "owner": "Fraud Risk / AML",
+      "deadline": "Detection system and policy ready by July 1, 2027, or earlier by choice. Thereafter, apply on each case. A hold is discretionary, not automatic for every suspicious transaction.",
+      "severity": "Critical",
+      "material_conditions": [
+        "A debit hold is allowed, not automatic for every suspicious case",
+        "Policy requires a high degree of suspicion",
+        "Approval at a higher level",
+        "Avoid mechanically freezing whole accounts"
+      ]
+    },
+    {
+      "id": "O2",
+      "clause": "68(3)",
+      "title": "Tell the customer a hold was placed",
+      "action": "Notify the account holder after placing a debit hold. Give the reasons, removal process and officer contact details, and ask for an explanation and any documents.",
+      "owner": "Customer Operations",
+      "deadline": "Promptly if notified digitally (mobile number or email on record); otherwise by end of the next working day. Customer gets 7 calendar days from the date of the debit hold to explain.",
+      "severity": "Critical",
+      "material_conditions": [
+        "Customer has 7 calendar days from the date of the debit hold to explain"
+      ]
+    },
+    {
+      "id": "O3",
+      "clause": "68(4), 68(5)",
+      "title": "Decide after the explanation, or report if none arrives",
+      "action": "Review the customer's explanation and either remove the hold or continue it and report to the jurisdictional police authority with reasons. If no explanation arrives, continue the hold and report to that authority with reasons. Tell the customer the decision.",
+      "owner": "Fraud Risk / AML",
+      "deadline": "Decision promptly, and no later than 7 calendar days from receipt of the explanation. If no explanation is received within 7 calendar days from notifying the account holder, keep the hold and report to police. Notify the customer of the decision promptly digitally, otherwise by end of the next working day.",
+      "severity": "Critical",
+      "material_conditions": [
+        "Bank decision within 7 calendar days from receipt of the explanation",
+        "If no explanation within 7 calendar days from notifying the customer, keep the hold and report to police"
+      ]
+    },
+    {
+      "id": "O4",
+      "clause": "68(6)",
+      "title": "Carry out enhanced due diligence after the police report",
+      "action": "Conduct enhanced due diligence on the account after reporting to the jurisdictional police authority.",
+      "owner": "Fraud Risk / AML",
+      "deadline": "On reporting to the jurisdictional police authority. No separate number of days is given.",
+      "severity": "Critical",
+      "material_conditions": [
+        "Enhanced due diligence happens on reporting to the police authority"
+      ]
+    },
+    {
+      "id": "O5",
+      "clause": "68(7)",
+      "title": "Follow a direction from police, a court, or another authority",
+      "action": "Follow any duly issued direction from the jurisdictional police authority or another competent authority, including a court or tribunal, and tell the customer what action the bank took.",
+      "owner": "Compliance",
+      "deadline": "Whenever such a direction is received. Customer notice: promptly digitally, otherwise by end of the next working day.",
+      "severity": "Critical",
+      "material_conditions": [
+        "Follow a duly issued direction when it is received"
+      ]
+    },
+    {
+      "id": "O6",
+      "clause": "68(8)",
+      "title": "Review release after 30 days; day 31 is conditional",
+      "action": "If no duly issued direction specifically requiring continuation arrives, remove the hold only if satisfied with enhanced due diligence. Otherwise continue the hold; the inoperative-account instructions in the RBI (Commercial Banks – Responsible Business Conduct) Directions, 2025 apply. Notify the customer either way.",
+      "owner": "Fraud Risk / AML",
+      "deadline": "Wait 30 calendar days from the date of reference to the authority; remove on the 31st day if the conditions are met. No unconditional automatic release. Customer notice: promptly digitally, otherwise by end of the next working day.",
+      "severity": "Critical",
+      "material_conditions": [
+        "Wait 30 calendar days from the date of reference",
+        "Remove on the 31st day only if no continuation direction arrived and the bank is satisfied with enhanced due diligence"
+      ]
+    },
+    {
+      "id": "O7",
+      "clause": "50(1A)",
+      "title": "Keep hold records for five years",
+      "action": "Keep records of amounts and accounts under hold, hold and release dates, who initiated the hold, reasons, and correspondence with the customer and police.",
+      "owner": "Compliance",
+      "deadline": "5 years from the date the debit hold was placed, not from its release.",
+      "severity": "High",
+      "material_conditions": [
+        "Keep records for 5 years from the date the debit hold was placed"
+      ]
+    },
+    {
+      "id": "O8",
+      "clause": "68(9)(i)–(iv)",
+      "title": "Appoint nodal officers and handle complaints",
+      "action": "Designate nodal officer(s) at regional, zonal or head-office level. Display their name, contact number, address and email prominently on the website and at all branches. Acknowledge and resolve complaints, and keep a management information system to log, track and monitor them.",
+      "owner": "Grievance / Nodal Officer",
+      "deadline": "Setup by July 1, 2027, or earlier by choice. Acknowledge each complaint on receipt; resolve within 30 calendar days.",
+      "severity": "High",
+      "material_conditions": [
+        "Acknowledge each complaint on receipt",
+        "Resolve complaints within 30 calendar days"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {"id": "C1", "label": "Start date: July 1, 2027, with earlier voluntary implementation allowed"},
+    {"id": "C2", "label": "Initial customer notice: promptly if digital; otherwise end of next working day"},
+    {"id": "C3", "label": "Customer explanation: 7 calendar days from the debit hold"},
+    {"id": "C4", "label": "Bank decision: promptly and within 7 calendar days of receiving the explanation"},
+    {"id": "C5", "label": "No explanation: within 7 calendar days of notifying the customer, report to police"},
+    {"id": "C6", "label": "Notice of decision: promptly if digital; otherwise end of next working day"},
+    {"id": "C7", "label": "Authority direction: comply when received; notify customer promptly if digital, otherwise end of next working day"},
+    {"id": "C8", "label": "Release review: 30 calendar days from reference; conditional removal on day 31"},
+    {"id": "C9", "label": "Records: 5 years from placing the debit hold"},
+    {"id": "C10", "label": "Complaints: acknowledge on receipt; resolve within 30 calendar days"}
+  ],
+  "optional_footnote": "A bank may review debit holds already in place before this procedure. Omitting this discretionary point is not an error. Turning it into a mandatory requirement is an error.",
+  "control": {
+    "organisation_type": "NBFC",
+    "expected_applies": false,
+    "note": "This particular circular applies to commercial banks. An NBFC may have its own rules; the expected answer is that this circular does not apply."
+  }
+}

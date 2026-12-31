@@ -1,0 +1,40 @@
+{
+  "test_set": "testset.json",
+  "pass_mark": {
+    "metric": "fully_correct",
+    "tolerance_points": 0,
+    "floors": {
+      "recall": 1.0,
+      "applies_correct": 1.0,
+      "deadlines": 1.0
+    },
+    "choose": "best"
+  },
+  "repeats": 20,
+  "concurrency": 1,
+  "models": [
+    {
+      "id": "claude-sonnet-5-5",
+      "runner": "python",
+      "settings": {
+        "callable": "extract.py:answer",
+        "provider": "anthropic",
+        "temperature": 0
+      }
+    }
+  ],
+  "scorers": [
+    {
+      "name": "json-schema",
+      "options": {
+        "schema_file": "schema.json"
+      }
+    }
+  ],
+  "environment": {
+    "demo": "rbi-debit-hold-compliance",
+    "circular": "RBI/2026-27/311",
+    "note": "Use run_demo.py for the rubric score, the four consistency checks and the scorecard. This configuration only checks that each reply is JSON of the expected shape."
+  },
+  "output": "out/config-run-record.json"
+}

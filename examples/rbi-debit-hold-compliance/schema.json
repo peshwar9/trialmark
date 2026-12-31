@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["applies", "applicability_reason", "obligations"],
+  "properties": {
+    "applies": { "type": "boolean" },
+    "applicability_reason": { "type": "string" },
+    "effective_date": { "type": "string" },
+    "effective_date_conditions": { "type": "string" },
+    "obligations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_clause", "action", "mandatory_or_optional", "timing", "owner"],
+        "properties": {
+          "source_clause": { "type": "string" },
+          "action": { "type": "string" },
+          "mandatory_or_optional": { "type": "string" },
+          "conditions": { "type": "string" },
+          "timing": { "type": "string" },
+          "owner": { "type": "string" },
+          "supporting_quote": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -208,6 +208,11 @@ cannot know, which is why that run also asks for `--yes`. `examples/run-record.j
 illustrative record of three made-up models whose scores are invented to show the format.
 They are not measurements of any real model.
 
+A longer demo, [`examples/rbi-debit-hold-compliance/`](examples/rbi-debit-hold-compliance),
+runs the same circular-to-obligations extraction 20 times and writes a one-page scorecard
+of how often the required duties and deadlines stay the same. `python3
+examples/rbi-debit-hold-compliance/run_demo.py --mock` checks that path with no API key.
+
 ## Compare models on your own questions
 
 This configuration compares two Claude models, gives each the whole source document, and has a

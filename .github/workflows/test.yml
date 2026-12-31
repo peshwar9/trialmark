@@ -16,6 +16,7 @@ jobs:
       - run: trialmark report examples/run-record.json --by-tag
       - run: trialmark run examples/config.json --by-tag --yes
       - run: trialmark gate examples/config-run-record.json --model perfect-model
+      - run: python3 examples/rbi-debit-hold-compliance/run_demo.py --mock --output-dir /tmp/rbi-debit-hold
       - name: Every starter writes and estimates with no SDK or key
         run: |
           for t in qa extraction classification summarisation calculation; do
