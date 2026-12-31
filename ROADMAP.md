@@ -17,7 +17,8 @@ people see the numbers. A vendor update can break every app built on that model 
 
 Trialmark claims only what it supports today. Each case is one input and one output.
 Multi-turn conversations and tool calls are not supported yet. Reports are text, Markdown
-or JSON. Fingerprints catch accidental changes; signed records are planned.
+or JSON. Fingerprints catch accidental changes; signed records are planned. What is built
+today, and why, is in [Why each feature](docs/why-each-feature.md).
 
 The GitHub milestones are [Agent Testing Release](https://github.com/peshwar9/trialmark/milestone/1),
 [Next](https://github.com/peshwar9/trialmark/milestone/2) and
@@ -84,6 +85,12 @@ and, when a runner returns a confidence, whether that confidence is calibrated.
 A model approved on one segment can later be used on another it was never tested on.
 Results are already broken down by tag. This item lets the pass mark apply per tag, and
 records the approved scope.
+
+**[#15 Test multi-agent pipelines and trace failures to the agent that caused them](https://github.com/peshwar9/trialmark/issues/15)**
+When several specialist agents feed one agent that makes the final call, a wrong final
+answer does not show which agent went wrong first. This item records each agent's output,
+scores per-agent consistency, and traces a failure to the agent that caused it. It needs
+the transcripts from #10 and the process checks from #2.
 
 ## Later
 

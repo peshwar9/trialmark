@@ -30,6 +30,23 @@ models Trialmark can call, see [models.md](models.md).
 
 Scorers can be combined: list several under `scorers` and each adds its own metrics.
 
+## What Trialmark tests
+
+These are kinds of AI system. Agents are one of them. Trialmark already tests a model
+answering from documents, filling in fields, classifying, writing or calculating. The table
+says what is supported today, and what the report shows for each kind.
+
+| Kind of system | Status | What the report shows |
+|---|---|---|
+| Q&A and retrieval | Supported today. The `qa` starter gives each model the documents and tags questions by kind (`factual`, `multi-part`, `calculation`, `not-in-documents`). | The `judge` scorer marks `correct`, `partial` and `declined`. When the judge is given the documents, it also marks `grounded`. A correct "I don't know" is a correct answer when the reference says the documents do not say. `--by-tag` breaks the results down by question type. A retrieval pipeline of your own is tested through the `python` runner, then marked the same way. |
+| Extraction and classification, plus summarising and calculating | Supported today, each with a starter: `extraction`, `classification`, `summarisation`, `calculation`. | Extraction: `fields_correct` (the share of fields right) and, with `json-schema`, whether the JSON matches the schema. Classification: whether the label is right, then `trialmark confusion` for precision and recall. Summarising: `checklist_met`. Calculating: whether the number is within the tolerance. |
+| Tool-calling agents | Planned. [#10](https://github.com/peshwar9/trialmark/issues/10) and [#2](https://github.com/peshwar9/trialmark/issues/2). | Step-by-step tool calls, forbidden actions, and whether the agent stops at an approval limit. Today a `python` runner can call your app and return its final answer. Trialmark does not yet record or score the tool calls. |
+| Multi-turn conversations | Planned. [#10](https://github.com/peshwar9/trialmark/issues/10). | The turn where it broke. Each case today is one input and one output. |
+| Multi-agent pipelines | Planned. [#15](https://github.com/peshwar9/trialmark/issues/15). | Per-agent consistency across repeats, and the agent a failure traces back to. |
+
+See the [roadmap](../ROADMAP.md) for why the planned items sit where they do, and
+[why each feature](why-each-feature.md) for what is built today.
+
 ---
 
 ## Answering questions from documents
@@ -296,8 +313,8 @@ is not one of the models under test, since a judge can favour its own answers.
 ## Not yet supported
 
 - **Conversations and agents.** Each case today is one input and one output. Multi-turn
-  conversations, and checking which tools an agent called and in what order, need changes to
-  the test set format and are not built.
+  conversations, tool-calling agents and multi-agent pipelines are planned: see
+  [What Trialmark tests](#what-trialmark-tests) and the [roadmap](../ROADMAP.md).
 - **Images and audio.** Inputs are text, or anything your own function in the `python` runner
   can turn into a model call.
 
