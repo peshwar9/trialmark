@@ -1,6 +1,6 @@
 # What you can test with Trialmark
 
-Trialmark tests any task where you can give a model an input and say what a good output is.
+Trialmark tests any task where you can give a system an input and say what a good output is.
 What changes from one kind of task to the next is how an output is marked. This guide takes each
 kind in turn: what it is, how Trialmark marks it, what your test cases look like, and the
 starter that shows it working.

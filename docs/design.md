@@ -2,13 +2,13 @@
 
 Trialmark is built on a few deliberate decisions. Most of them borrow established practice from
 experimental science and software testing; what is distinctive is applying them together to one
-question: *which model should we ship for this task, and can we show how we decided?* This page
-sets out each decision, why it was made, and what is not new about it.
+question: *which agent or model should we ship for this task, and can we show how we
+decided?* This page sets out each decision, why it was made, and what is not new about it.
 
 ## 1. The decision is registered before the results exist
 
 Clinical trials register how they will judge their results before the trial starts, so nobody can
-move the goalposts once the data is in. Trialmark does the same for choosing a model.
+move the goalposts once the data is in. Trialmark does the same for choosing an agent or a model.
 
 - **The pass mark is written in the configuration** and stored in the run record, with its
   fingerprint and the time it was set, before any model is called.
@@ -21,7 +21,7 @@ move the goalposts once the data is in. Trialmark does the same for choosing a m
   and `trialmark gate` turns it into a pass or a fail that a build pipeline can enforce.
 
 Most evaluation tools produce scores and leave the choice to whoever reads them, after they have
-seen them. Some let you set a threshold per test. Few treat "which model do we ship?" as the thing
+seen them. Some let you set a threshold per test. Few treat "which agent or model do we ship?" as the thing
 to encode in advance.
 
 ## 2. One decision method for every task; only the marking changes
@@ -101,7 +101,7 @@ None of the parts is an invention on its own. Pre-registration comes from clinic
 repeated measurement and stratified analysis from experimental science, blind marking from
 assessment, acceptance tests and pass-or-fail gates from software engineering, and canonical JSON,
 SHA-256 and JSON Schema are published standards. Trialmark's contribution is putting them together,
-in one tool with one decision method, for the everyday question of which AI model to ship.
+in one tool with one decision method, for the everyday question of which AI agent or model to ship.
 
 **See also:** [ARCHITECTURE.md](../ARCHITECTURE.md) for how a run works and the plugin interfaces,
 [What you can test](tasks.md) and [Which models](models.md).

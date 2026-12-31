@@ -2,8 +2,10 @@
 
 This page lists what Trialmark supports today, and why each piece is there. The design
 decisions behind the tool are in [What makes Trialmark different](design.md). Planned work
-is in the [roadmap](../ROADMAP.md). Each case today is one input and one output.
-Conversations, tool-calling agents and multi-agent pipelines are not built yet.
+is in the [roadmap](../ROADMAP.md). Today Trialmark tests single-turn AI systems, such as
+RAG Q&A, extraction and classification. Each case is one input and one output.
+Conversations, tool-calling agents and multi-agent pipelines are not built yet. Agent
+testing is in progress.
 
 For each feature: what it does, who has the problem, the problem in their words, and how
 the feature answers it.
