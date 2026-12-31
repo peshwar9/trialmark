@@ -52,6 +52,14 @@ re-running until a test happens to pass. The pass mark is already hashed and tim
 further: a versioned spec covering the repeat count, release-blocking failures, the pinned
 model version, and, once #2 lands, expected tool calls.
 
+**[#17 Built-in HTTP runner for agents served as a service](https://github.com/peshwar9/trialmark/issues/17)**
+Trialmark is meant to be framework-agnostic: it tests your system through a small adapter,
+so it can work with whatever agent framework or runtime you use. Today anything beyond the
+built-in OpenAI and Anthropic runners needs a Python adapter. Many agents run as a service
+behind an HTTP endpoint. This item adds a built-in `http` runner, so an agent served over
+HTTP can be tested from configuration alone, with no Python code. Once #10 lands, the same
+runner can carry a session across turns and read tool calls when the service returns them.
+
 ## Next
 
 These items reuse the run records Trialmark already writes. One run can already compare

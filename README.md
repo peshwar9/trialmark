@@ -1,11 +1,17 @@
 # Trialmark
 
-**Trialmark is an open-source framework for evaluating language models and acceptance-testing
-them for your task.** Test models on your own cases, fix the pass mark before you see the
-results, and get a reproducible record of accuracy, cost and speed, with a gate your pipeline can
-enforce.
+**Trialmark is a portable eval harness for acceptance testing AI agents and the models behind them.**
+Test on your own cases, fix the pass mark before you see the results, repeat each run, and get a
+reproducible record of accuracy, cost and speed that anyone can check, with a gate your pipeline
+can enforce.
 
-Evaluation measures how models perform. Acceptance testing decides whether a model is good
+Today: single-turn AI systems, such as RAG Q&A, extraction and classification. Agent testing is
+in progress, see the [roadmap](ROADMAP.md).
+
+Framework-agnostic: Trialmark tests your system through a small adapter, so it works with
+whatever agent framework or runtime you use.
+
+Evaluation measures how a system performs. Acceptance testing decides whether it is good
 enough for the task, against a rule written down before the results are seen, and records that
 decision so anyone can check it. Trialmark does both.
 
