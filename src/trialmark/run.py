@@ -19,7 +19,8 @@ from .testset import Case, TestSet
 
 
 def _one(
-    runner: Runner, scorers: list[Scorer], model: ModelEntry, case: Case, repeat: int
+    runner: Runner, scorers: list[Scorer], model: ModelEntry, case: Case, repeat: int,
+    usage_store: dict | None = None,
 ) -> Result:
     t0 = time.perf_counter()
     try:
@@ -52,6 +53,13 @@ def _one(
             if not 0.0 <= v <= 1.0:
                 raise ValueError(f"Scorer {type(scorer).__name__} returned {k}={v}; metrics must be between 0 and 1.")
             metrics[k] = v
+    take_usage = getattr(runner, "take_usage", None)
+    if usage_store is not None and callable(take_usage):
+        usage = take_usage()
+        if usage is not None:
+            usage_store[(model.id, case.id, repeat)] = {
+                "model": model.id, "case_id": case.id, "repeat": repeat, **usage
+            }
     return Result(
         model=model.id,
         repeat=repeat,
@@ -107,15 +115,21 @@ def run_trial(
     }
     jobs = [(m, c, r) for r in range(repeats) for m in models for c in test_set.cases]
 
+    usage_store: dict = {}
+
     def work(job):
         m, c, r = job
-        return _one(runners[m.runner], scorers, m, c, r)
+        return _one(runners[m.runner], scorers, m, c, r, usage_store)
 
     with ThreadPoolExecutor(max_workers=max(1, concurrency)) as pool:
         for result in pool.map(work, jobs):
             record.add(result)
             if progress:
                 progress(result)
+    if usage_store:
+        record.environment["request_usage"] = [
+            usage_store[(m.id, c.id, r)] for m, c, r in jobs if (m.id, c.id, r) in usage_store
+        ]
     # A scorer that calls a model reports what it spent, so the record holds the
     # judge's cost beside the answers' cost.
     for s in scorers:

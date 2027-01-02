@@ -27,7 +27,8 @@ if str(REPO / "src") not in sys.path:
 
 from trialmark import ModelEntry, PassMark, load_record, parse_test_set, run_trial
 
-from adapters import AnthropicAdapter, MockRunner, SarvamAdapter
+from adapters import (CLAUDE_CACHE_CONTROL, CLAUDE_CACHE_PRICING_SOURCE, AnthropicAdapter,
+                      MockRunner, SarvamAdapter, claude_cost)
 from prompts import SYSTEM_PROMPT, circular_text, user_prompt
 from scoring import CriteriaScorer, load_questions, score_record, write_report
 
@@ -87,7 +88,7 @@ def selected_models(requested: list[str] | None, mock: bool) -> list[str]:
     return models or ["claude", "sarvam"]
 
 
-def model_entries(names: list[str], mock: bool) -> tuple[list[ModelEntry], dict]:
+def model_entries(names: list[str], mock: bool, cache: bool = True) -> tuple[list[ModelEntry], dict]:
     runners = {}
     entries = []
     if mock:
@@ -97,7 +98,7 @@ def model_entries(names: list[str], mock: bool) -> tuple[list[ModelEntry], dict]
         return entries, runners
     for name in names:
         if name in ("claude", CLAUDE_ID):
-            runners["anthropic"] = AnthropicAdapter()
+            runners["anthropic"] = AnthropicAdapter(prompt_cache=cache)
             entries.append(
                 ModelEntry(
                     id=CLAUDE_ID,
@@ -106,6 +107,7 @@ def model_entries(names: list[str], mock: bool) -> tuple[list[ModelEntry], dict]
                     settings={
                         "max_tokens": 4096,
                         "effort": "medium",
+                        "prompt_cache": cache,
                         "system": SYSTEM_PROMPT,
                         "expected_output_tokens": 400,
                         "pricing": {"input": 2.0, "output": 10.0, "cache_read": 0.10, "cache_write": 2.50},
@@ -166,6 +168,7 @@ def plan_text(args, names: list[str], test_set, estimate: str) -> str:
         "  identical system prompt and user prompt for every model and repeat",
         "  circular text is in the user message",
         f"  Claude {CLAUDE_ID}: effort=medium, max_tokens=4096, temperature omitted (API rejects sampling parameters)",
+        f"  Claude prompt caching: {'on (5-minute TTL)' if args.cache and not args.mock else 'off'}",
         f"  Sarvam {SARVAM_ID} (weights 105B-1711): temperature=1.0, reasoning_effort=low, max_tokens=4096",
         estimate,
     ]
@@ -182,6 +185,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--yes", action="store_true", help="call live models and spend the estimated cost")
     p.add_argument("--runs", type=int, default=20, help="identical repeats per question (default 20)")
     p.add_argument("--models", help="comma-separated: claude,sarvam or mock-claude,mock-sarvam")
+    p.add_argument("--cache", action=argparse.BooleanOptionalAction, default=True,
+                   help="cache Claude's system prompt and Guidance prefix (default: --cache; use --no-cache to disable)")
     p.add_argument("--concurrency", type=int, default=1)
     p.add_argument("--output-dir", default=str(HERE / "out"))
     p.add_argument("--from-record", help="score a saved run record and do not call a model")
@@ -230,7 +235,7 @@ def main(argv: list[str] | None = None) -> int:
         args.mock,
     )
     test_set = build_test_set()
-    entries, runners = model_entries(names, args.mock)
+    entries, runners = model_entries(names, args.mock, cache=args.cache)
     print(plan_text(args, [e.id for e in entries], test_set, estimate_text(entries, runners, test_set, args.runs)))
 
     if not args.mock and not args.yes:
@@ -267,6 +272,13 @@ def main(argv: list[str] | None = None) -> int:
                     "effort": "medium",
                     "max_tokens": 4096,
                     "temperature": None,
+                    "prompt_cache": {
+                        "enabled": bool(args.cache and not args.mock),
+                        "cache_control": dict(CLAUDE_CACHE_CONTROL) if args.cache and not args.mock else None,
+                        "ttl": "5m" if args.cache and not args.mock else None,
+                        "breakpoint": "end of Guidance text in user message; system prompt is included; question is uncached",
+                        "source": CLAUDE_CACHE_PRICING_SOURCE,
+                    },
                 },
                 "sarvam_settings": {
                     "model": SARVAM_ID,
@@ -282,6 +294,20 @@ def main(argv: list[str] | None = None) -> int:
     except ValueError as e:
         print(str(e), file=sys.stderr)
         return 2
+    usage_rows = record.environment.get("request_usage")
+    if usage_rows:
+        keys = ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens")
+        claude_rows = [u for u in usage_rows if u["model"] == CLAUDE_ID]
+        totals = {k: sum(u[k] for u in claude_rows) for k in keys}
+        entry = next(e for e in entries if e.id == CLAUDE_ID)
+        usd = claude_cost(entry.settings["pricing"], totals)
+        record.environment["claude_cache_usage"] = {
+            "calls": len(claude_rows),
+            **totals,
+            "cost_usd": usd,
+            "cost_inr": usd * INR_PER_USD,
+            "inr_per_usd": INR_PER_USD,
+        }
     out_dir.mkdir(parents=True, exist_ok=True)
     record_path = out_dir / "run-record.json"
     record.save(record_path)

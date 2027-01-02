@@ -12,14 +12,19 @@ Both models were run live, 20 times per question, with the settings below. Every
 |---|---:|---:|
 | Overall pass rate | 200/200 | 200/200 |
 | Trap questions (Q9 no effective date, Q10 no penalty) | 40/40 | 40/40 |
-| Mean distinct wordings per question (of 20) | 8.7 | 5.9 |
-| Median latency | 2.06 s | 3.36 s |
-| Cost for 200 runs | $4.40 (₹412) | ₹3.95 ($0.042) |
+| Mean distinct wordings per question (of 20) | 7.8 | 5.9 |
+| Median latency | 2.02 s | 3.36 s |
+| Cost for 200 runs | $0.82 (₹77.24)[^claude-uncached] | ₹3.95 ($0.042) |
 
 What the scorer let through, found by reading the answers:
 
-- **Q8, kill switch.** Paragraph 56(ii) says oversight *should* include kill-switch arrangements. Sarvam said the Guidance "requires" them in 19 of 20 answers, Claude in 2 of 20. Several Claude answers noted explicitly that the wording is "should".
-- **Citations.** Sarvam cited paragraph 4(iv) instead of 4(iii) for Payments Banks once, and misquoted paragraph 17 in all 20 of its Q5 answers. The conclusions were right, so the scorer passed them.
+- **Citations.** Sarvam cited paragraph 4(iv) instead of 4(iii) for Payments Banks once. In all 20 of its Q5 answers it quoted paragraph 17 as "The risk tier of a model should be reviewed…", adding "of a model" to the source text. Claude once put "shall be reviewed" in quotation marks when attributing text to paragraph 17 in Q5, while also quoting the correct "should be reviewed" sentence. The conclusions were right, so the scorer passed them.
+
+**"Should" versus "requires" (not counted as an error).** Paragraph 56 says oversight *should* include kill-switch arrangements, but our Q8 question asked what the Guidance "require[s]". Sarvam echoed "requires" in 19 of 20 answers, and all 20 of its answers also used "should". Claude said "requires" in 0 of 20 Q8 answers, and seven noted explicitly that the wording is "should". On Q5, however, Claude used "require" or "requires" in 14 of 20 answers, mostly about paragraph 11(3), which also says "should".
+
+Claude was rerun with prompt caching on 2 January 2027 because the first run lacked it while Sarvam caches automatically. Caching was used for both models, and the costs above reflect cached pricing.
+
+[^claude-uncached]: The original Claude run without prompt caching cost $4.40 (₹412); its results are kept in [results/claude-uncached/](results/claude-uncached/).
 
 **Caveat.** The full circular was in every prompt and both models were told to say when something is not stated, so this test does not separate the models on accuracy (a ceiling effect). Week 2 removes that help.
 
