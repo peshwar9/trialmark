@@ -1,0 +1,448 @@
+model,case_id,run,pass,exact_fact,not_stated_correct,refused,output,error,note,input_tokens,output_tokens,cost_usd,latency_ms
+sarvam-105b,q1,1,1.0,1.0,,0.0,"
+Yes. Paragraph 4 states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,396,0.00012456496210099284,3585
+sarvam-105b,q2,1,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks among the REs to which this Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,408,0.0001297106864524394,3862
+sarvam-105b,q3,1,1.0,1.0,,0.0,"
+The date is October 12, 2002. Paragraph 60 states: ""The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,593,0.00017983345788406105,4258
+sarvam-105b,q4,1,1.0,1.0,,0.0,"
+Within three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,311,0.00010499626347816803,3361
+sarvam-105b,q5,1,1.0,1.0,,0.0,"
+The minimum review period for a model’s risk tier is annually. Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,437,0.0001371303512330522,4067
+sarvam-105b,q6,1,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,1205,0.00034157147432475714,9047
+sarvam-105b,q7,1,1.0,1.0,,0.0,"
+Yes. Illustration 4 to the definition of ‘Model’ in paragraph 7 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,436,0.00013803779224938614,3827
+sarvam-105b,q8,1,1.0,,,0.0,"
+The Guidance requires that robust human oversight for AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 (B.3 Human Oversight) states that such oversight should, inter alia, include ""(ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,900,0.00026102273940429167,6047
+sarvam-105b,q9,1,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The document records that it was issued on 3 December 2026, but it does not contain any provision specifying a commencement or effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,908,0.00026433223016974485,7564
+sarvam-105b,q10,1,1.0,,1.0,0.0,"
+It is not stated in the Guidance. Paragraph 28 requires that all models should be subject to independent validation by the RE, and Paragraph 30 specifies that validation should be conducted prior to deployment, with an exception approval process where circumstances necessitate deployment before validation is completed; the Guidance does not prescribe any monetary penalty for such non-compliance.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1120,0.00032166115084872424,7169
+sarvam-105b,q1,2,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,576,0.0001726059570833778,4915
+sarvam-105b,q2,2,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks among the regulated entities to which the Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,389,0.00012130885021885342,4120
+sarvam-105b,q3,2,1.0,1.0,,0.0,"
+The Guidance Note on Credit Risk Management is dated 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,501,0.0001519483292409523,3330
+sarvam-105b,q4,2,1.0,1.0,,0.0,"
+Within three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,539,0.00016251734813707696,2714
+sarvam-105b,q5,2,1.0,1.0,,0.0,"
+The risk tier must be reviewed at least annually. Paragraph 17 states: ""The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,313,0.00010070460125974165,2508
+sarvam-105b,q6,2,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve the deployment of generative AI models. Paragraph 12(1) states that this Committee “should, inter alia : (1) approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,736,0.0002163979929539874,4725
+sarvam-105b,q7,2,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,448,0.0001379096829294331,3324
+sarvam-105b,q8,2,1.0,,,0.0,"
+The Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, to be established as part of human oversight for AI models.
+
+56. Robust human oversight and appropriate risk mitigants should be established based on the use of the AI model which should, inter-alia, include:  
+(i) Human-in-command arrangements (e.g., human-in-the-loop / human-on-the-loop / other human oversight mechanisms);  
+(ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements; and,  
+(iii) periodic review of model outputs and model driven decisions by humans to identify anomalies.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,910,0.00026036084125120103,5475
+sarvam-105b,q9,2,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The document is issued on 3 December 2026, but it does not specify a commencement or effective date for its applicability.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,704,0.00020655492687092988,6363
+sarvam-105b,q10,2,1.0,,1.0,0.0,"
+It is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation (paragraph 28) and permits deployment before validation is completed only with appropriate controls and an exception approval process (paragraph 30), but it does not contain any provision on monetary penalties.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1080,0.00030765453186719333,7600
+sarvam-105b,q1,3,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,429,0.00013337247784776343,3217
+sarvam-105b,q2,3,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) states that this Guidance is applicable to Payments Banks.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,307,9.942350806021137e-05,2177
+sarvam-105b,q3,3,1.0,1.0,,0.0,"
+The Guidance Note on Credit Risk Management is dated October 12, 2002.
+
+Paragraph 60 states: ""The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,549,0.00016475926123625493,3641
+sarvam-105b,q4,3,1.0,1.0,,0.0,"
+Within three months of completion of the validation.
+
+Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,617,0.0001833351126294438,3880
+sarvam-105b,q5,3,1.0,1.0,,0.0,"
+A model's risk tier must be reviewed at least annually. Paragraph 17 states: ""The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,553,0.00016475926123625493,3708
+sarvam-105b,q6,3,1.0,1.0,,0.0,"
+The Model Risk Management Committee (MRMC) or any other Senior Management Committee to which functions have been delegated must approve deployment of a generative AI model.
+
+Paragraph 12 states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,1067,0.00030474004483826197,8169
+sarvam-105b,q7,3,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,419,0.00013016974484893776,4199
+sarvam-105b,q8,3,1.0,,,0.0,"
+The Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. Paragraph 56 states that robust human oversight should include, inter alia, “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,960,0.0002737055620796413,7115
+sarvam-105b,q9,3,1.0,,1.0,0.0,"
+The Guidance does not state a commencement or effective date. The text records an issuance date of 3 December 2026, but does not provide an effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,2010,0.0005551190349097897,8373
+sarvam-105b,q10,3,1.0,,1.0,0.0,"
+It is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance mandates that all models should be subject to independent validation (Paragraph 28) and allows for an exception approval process where deployment is necessitated before validation is completed (Paragraph 30), but it does not specify any monetary penalty.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1040,0.0002969787552044411,4735
+sarvam-105b,q1,4,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) explicitly lists ""Non-Banking Financial Companies in Base Layer (NBFC - BL)"" among the regulated entities to which this Guidance applies.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,516,0.00015659229208924948,3256
+sarvam-105b,q2,4,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which this Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,340,0.00010823102380698195,2109
+sarvam-105b,q3,4,1.0,1.0,,0.0,"
+The date is 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,286,9.456602967865911e-05,2401
+sarvam-105b,q4,4,1.0,1.0,,0.0,"
+Within three months of completion of the validation.
+
+Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,430,0.0001334258567310772,2991
+sarvam-105b,q5,4,1.0,1.0,,0.0,"
+The risk tier must be reviewed at least annually. Paragraph 17 states that the risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,447,0.00013646845307996156,2625
+sarvam-105b,q6,4,1.0,1.0,,0.0,"
+Senior Management—specifically the Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated—must approve deployment of generative AI models. Paragraph 12 states that the MRMC should, inter alia, approve deployment of “high” risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,766,0.00022440482545105158,3641
+sarvam-105b,q7,4,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,435,0.00013444005551403864,3473
+sarvam-105b,q8,4,1.0,,,0.0,"
+The Guidance requires the establishment of override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. This is stated in paragraph 56, which provides that robust human oversight should include, inter alia, (ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,715,0.00020831643002028395,3629
+sarvam-105b,q9,4,1.0,,1.0,0.0,"
+It is not stated in the Guidance that it comes into effect from any specific date. The provided text indicates the document was issued on 3 December 2026, but none of the paragraphs in the Guidance body specify a commencement or effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1170,0.00033092772499199315,7716
+sarvam-105b,q10,4,1.0,,1.0,0.0,"
+It is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance mandates independent validation for all models (paragraph 28) and permits an exception approval process where deployment precedes validation completion, provided appropriate controls are in place (paragraph 30), but does not specify any monetary penalty.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1188,0.0003364791288566243,7785
+sarvam-105b,q1,5,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,479,0.0001467171986762037,3516
+sarvam-105b,q2,5,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which this Guidance applies.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,351,0.00011116686238923882,3038
+sarvam-105b,q3,5,1.0,1.0,,0.0,"
+The date is 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,530,0.00015968826732144765,3496
+sarvam-105b,q4,5,1.0,1.0,,0.0,"
+Within three months of completion of the validation.
+
+Paragraph 32: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,450,0.00013876374506245327,2995
+sarvam-105b,q5,5,1.0,1.0,,0.0,"
+At least annually. Paragraph 17 states: ""The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,326,0.0001041742286751361,2557
+sarvam-105b,q6,5,1.0,1.0,,0.0,"
+The Model Risk Management Committee (or any other Senior Management Committee to which functions have been delegated) must approve deployment of a generative AI model. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,886,0.0002564321554393082,4053
+sarvam-105b,q7,5,1.0,1.0,,0.0,"
+Yes. Illustration 4: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,341,0.00010935198035657094,3119
+sarvam-105b,q8,5,1.0,,,0.0,"
+The Guidance requires that human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 states that robust human oversight and appropriate risk mitigants should, inter alia, include: (i) Human-in-command arrangements; (ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements; and (iii) periodic review of model outputs and model-driven decisions by humans to identify anomalies.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,1477,0.00041168997544571364,6804
+sarvam-105b,q9,5,1.0,,1.0,0.0,"
+The Guidance does not state a commencement or effective date. It was issued on 3 December 2026, but the text does not specify any date from which it comes into effect.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1141,0.00032318778691149783,5825
+sarvam-105b,q10,5,1.0,,1.0,0.0,"
+It is not stated in the Guidance. Paragraph 28 requires that “All models should be subject to independent validation by the RE,” and paragraph 30 states that validation should be conducted “prior to … deployment,” allowing deployment before validation only where appropriate controls and an exception approval process are in place; however, the Guidance does not prescribe any monetary penalty for this failure.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1422,0.00039893242233372475,6400
+sarvam-105b,q1,6,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,646,0.0001912885662431942,2394
+sarvam-105b,q2,6,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) states that this Guidance is applicable to Payments Banks.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,1374,0.0003841998505391267,4968
+sarvam-105b,q3,6,1.0,1.0,,0.0,"
+The Guidance Note on Credit Risk Management is dated October 12, 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,522,0.0001575531119888972,3028
+sarvam-105b,q4,6,1.0,1.0,,0.0,"
+Within three months of completion of the validation.
+
+Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,300,9.872958257713247e-05,2372
+sarvam-105b,q5,6,1.0,1.0,,0.0,"
+At least annually. Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,323,0.0001033735454254297,1536
+sarvam-105b,q6,6,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that this Committee should, inter alia, “approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,1715,0.00047768762677484787,5473
+sarvam-105b,q7,6,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,309,0.00010081135902636916,2565
+sarvam-105b,q8,6,1.0,,,0.0,"
+The Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. Paragraph 56(ii) of Chapter V, Section B.3 (Human Oversight) states that robust human oversight and appropriate risk mitigants should include, inter alia, “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,988,0.00028117860574356786,4616
+sarvam-105b,q9,6,1.0,,1.0,0.0,"
+It is not stated in the Guidance when it comes into effect. The Guidance indicates it was issued on 3 December 2026, but does not specify a commencement or effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1232,0.0003474751788192591,4784
+sarvam-105b,q10,6,1.0,,1.0,0.0,"
+It is not stated in the Guidance. Paragraph 28 states that all models should be subject to independent validation, and Paragraph 30 states that validation should be conducted prior to deployment; however, the Guidance does not prescribe any monetary penalty for deploying a high-risk model without independent validation.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1174,0.000332742607024661,4870
+sarvam-105b,q1,7,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,525,0.00015899434183836873,2701
+sarvam-105b,q2,7,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which this Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,438,0.00013438667663072488,2575
+sarvam-105b,q3,7,1.0,1.0,,0.0,"
+The date is 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,282,9.34984520123839e-05,1955
+sarvam-105b,q4,7,1.0,1.0,,0.0,"
+Within three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,353,0.00011287498665527918,1620
+sarvam-105b,q5,7,1.0,1.0,,0.0,"
+At least annually. Paragraph 17 states: ""The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,553,0.00016475926123625493,2774
+sarvam-105b,q6,7,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that the Senior Management Committee responsible for overseeing the MRM Policy should approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,658,0.00019558022846162057,3907
+sarvam-105b,q7,7,1.0,1.0,,0.0,"
+Yes. Illustration 4 in paragraph 7 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,325,0.00010508166969147005,2654
+sarvam-105b,q8,7,1.0,,,0.0,"
+The Guidance requires human oversight of AI models to include override, suspension, or deactivation mechanisms, including kill-switch arrangements.
+
+Chapter V, Section B.3 (Human Oversight), paragraph 56(ii) states that robust human oversight and appropriate risk mitigants should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,782,0.00022619835593039393,3010
+sarvam-105b,q9,7,1.0,,1.0,0.0,"
+It is not stated in the Guidance that it comes into effect from any particular date. The text indicates it was issued on 3 December 2026, but no commencement or effective date is specified therein.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1125,0.0003189174762463969,4761
+sarvam-105b,q10,7,1.0,,1.0,0.0,"
+The Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation by the RE (paragraph 28) and allows exception approval with appropriate controls where models are deployed before validation is completed (paragraph 30), but it prescribes no monetary penalty.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,769,0.00022465036831429485,4820
+sarvam-105b,q1,8,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to ""Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)"".",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,448,0.00013844347176257072,2609
+sarvam-105b,q2,8,1.0,1.0,,0.0,"
+Yes. Paragraph 4 of the Guidance lists Payments Banks as one of the Regulated Entities to which the Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,213,7.433543290274367e-05,1920
+sarvam-105b,q3,8,1.0,1.0,,0.0,"
+The date is 12 October 2002. Paragraph 60 states: ""The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,513,0.00015515106223977794,2481
+sarvam-105b,q4,8,1.0,1.0,,0.0,"
+Within three months of completion of the validation.
+
+Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,419,0.00013049001814882032,2813
+sarvam-105b,q5,8,1.0,1.0,,0.0,"
+The risk tier must be reviewed at least annually.
+
+Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,226,7.748478701825557e-05,1819
+sarvam-105b,q6,8,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee (MRMC) to which functions have been delegated must approve deployment of generative AI models. Paragraph 12 states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,413,0.00013019109640226325,2667
+sarvam-105b,q7,8,1.0,1.0,,0.0,"
+Yes. Illustration 4: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,542,0.00016299775808690083,2684
+sarvam-105b,q8,8,1.0,,,0.0,"
+The Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 states that robust human oversight and appropriate risk mitigants should, inter alia, include: “(ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements;”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,648,0.000190434504110174,2463
+sarvam-105b,q9,8,1.0,,1.0,0.0,"
+It is not stated in the Guidance from which date this Guidance comes into effect. The text records that it was issued on 3 December 2026 and downloaded on 2 January 2027, but does not contain any provision specifying a commencement or effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1094,0.00031064374933276396,4330
+sarvam-105b,q10,8,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The Guidance requires independent validation for all models prior to deployment (paragraphs 28 and 30) and provides for exception approval only where appropriate controls are implemented (paragraph 30), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,999,0.0002860360841251201,4482
+sarvam-105b,q1,9,1.0,1.0,,0.0,"
+Yes. Paragraph 4 applies the Guidance to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,397,0.00012483185651756165,2380
+sarvam-105b,q2,9,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks as applicable REs under this Guidance.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,346,0.00010983239030639479,2264
+sarvam-105b,q3,9,1.0,1.0,,0.0,"
+The date is 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,423,0.00013113056474858546,2539
+sarvam-105b,q4,9,1.0,1.0,,0.0,"
+Within three months of completion of the validation.
+
+Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,439,0.00013582790648019642,2151
+sarvam-105b,q5,9,1.0,1.0,,0.0,"
+At least annually. Paragraph 17 states: ""The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,430,0.00013193124799829186,3206
+sarvam-105b,q6,9,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of a generative AI model. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,1333,0.0003757339596455642,7432
+sarvam-105b,q7,9,1.0,1.0,,0.0,"
+Yes. Illustration 4 in paragraph 7 states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,592,0.0001763424789153411,3808
+sarvam-105b,q8,9,1.0,,,0.0,"
+The Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56(ii) states that such oversight should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,939,0.00026810077933169636,5603
+sarvam-105b,q9,9,1.0,,1.0,0.0,"
+The Guidance does not state a commencement or effective date. It was issued on 3 December 2026, but the text does not specify when it comes into effect.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,2063,0.0005692644389879364,9592
+sarvam-105b,q10,9,1.0,,1.0,0.0,"
+It is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. Paragraph 28 requires that all models be subject to independent validation, and paragraph 30 permits deployment before validation is completed only if appropriate controls are put in place and an exception approval process is followed, but no monetary penalty is mentioned anywhere in the Guidance.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1196,0.0003386142841891748,7594
+sarvam-105b,q1,10,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) of Chapter I – Applicability and Scope lists “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)” among the Regulated Entities to which the Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,469,0.00014404825451051564,4055
+sarvam-105b,q2,10,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which the Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,274,9.061599231344081e-05,2623
+sarvam-105b,q3,10,1.0,1.0,,0.0,"
+The date is 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,318,0.00010310665100886089,1737
+sarvam-105b,q4,10,1.0,1.0,,0.0,"
+Within three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,388,0.00012221629123518736,1888
+sarvam-105b,q5,10,1.0,1.0,,0.0,"
+The minimum review frequency for a model’s risk tier is at least annually. Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,497,0.00014981317390840184,2714
+sarvam-105b,q6,10,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee (MRMC), to which functions have been delegated, must approve deployment of a generative AI model. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,608,0.0001822355076331803,3602
+sarvam-105b,q7,10,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,451,0.00013871036617913953,3025
+sarvam-105b,q8,10,1.0,,,0.0,"
+The Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of robust human oversight of AI models.
+
+Paragraph 56 states: “Robust human oversight and appropriate risk mitigants should be established based on the use of the AI model which should, inter-alia, include: (i) Human-in-command arrangements (e.g., human-in-the-loop / human-on-the-loop / other human oversight mechanisms); (ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements; and, (iii) periodic review of model outputs and model driven decisions by humans to identify anomalies.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,1550,0.00043117326785523644,6643
+sarvam-105b,q9,10,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The text records the issuance date as 3 December 2026, but nowhere does it specify a commencement or effective date from which the Guidance becomes applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1283,0.00036108679406426816,6618
+sarvam-105b,q10,10,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The Guidance requires all models to be subject to independent validation by the RE (paragraph 28) and specifies approval and exception processes for deployment (paragraphs 30 and 33), but does not prescribe any monetary penalty for non-compliance.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,929,0.0002673534749653037,5648
+sarvam-105b,q1,11,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to Non-Banking Financial Companies in Base Layer (NBFC - BL).",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,494,0.00015072061492473577,4055
+sarvam-105b,q2,11,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks among the REs to which this Guidance applies.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,324,0.00010396071314188107,3047
+sarvam-105b,q3,11,1.0,1.0,,0.0,"
+The Guidance Note on Credit Risk Management is dated 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,573,0.00017116472723390625,3355
+sarvam-105b,q4,11,1.0,1.0,,0.0,"
+The reports must be placed within **three months** of completion of the validation. Paragraph 32 states: ""Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,588,0.00017559517454894844,2915
+sarvam-105b,q5,11,1.0,1.0,,0.0,"
+At least annually. Paragraph 17 states: ""The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,594,0.00017570193231557595,3393
+sarvam-105b,q6,11,1.0,1.0,,0.0,"
+The Model Risk Management Committee (MRMC) or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,675,0.00020011743354329028,4872
+sarvam-105b,q7,11,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,380,0.00011976086260275435,2624
+sarvam-105b,q8,11,1.0,,,0.0,"
+The Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight of AI models. Paragraph 56(ii) states that robust human oversight should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,1354,0.0003788619622077506,6133
+sarvam-105b,q9,11,1.0,,1.0,0.0,"
+It is not stated in the Guidance that the Guidance comes into effect from any particular date. The text indicates it was issued on 3 December 2026, but does not provide a commencement or effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,700,0.00020548734920465466,5885
+sarvam-105b,q10,11,1.0,,1.0,0.0,"
+The Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. Paragraph 30 specifies that where circumstances necessitate deployment before validation is completed, appropriate controls should be put in place and an exception approval process followed, but it does not prescribe any monetary penalty.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1977,0.0005470588235294118,15759
+sarvam-105b,q1,12,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL).",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,358,0.00011442297427137824,1931
+sarvam-105b,q2,12,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks as one of the Reserve Bank of India regulated entities to which the Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,464,0.00014132593146151383,4274
+sarvam-105b,q3,12,1.0,1.0,,0.0,"
+The date is 12 October 2002. Paragraph 60 states: ""The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,456,0.00013993808049535603,2594
+sarvam-105b,q4,12,1.0,1.0,,0.0,"
+Within three months of completion of the validation.
+
+Paragraph 32 states: ""Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,844,0.0002439201451905626,5099
+sarvam-105b,q5,12,1.0,1.0,,0.0,"
+At least annually. Paragraph 17 states that the risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,587,0.00017383367139959431,4422
+sarvam-105b,q6,12,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12 provides that this Committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,1020,0.0002921960072595281,5593
+sarvam-105b,q7,12,1.0,1.0,,0.0,"
+Yes. Illustration 4 in paragraph 7(3) states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,697,0.00020436639265506565,5027
+sarvam-105b,q8,12,1.0,,,0.0,"
+The Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56(ii) under Chapter V, B.3 Human Oversight states that such mechanisms should be part of the risk mitigants established based on the use of the AI model.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,1094,0.0003094694138998612,5145
+sarvam-105b,q9,12,1.0,,1.0,0.0,"
+The Guidance does not state from which date it comes into effect. While the document header indicates it was issued on 3 December 2026, the text does not contain any provision specifying a commencement or effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1050,0.0002989003950037365,6599
+sarvam-105b,q10,12,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The Guidance mandates independent validation for all models (paragraph 28) and places validation reports or key findings before the Risk Management Committee of the Board or Senior Management Committee (paragraph 32), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1547,0.00043229422440482546,7740
+sarvam-105b,q1,13,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,443,0.0001371089996797267,3325
+sarvam-105b,q2,13,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks among the Regulated Entities to which the Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,280,9.221735881285363e-05,2611
+sarvam-105b,q3,13,1.0,1.0,,0.0,"
+12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,719,0.00021013131205295185,3089
+sarvam-105b,q4,13,1.0,1.0,,0.0,"
+Within three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,562,0.0001686559197181595,2812
+sarvam-105b,q5,13,1.0,1.0,,0.0,"
+At least annually. Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,731,0.0002122664673855023,3470
+sarvam-105b,q6,13,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of a generative AI model. Paragraph 12(1) states that the Senior Management Committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,1646,0.00045927191203160034,6073
+sarvam-105b,q7,13,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,609,0.00018087968399701078,3505
+sarvam-105b,q8,13,1.0,,,0.0,"
+The Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight of AI models. Paragraph 56 states that robust human oversight should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,717,0.00020885021885342159,3459
+sarvam-105b,q9,13,1.0,,1.0,0.0,"
+It is not stated in the Guidance that it comes into effect from any particular date. The Guidance is issued on 3 December 2026, but the text does not specify a commencement or effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1862,0.0005156186612576065,6992
+sarvam-105b,q10,13,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The text requires that all models be subject to independent validation (paragraph 28), that high-risk models be approved by the Model Risk Management Committee (paragraph 12), and that deployment before validation be permitted only with appropriate controls and an exception approval process (paragraph 30), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1109,0.0003153944699476887,4689
+sarvam-105b,q1,14,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) explicitly includes “Non-Banking Financial Companies in Base Layer (NBFC - BL)” among the regulated entities to which this Guidance applies.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,569,0.00017073769616739618,2713
+sarvam-105b,q2,14,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) under Chapter I – Preliminary, B. Applicability and Scope states that the Guidance is applicable to Payments Banks.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,499,0.000150667236041422,3668
+sarvam-105b,q3,14,1.0,1.0,,0.0,"
+The Guidance Note on Credit Risk Management is dated October 12, 2002.
+
+Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,500,0.00015168143482438348,2580
+sarvam-105b,q4,14,1.0,1.0,,0.0,"
+Within three months of completion of the validation.
+
+Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,611,0.00018173374613003095,2651
+sarvam-105b,q5,14,1.0,1.0,,0.0,"
+At least annually. Paragraph 17 states: ""The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,312,0.00010043770684317283,1981
+sarvam-105b,q6,14,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of a generative AI model. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,784,0.00022920892494929004,3025
+sarvam-105b,q7,14,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,397,0.00012429806768442405,2109
+sarvam-105b,q8,14,1.0,,,0.0,"
+The Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of robust human oversight for AI models.
+
+Paragraph 56 states that robust human oversight and appropriate risk mitigants should include, inter alia, (ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,1288,0.00036124693071420944,4163
+sarvam-105b,q9,14,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The text indicates the Guidance was issued on 3 December 2026 and supersedes an earlier Guidance Note dated 12 October 2002, but does not specify any commencement or effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,835,0.00024151809544144338,3253
+sarvam-105b,q10,14,1.0,,1.0,0.0,"
+It is not stated in the Guidance that any monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation prior to deployment (paragraph 28 and 30), and mandates that validation reports be placed before the MRMC or RMCB (paragraph 32), but it does not specify any monetary penalty or financial sanction for non-compliance.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1034,0.0002953773887050283,4252
+sarvam-105b,q1,15,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to ""Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)"".",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,448,0.00013844347176257072,2441
+sarvam-105b,q2,15,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iv) states that the Guidance is applicable to Payments Banks.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,358,0.00011303512330522045,2453
+sarvam-105b,q3,15,1.0,1.0,,0.0,"
+The Guidance Note on Credit Risk Management was dated October 12, 2002.
+
+Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,301,9.85694459271912e-05,2100
+sarvam-105b,q4,15,1.0,1.0,,0.0,"
+Within three months of completion of the validation. Paragraph 32 states: ""Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,483,0.00014757126080922387,3195
+sarvam-105b,q5,15,1.0,1.0,,0.0,"
+The model's risk tier must be reviewed at least annually. Paragraph 17 states: ""The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,366,0.00011485000533788833,2717
+sarvam-105b,q6,15,1.0,1.0,,0.0,"
+The Model Risk Management Committee (or any other Senior Management Committee to which functions have been delegated) must approve deployment of a generative AI model. Paragraph 12(1) states that this committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,682,0.0002019856944592719,2778
+sarvam-105b,q7,15,1.0,1.0,,0.0,"
+Yes. Illustration 4 in paragraph 7 states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,421,0.00013070353368207536,2219
+sarvam-105b,q8,15,1.0,,,0.0,"
+The Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 states that robust human oversight and appropriate risk mitigants should, inter alia, include override, suspension, or deactivation mechanisms, including kill-switch arrangements.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,1897,0.000523785630404612,5439
+sarvam-105b,q9,15,1.0,,1.0,0.0,"
+The Guidance does not state a commencement or effective date. The text states “Issued: 3 December 2026” and “Downloaded: 2 January 2027”, but no paragraph specifies when it comes into effect.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1868,0.0005172200277570193,6203
+sarvam-105b,q10,15,1.0,,1.0,0.0,"
+The Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation prior to deployment (paragraph 28) and allows deployment before validation is completed only where appropriate controls and an exception approval process are put in place (paragraph 30), but it does not prescribe any monetary penalty or specify sanctions for non-compliance.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,870,0.0002516067043877442,3344
+sarvam-105b,q1,16,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) lists “Non-Banking Financial Companies in Base Layer (NBFC - BL)...” among the REs to which the Guidance applies.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,391,0.0001232304900181488,2048
+sarvam-105b,q2,16,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks as an RE to which the Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,349,0.00011063307355610122,1916
+sarvam-105b,q3,16,1.0,1.0,,0.0,"
+The Guidance Note on Credit Risk Management is dated 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,448,0.0001378029251628056,2450
+sarvam-105b,q4,16,1.0,1.0,,0.0,"
+Within three months of completion of the validation. Paragraph 32 states: ""Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,401,0.00012568591865058182,2310
+sarvam-105b,q5,16,1.0,1.0,,0.0,"
+At minimum, a model’s risk tier must be reviewed at least annually.
+
+Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,237,8.042062560051244e-05,1633
+sarvam-105b,q6,16,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee (MRMC) to which functions have been delegated must approve deployment of a generative AI model. Paragraph 12 states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,885,0.0002561652610227394,4791
+sarvam-105b,q7,16,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,396,0.00012403117326785523,2866
+sarvam-105b,q8,16,1.0,,,0.0,"
+The Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. Paragraph 56 under Chapter V, Section B.3 Human Oversight states that robust human oversight should, inter alia, include human-in-command arrangements; override, suspension, or deactivation mechanisms, including kill-switch arrangements; and periodic review of model outputs and model-driven decisions by humans.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,1391,0.00038873705562079644,6227
+sarvam-105b,q9,16,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The text indicates the document was issued on 3 December 2026, but it does not specify a commencement or effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1991,0.0005500480409949824,7493
+sarvam-105b,q10,16,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The Guidance requires all models to be subject to independent validation under paragraph 28 and permits deployment before validation completion only with appropriate controls and an exception approval process under paragraph 30, but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,763,0.00022304900181488202,3958
+sarvam-105b,q1,17,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,501,0.0001525888758407174,2654
+sarvam-105b,q2,17,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which this Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,639,0.00018803245436105475,3315
+sarvam-105b,q3,17,1.0,1.0,,0.0,"
+The date is 12 October 2002. Paragraph 60 states: ""The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,526,0.0001586206896551724,1942
+sarvam-105b,q4,17,1.0,1.0,,0.0,"
+Within three months of completion of the validation. Paragraph 32 states: ""Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,654,0.00019321020604248958,2813
+sarvam-105b,q5,17,1.0,1.0,,0.0,"
+The risk tier must be reviewed at least annually.
+
+Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,293,9.536671292836553e-05,1961
+sarvam-105b,q6,17,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that such a committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,618,0.00018490445179886834,2952
+sarvam-105b,q7,17,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,420,0.00013043663926550655,2315
+sarvam-105b,q8,17,1.0,,,0.0,"
+The Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56(ii) under Chapter V-B.3 states that human oversight arrangements should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,1073,0.00030386463115191626,4212
+sarvam-105b,q9,17,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The document is issued on 3 December 2026 (Reference: DoR.ORG.REC.271/26-01-001/2026-27) and downloaded on 2 January 2027, but contains no commencement or effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1110,0.0003149140599978648,5106
+sarvam-105b,q10,17,1.0,,1.0,0.0,"
+It is not stated in the Guidance that any monetary penalty is prescribed for deploying a high-risk model without independent validation. Paragraph 28 requires all models to be subject to independent validation, and paragraph 30 mandates that validation be conducted prior to deployment, but the Guidance contains no provision specifying a monetary penalty for such non-compliance.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1067,0.00030418490445179887,5604
+sarvam-105b,q1,18,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) lists Non-Banking Financial Companies in Base Layer (NBFC - BL) as REs to which the Guidance applies.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,526,0.00015926123625493755,2718
+sarvam-105b,q2,18,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) includes Payments Banks in the list of Regulated Entities to which this Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,413,0.00012771431621650474,2604
+sarvam-105b,q3,18,1.0,1.0,,0.0,"
+The Guidance Note on Credit Risk Management is dated 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,401,0.00012525888758407175,3610
+sarvam-105b,q4,18,1.0,1.0,,0.0,"
+The Guidance requires that validation reports, or their key findings and summaries, be placed before the RMCB, MRMC, or delegated authority within three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,817,0.00023671399594320485,4284
+sarvam-105b,q5,18,1.0,1.0,,0.0,"
+At least annually. Paragraph 17 states: ""The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,499,0.00015034696274153944,2776
+sarvam-105b,q6,18,1.0,1.0,,0.0,"
+The Model Risk Management Committee, or any other Senior Management Committee to which functions have been delegated, must approve deployment of a generative AI model. Paragraph 12(1) states that the Model Risk Management Committee or any other Senior Management Committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,778,0.00022760755844987722,3242
+sarvam-105b,q7,18,1.0,1.0,,0.0,"
+Yes. Illustration 4 in paragraph 7 states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,408,0.0001272339062666809,2816
+sarvam-105b,q8,18,1.0,,,0.0,"
+Override, suspension, or deactivation mechanisms, including kill-switch arrangements, are required as part of human oversight of AI models. Paragraph 56 states that robust human oversight and appropriate risk mitigants should include, inter alia, override, suspension, or deactivation mechanisms, including kill-switch arrangements.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,742,0.00021552257926764172,3658
+sarvam-105b,q9,18,1.0,,1.0,0.0,"
+The Guidance does not state a commencement or effective date. The provided text includes only the issue date of 3 December 2026 and contains no explicit provision indicating when the Guidance comes into effect.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,1892,0.0005236254937546706,9142
+sarvam-105b,q10,18,1.0,,1.0,0.0,"
+The Guidance does not state any monetary penalty for deploying a high-risk model without independent validation.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,1425,0.00039973310558343115,7096
+sarvam-105b,q1,19,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that the Guidance is applicable to ""Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)"".",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,418,0.00013043663926550655,2514
+sarvam-105b,q2,19,1.0,1.0,,0.0,"
+Yes. Paragraph 4 lists “Payments Banks” as one of the Regulated Entities to which this Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,363,0.00011436959538806448,2504
+sarvam-105b,q3,19,1.0,1.0,,0.0,"
+The date is October 12, 2002. Paragraph 60 states that the Guidance on ‘Regulatory Principles for Model Risk Management, 2026’ supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,535,0.00016102273940429165,2943
+sarvam-105b,q4,19,1.0,1.0,,0.0,"
+Within three months of completion of the validation.
+
+Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,548,0.0001649193978861962,3093
+sarvam-105b,q5,19,1.0,1.0,,0.0,"
+The Guidance states that a model’s risk tier must be reviewed at least annually. Paragraph 17 specifies: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,199,7.027863777089784e-05,1765
+sarvam-105b,q6,19,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of a generative AI model. Paragraph 12 states that this committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,873,0.00025296252802391373,3963
+sarvam-105b,q7,19,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,440,0.00013577452759688268,2617
+sarvam-105b,q8,19,1.0,,,0.0,"
+The Guidance requires that appropriate risk mitigants established as part of human oversight for AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Chapter V, Section B.3, Paragraph 56(ii) states that these mitigants should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,1405,0.00039247357745275966,6458
+sarvam-105b,q9,19,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The text states the Guidance was “Issued: 3 December 2026,” but does not specify a commencement or effective date.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,944,0.00027060958684744314,4863
+sarvam-105b,q10,19,1.0,,1.0,0.0,"
+It is not stated in the Guidance. The Guidance requires all models to be subject to independent validation before deployment (paragraph 28) and permits deployment prior to validation completion only with appropriate controls and an exception approval process (paragraph 30), but does not prescribe any monetary penalty for non-compliance.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,984,0.000282032667876588,5229
+sarvam-105b,q1,20,1.0,1.0,,0.0,"
+Yes. Paragraph 4(viii) states that this Guidance is applicable to ""Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)"".",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6292,380,0.00012029465143589196,2622
+sarvam-105b,q2,20,1.0,1.0,,0.0,"
+Yes. Paragraph 4(iii) lists Payments Banks as one of the REs to which this Guidance is applicable.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,227,7.807195473470695e-05,2006
+sarvam-105b,q3,20,1.0,1.0,,0.0,"
+The date is 12 October 2002.
+
+Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6286,378,0.00011912031600298921,1839
+sarvam-105b,q4,20,1.0,1.0,,0.0,"
+Within three months of completion of the validation.
+
+Paragraph 32 states: ""Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,553,0.00016625386996904024,2419
+sarvam-105b,q5,20,1.0,1.0,,0.0,"
+A model's risk tier must be reviewed at least annually. Paragraph 17 states: ""The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6276,343,0.00010871143375680579,2425
+sarvam-105b,q6,20,1.0,1.0,,0.0,"
+The Model Risk Management Committee or any other Senior Management Committee (MRMC) to which functions have been delegated should approve deployment of generative AI models. Paragraph 12(1) states that the MRMC should approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6271,1997,0.000552951852247251,8584
+sarvam-105b,q7,20,1.0,1.0,,0.0,"
+Yes. Illustration 4 states: ""A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.""",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6287,457,0.00014031173267855236,2974
+sarvam-105b,q8,20,1.0,,,0.0,"
+The Guidance requires that human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Chapter V, paragraph 56(ii) states that robust human oversight and appropriate risk mitigants should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements”.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6279,773,0.00022379630618127468,3565
+sarvam-105b,q9,20,1.0,,1.0,0.0,"
+The Guidance does not state a commencement or effective date. The text identifies the issuance date as 3 December 2026, but none of the paragraphs specify a date from which the Guidance comes into effect.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6290,964,0.00027594747517881927,5435
+sarvam-105b,q10,20,1.0,,1.0,0.0,"
+It is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation (Paragraph 28) and allows for an exception approval process where validation is not completed prior to deployment (Paragraph 30), but does not mention any monetary penalty.",,Sarvam returned a reasoning trace; the scored answer is the visible content.,6297,851,0.00024653571047293687,5025

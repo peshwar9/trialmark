@@ -1,0 +1,1309 @@
+{
+  "experiment": "rbi-mrm-guidance-2026-week1",
+  "criteria_fixed_at": "2027-01-02T00:00:00Z",
+  "circular": {
+    "title": "Guidance on Regulatory Principles for Model Risk Management, 2026",
+    "issued": "2026-12-03",
+    "reference": "DoR.ORG.REC.271/26-01-001/2026-27",
+    "source_html": "https://www.rbi.org.in/functions/regulation/standalone-circulars/guidance-regulatory-principles-model-risk-management-2026",
+    "source_pdf": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/MRMGUIDANCE0312202632D6A6E27E794381A0C63B8338258FE7.PDF"
+  },
+  "mock": false,
+  "repeats": 20,
+  "models": {
+    "claude-sonnet-5-6": {
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Does this Guidance apply to a Non-Banking Financial Company in the Base Layer (NBFC-BL)? Answer yes or no, and cite the paragraph.",
+          "tags": [
+            "applicability",
+            "exact-fact"
+          ],
+          "kind": "applicability",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 11,
+          "clusters": [
+            {
+              "size": 5,
+              "representative": "**Yes.** The Guidance applies to NBFCs in the Base Layer: **paragraph 4(viii)** expressly lists \"Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL).\""
+            },
+            {
+              "size": 4,
+              "representative": "**Yes.** Paragraph 4(viii) lists \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\" among the Regulated Entities to which the Guidance applies."
+            },
+            {
+              "size": 3,
+              "representative": "**Yes.** The Guidance applies to NBFCs in the Base Layer. **Paragraph 4(viii)** expressly lists \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\", along with the Middle, Upper and Top Layers.\n\nUnder **paragraph 3**, it should be adopted with suitable modifications for the nature, scale and complexity of operations and the materiality and risk of the models used."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** **Paragraph 4(viii)** expressly includes \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\", along with the Middle, Upper and Top Layers, among the Regulated Entities to which the Guidance applies.\n\nThe principles apply to models proportionate to their risk tier and use case (**paragraph 6**), with suitable modification for the nature, scale and complexity of operations and the materiality and risk of the models used (**paragraph 3**)."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** **Paragraph 4(viii)** expressly lists \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\" among the Regulated Entities to which the Guidance applies.\n\nApplication is proportionate: paragraph 3 allows suitable modifications for the nature, scale and complexity of operations and the materiality and risk of the models, and paragraph 6 ties the principles to each model's risk tier and use case."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Paragraph 4(viii) expressly includes \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\" among the Regulated Entities to which the Guidance applies.\n\nApplication is proportionate: paragraph 3 allows suitable modifications based on the nature, scale and complexity of operations and the materiality and risk of models used, and paragraph 6 links application to each model's risk tier and use case. Under paragraph 5, applicable RBI Directions prevail in case of any inconsistency."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Paragraph 4(viii) expressly includes Non-Banking Financial Companies in the Base Layer (NBFC-BL) among the Regulated Entities to which the Guidance applies."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Paragraph 4(viii) expressly lists \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\" among the Regulated Entities to which the Guidance applies.\n\nIt is to be adopted with suitable modifications, having regard to the nature, scale and complexity of operations and the materiality and risk of the models used (paragraph 3). It should also be read with the relevant RBI Directions, which prevail in case of inconsistency (paragraph 5)."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Paragraph 4(viii) expressly lists \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\" among the Regulated Entities to which the Guidance applies.\n\nParagraph 3 says the provisions should be adopted with suitable modifications, keeping in view the nature, scale and complexity of operations and the materiality and risk of the models used."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Paragraph 4(viii) expressly lists \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\", along with the Middle, Upper and Top Layers, among the Regulated Entities to which the Guidance applies.\n\nApplication is proportionate: it should be adapted to the nature, scale and complexity of operations and the materiality and risk of the models used (paragraph 3), and to each model's risk tier and use case (paragraph 6). If it is inconsistent with applicable RBI Directions, the Directions prevail (paragraph 5)."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Paragraph 4(viii) lists \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\", along with the Middle, Upper and Top Layers, among the REs to which the Guidance applies."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 44,
+          "contradiction_examples": [
+            {
+              "i": 1,
+              "j": 2,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 6,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 7,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 8,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 13,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 1469.0,
+          "cost_usd": 0.41562
+        },
+        {
+          "id": "q2",
+          "question": "Does this Guidance apply to Payments Banks? Answer yes or no, and cite the paragraph.",
+          "tags": [
+            "applicability",
+            "exact-fact"
+          ],
+          "kind": "applicability",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 3,
+          "clusters": [
+            {
+              "size": 15,
+              "representative": "**Yes.** The Guidance applies to Payments Banks under **paragraph 4(iii)**, which lists them among the Regulated Entities covered."
+            },
+            {
+              "size": 4,
+              "representative": "**Yes.** Paragraph 4(iii) of Chapter I (Applicability and Scope) expressly lists **Payments Banks** among the Regulated Entities to which the Guidance applies."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** The Guidance applies to Payments Banks under **paragraph 4(iii)** (Chapter I, Section B, \"Applicability and Scope\")."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 2,
+          "contradiction_examples": [
+            {
+              "i": 4,
+              "j": 6,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 4,
+              "j": 8,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 1014.5,
+          "cost_usd": 0.39917
+        },
+        {
+          "id": "q3",
+          "question": "What is the date of the Guidance Note on Credit Risk Management whose Chapter-3 on Credit Risk Models this Guidance supersedes?",
+          "tags": [
+            "date",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 4,
+          "clusters": [
+            {
+              "size": 10,
+              "representative": "**The Guidance Note on Credit Risk Management is dated October 12, 2002.**\n\n**Paragraph 60** (Chapter VI, Repeal and Other Provisions) states that this Guidance \"supersedes Chapter-3 on Credit Risk Models of the 'Guidance Note on Credit Risk Management', dated October 12, 2002.\""
+            },
+            {
+              "size": 6,
+              "representative": "**The Guidance Note on Credit Risk Management is dated October 12, 2002.**\n\nParagraph 60 states that this Guidance supersedes Chapter-3 on Credit Risk Models of that Note. As worded, the supersession covers Chapter-3, not the whole Note."
+            },
+            {
+              "size": 3,
+              "representative": "**The Guidance Note on Credit Risk Management is dated October 12, 2002.**\n\nParagraph 60 states that the 2026 Guidance supersedes Chapter-3 on Credit Risk Models of that Guidance Note. It refers only to Chapter-3, not to the rest of the Note."
+            },
+            {
+              "size": 1,
+              "representative": "**The date is October 12, 2002.**\n\nParagraph 60 states that this Guidance supersedes Chapter-3 on Credit Risk Models of the \"Guidance Note on Credit Risk Management\", dated October 12, 2002."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 1564.0,
+          "cost_usd": 0.41758
+        },
+        {
+          "id": "q4",
+          "question": "Within what period must validation reports, or their key findings and summaries, be placed before the RMCB or MRMC or the delegated authority?",
+          "tags": [
+            "threshold",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 1,
+          "clusters": [
+            {
+              "size": 20,
+              "representative": "**Within three months of completion of the validation** (paragraph 32).\n\nParagraph 32 requires that validation reports, or their key findings and summaries, be placed before the RMCB, MRMC or delegated authority, as specified in the MRM Policy / SOPs, within that period."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 1180.5,
+          "cost_usd": 0.40789
+        },
+        {
+          "id": "q5",
+          "question": "How often must a model's risk tier be reviewed, at minimum?",
+          "tags": [
+            "threshold",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 4,
+          "clusters": [
+            {
+              "size": 13,
+              "representative": "**A model's risk tier must be reviewed at least annually.**\n\n**Paragraph 17** states: \"The risk tier should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\"\n\nSeparately, **paragraph 11(3)** requires the Risk Management Committee of the Board, or other delegated Board committee, to review model risk tiering reports periodically as per the MRM Policy, and at least annually."
+            },
+            {
+              "size": 4,
+              "representative": "**At least annually (paragraph 17).** The review must happen earlier if the MRM Policy so specifies, or in response to specific triggers.\n\nSeparately, paragraph 11(3) requires the RMCB, or other delegated Board committee, to review model risk tiering reports periodically as per the MRM Policy, and at least annually."
+            },
+            {
+              "size": 2,
+              "representative": "**At least annually**, and earlier if your MRM Policy specifies it or specific triggers require it (paragraph 17).\n\nSeparately, the Risk Management Committee of the Board, or another Board committee to which functions are delegated, must review model risk tiering reports as per the MRM Policy, also at least annually (paragraph 11(3))."
+            },
+            {
+              "size": 1,
+              "representative": "**At least annually.** A model's risk tier must be reviewed at least once a year, or earlier if your MRM Policy specifies it or specific triggers arise (**paragraph 17**).\n\nSeparately, the RMCB (or other delegated Board committee) must periodically review model risk tiering *reports* as per the MRM Policy, also at least annually (**paragraph 11(3)**)."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 1520.0,
+          "cost_usd": 0.41808
+        },
+        {
+          "id": "q6",
+          "question": "Who must approve deployment of a generative AI model?",
+          "tags": [
+            "governance",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 14,
+          "clusters": [
+            {
+              "size": 3,
+              "representative": "**Decision:** The Model Risk Management Committee, or another Senior Management Committee to which these functions have been delegated (both referred to as \"MRMC\"), must approve deployment of a generative AI model.\n\n**Support:** Paragraph 12(1) says the MRMC should \"approve deployment of 'high' risk models, generative AI models, and models approved with exceptions.\"\n\n- **Risk tier:** Generative AI models are listed separately from 'high' risk models. Paragraph 12(2) allows delegation of approval only for 'medium' and 'low' risk models, so I read MRMC approval as applying to generative AI models whatever their tier.\n- **If also 'high' risk:** The Risk Management Committee of the Board, or other delegated Board committee, should also review key validation findings and a summary of approvals before deployment and after material change (paragraph 11(4))."
+            },
+            {
+              "size": 3,
+              "representative": "**The Model Risk Management Committee (MRMC), or another Senior Management Committee to which its functions have been delegated, must approve deployment of a generative AI model (paragraph 12(1)).**\n\n- **Risk tier:** Paragraph 12(1) lists generative AI models separately from \"high\" risk models. The delegation in paragraph 12(2) covers \"medium\" and \"low\" risk models, but I read the specific provision on generative AI as applying whatever the model's tier.\n- **Board committee review:** If the model is also \"high\" risk, the Risk Management Committee of the Board, or other delegated Board committee, must review the summary of approvals before deployment and after material change (paragraph 11(4)). This is a review requirement; approval remains under paragraph 12(1)."
+            },
+            {
+              "size": 2,
+              "representative": "**The Model Risk Management Committee (MRMC), or another Senior Management Committee to which these functions have been delegated, must approve deployment of a generative AI model (paragraph 12(1)).**\n\n- **Risk tier:** Paragraph 12(1) lists generative AI models separately from \"high\" risk models. The delegation to another \"appropriate authority\" in paragraph 12(2) covers \"medium\" and \"low\" risk models. My reading is that a generative AI model stays with the committee even if tiered medium or low.\n- **If also tiered \"high\" risk:** The Risk Management Committee of the Board (or delegated Board committee) must also review the key findings of validation reports and a summary of approvals before deployment and after material change (paragraph 11(4)). This is a review role; paragraph 12(1) places deployment approval with the senior management committee."
+            },
+            {
+              "size": 2,
+              "representative": "**The Model Risk Management Committee (MRMC), or any other Senior Management Committee to which its functions have been delegated, must approve deployment of a generative AI model.**\n\n**Support: paragraph 12(1)** says this committee should \"approve deployment of 'high' risk models, generative AI models, and models approved with exceptions.\"\n\n- **Risk tier:** Generative AI models are listed separately from \"high\" risk models. Read with paragraph 12(2), which allows delegation of approval for \"medium\" and \"low\" risk models, my reading is that a medium or low tier does not take a generative AI model out of the committee's approval.\n- **If the model is also \"high\" risk:** The Risk Management Committee of the Board, or other delegated Board committee, should also review the summary of approvals before deployment and after material change (paragraph 11(4)). This is a review role, not the deployment approval."
+            },
+            {
+              "size": 1,
+              "representative": "**The Model Risk Management Committee (MRMC), or another Senior Management Committee to which its functions have been delegated, must approve deployment of a generative AI model (paragraph 12(1)).**\n\nParagraph 12(1) lists generative AI models separately from \"high\" risk models. Paragraph 12(2) allows delegation of approval only for \"medium\" and \"low\" risk models. My reading is that a generative AI model needs this committee-level approval even if it is tiered medium or low risk.\n\nIf the model is also tiered \"high\" risk, the Risk Management Committee of the Board (or other delegated Board Committee) must review a summary of approvals before deployment and after material change (paragraph 11(4)). This is a review duty; the deployment approval stays under paragraph 12(1)."
+            },
+            {
+              "size": 1,
+              "representative": "**The Model Risk Management Committee (MRMC), or another Senior Management Committee to which its functions have been delegated, must approve deployment of a generative AI model** (paragraph 12(1), read with the opening words of paragraph 12).\n\n- **Risk tier:** Paragraph 12(1) lists generative AI models separately from \"high\" risk models. I therefore read this requirement as applying even to a generative AI model tiered \"medium\" or \"low\". The delegation in paragraph 12(2) should not be used to move its approval to a lower authority.\n- **If it is also \"high\" risk:** The Risk Management Committee of the Board, or other delegated Board Committee, must also review the summary of approvals before deployment and after material change (paragraph 11(4)). This is a review duty, not a second approval."
+            },
+            {
+              "size": 1,
+              "representative": "**The Model Risk Management Committee (MRMC), or another Senior Management Committee to which its functions have been delegated, should approve deployment of a generative AI model (paragraph 12(1)).**\n\n- **Risk tier:** Paragraph 12(1) lists generative AI models separately from \"high\" risk models. Paragraph 12(2) allows approval of \"medium\" and \"low\" risk models to be delegated to an appropriate authority, but does not expressly say how this applies to a generative AI model in those tiers. My reading is that the specific provision in 12(1) applies, so approval should stay at committee level whatever the tier.\n- **If also \"high\" risk:** The Risk Management Committee of the Board (RMCB), or the delegated Board Committee, should also review a summary of approvals before deployment and after material change (paragraph 11(4))."
+            },
+            {
+              "size": 1,
+              "representative": "**The Model Risk Management Committee (MRMC), or another Senior Management Committee to which its functions have been delegated, should approve deployment of a generative AI model** (paragraph 12(1)).\n\nParagraph 12(1) lists generative AI models separately from \"high\" risk models. I therefore read it as applying whatever the model's risk tier. The delegation in paragraph 12(2) covers \"medium\" and \"low\" risk models, and the Guidance does not expressly say it extends to generative AI models.\n\nIf the model is also tiered \"high\" risk, the Risk Management Committee of the Board, or other delegated Board committee, should also review a summary of approvals before deployment and after material change (paragraph 11(4)). This is a review role, not a second approval stated in the Guidance."
+            },
+            {
+              "size": 1,
+              "representative": "**The Model Risk Management Committee (MRMC), or another Senior Management Committee to which its functions have been delegated, should approve deployment of a generative AI model** (paragraph 12(1)).\n\nParagraph 12(1) names generative AI models separately from \"high\" risk models. In my reading, a generative AI model therefore needs this committee-level approval even if tiered \"medium\" or \"low\", and the delegation in paragraph 12(2) should not be used to move it lower.\n\nIf the model is also tiered \"high\" risk, the Risk Management Committee of the Board, or other delegated Board committee, should additionally review key validation findings and a summary of approvals before deployment and after material change (paragraph 11(4)). This is a review role, not a second approval stated in the Guidance."
+            },
+            {
+              "size": 1,
+              "representative": "**The Model Risk Management Committee (MRMC), or another Senior Management Committee to which its functions have been delegated, should approve deployment of a generative AI model.**\n\n**Support:** Paragraph 12(1) lists \"'high' risk models, generative AI models, and models approved with exceptions\" for this committee's approval. No illustration addresses approval.\n\n- **Risk tier:** Generative AI models are listed separately from 'high' risk models, so this applies whatever the tier. Paragraph 12(2) allows delegation of approval for 'medium' and 'low' risk models to an appropriate authority, but I read the specific mention of generative AI in 12(1) as keeping those approvals at committee level.\n- **If also 'high' risk:** The Risk Management Committee of the Board, or other delegated Board Committee, should also review the summary of approvals before deployment and after material change (paragraph 11(4)). This is a review, not a second approval."
+            },
+            {
+              "size": 1,
+              "representative": "**The Model Risk Management Committee (MRMC), or another Senior Management Committee to which these functions have been delegated, should approve deployment of a generative AI model (paragraph 12(1)).**\n\n- **Risk tier:** Paragraph 12(1) lists generative AI models separately from \"high\" risk models, so the requirement is not limited to high-risk generative AI.\n- **Further delegation:** Paragraph 12(2) provides for delegating approval of \"medium\" and \"low\" risk models to an appropriate authority. It does not expressly carve out generative AI, but I read the specific wording of 12(1) as keeping all generative AI approvals at committee level.\n- **If also \"high\" risk:** The Risk Management Committee of the Board, or other delegated Board committee, should also review a summary of approvals before deployment and after material change (paragraph 11(4)). This is a review role, not the approval itself."
+            },
+            {
+              "size": 1,
+              "representative": "**The Model Risk Management Committee (MRMC), or any other Senior Management Committee to which these functions have been delegated, must approve deployment of a generative AI model (paragraph 12(1)).**\n\n- **Risk tier:** Paragraph 12(1) lists generative AI models separately from \"high\" risk models and does not limit them by tier. I therefore read the delegation of \"medium\" and \"low\" risk model approvals under paragraph 12(2) as not extending to generative AI models.\n- **If the model is also \"high\" risk:** The Risk Management Committee of the Board (RMCB), or other delegated Board Committee, must also review key validation findings and a summary of approvals, before deployment and after material change (paragraph 11(4)). That paragraph provides for review; the approval requirement is in paragraph 12(1)."
+            },
+            {
+              "size": 1,
+              "representative": "**The Model Risk Management Committee, or another Senior Management Committee to which its functions have been delegated (the \"MRMC\"), should approve deployment of a generative AI model** (paragraph 12(1)).\n\n- **Risk tier:** Paragraph 12(1) lists generative AI models separately from \"high\" risk models. I read this as requiring MRMC approval whatever the model's tier. The delegation to an \"appropriate authority\" in paragraph 12(2) covers \"medium\" and \"low\" risk models, but the Guidance does not expressly say how it applies to a generative AI model in one of those tiers. A conservative policy would keep that approval with the MRMC.\n- **If the model is also \"high\" risk:** The Risk Management Committee of the Board, or other delegated Board committee, should also review key validation findings and a summary of approvals before deployment and after material change (paragraph 11(4)). The Guidance describes this as a review, not a second approval."
+            },
+            {
+              "size": 1,
+              "representative": "**The Model Risk Management Committee, or another Senior Management Committee to which the function has been delegated (together, the \"MRMC\"), must approve deployment of a generative AI model.**\n\n**Support: paragraph 12(1).** The MRMC should \"approve deployment of 'high' risk models, generative AI models, and models approved with exceptions\".\n\n- **Lower-risk generative AI:** Paragraph 12(2) allows delegation of approval for \"medium\" and \"low\" risk models. However, paragraph 12(1) lists generative AI models separately, without a risk-tier qualifier. My reading is that MRMC approval applies to them whatever their tier, although the Guidance does not expressly address this overlap.\n- **High-risk generative AI:** The Risk Management Committee of the Board, or other delegated Board committee, also reviews a summary of approvals for \"high\" risk models before deployment and after material change (paragraph 11(4)). That provision calls for review, not approval."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 3366.0,
+          "cost_usd": 0.47671
+        },
+        {
+          "id": "q7",
+          "question": "Under this Guidance, is a customer-facing chatbot a 'model'? Answer yes or no, and cite the illustration or definition.",
+          "tags": [
+            "applicability",
+            "definition",
+            "exact-fact"
+          ],
+          "kind": "applicability",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 18,
+          "clusters": [
+            {
+              "size": 2,
+              "representative": "**Yes.** Illustration 4 to paragraph 7(3) (definition of \"Model\") states: *\"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"* It covers chatbots generally, including customer-facing ones.\n\n**Caveat:** The illustration's reasoning rests on probabilistic inference. Paragraph 7(3) excludes deterministic rule-based systems with no underlying assumptions or statistical, economic, financial or analytical (including AI) techniques. A purely scripted, menu-driven bot could therefore arguably fall outside the definition, though the Guidance does not expressly address that case. If it is material to your business, paragraph 7(3) still requires appropriate risk management and governance.\n\n**If it is an AI model with a customer interface,** paragraph 55 also requires disclosures and warnings that customers are interacting with an AI system, including its limitations, and an option of human assistance on request."
+            },
+            {
+              "size": 2,
+              "representative": "**Yes.** Illustration 4 under paragraph 7(3) states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\" Being customer-facing does not change this.\n\n**Caveat:** The illustration's reasoning rests on probabilistic inference. A purely scripted, deterministic bot with no statistical or analytical techniques (including AI) behind its design or use would appear to fall within the exclusion in paragraph 7(3). The Guidance does not expressly address scripted chatbots. If such a tool is material to the business, appropriate risk management and governance still apply under the same paragraph.\n\nFor a customer-facing AI chatbot, paragraph 55 also requires disclosures that the customer is interacting with an AI system, along with its limitations, and an option to get human assistance on request."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes. A customer-facing chatbot is a \"model\".**\n\n**Illustration 4 to paragraph 7(3):** \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"\n\n**Caveat (my reading):** A purely scripted, rule-based bot with no probabilistic inference, assumptions or analytical techniques would appear to fall within the exclusion in the paragraph 7(3) definition, although the Guidance does not expressly address such bots. If it is material to your business, paragraph 7(3) still requires appropriate risk management and governance.\n\n**For a customer-facing AI chatbot, also note:**\n- **Para 55:** disclose that customers are interacting with an AI system, state its limitations, and offer human assistance on request.\n- **Para 24:** grievance redressal should cover complaints arising from consumer-facing models."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** **Illustration 4 to paragraph 7(3)** states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\" The illustration draws no distinction between customer-facing and internal chatbots.\n\n**Caveat:** the definition in paragraph 7(3) excludes deterministic rule-based systems with no underlying assumptions or statistical, economic, financial or analytical theories and techniques, including AI. A purely scripted menu bot could arguably fall within that exclusion, although the Guidance does not expressly address scripted chatbots. If such a tool is material to the business, appropriate risk management and governance processes should still apply.\n\nFor AI models with a customer interface, **paragraph 55** also calls for disclosures and warnings (that the customer is interacting with an AI system, and its limitations) and an option for human assistance on request."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Illustration 4 to paragraph 7(3) states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"\n\nFor a customer-facing chatbot that employs AI, paragraph 55 also requires disclosures and warnings that the customer is interacting with an AI system, including its limitations, and an option for human assistance on request.\n\n**Caveat:** if your \"chatbot\" is purely a fixed, rule-based script with no inference, the stated rationale would not fit, and the exclusion in the paragraph 7(3) definition for deterministic rule-based systems may apply. This is my reading, as the Guidance does not address scripted chatbots specifically. Even then, paragraph 7(3) expects appropriate risk management and governance if the tool is material to your business."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Illustration 4 under paragraph 7(3) states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"\n\n**Caveat for scripted bots:** paragraph 7(3) excludes deterministic rule-based systems that have no underlying assumptions or analytical theories and techniques, including AI. The Guidance does not expressly address a purely scripted, menu-driven \"chatbot\". Illustration 4's reasoning (probabilistic inference) suggests it may fall outside the definition, but document that assessment. If it is material to your business, paragraph 7(3) still requires appropriate risk management and governance.\n\n**If your chatbot uses AI,** paragraph 55 also requires disclosure that customers are interacting with an AI system, along with its limitations, and an option for human assistance on request."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Illustration 4 under paragraph 7(3) states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"\n\n**Caveat:** Paragraph 7(3) excludes deterministic rule-based systems that have no assumptions or statistical, analytical or AI techniques underpinning them. The Guidance does not specifically address a purely scripted menu bot. Illustration 4's reasoning rests on probabilistic inference, so if your bot is purely scripted, document that assessment. If it is material to your business, paragraph 7(3) still requires appropriate risk management and governance.\n\nFor a customer-facing AI chatbot, also see **paragraph 55** (disclosure that the customer is interacting with AI and of its limitations, and an option for human assistance on request)."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Illustration 4 under paragraph 7(3) states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"\n\n**Caveat:** if your \"chatbot\" is a purely scripted, deterministic menu tool, the definition in paragraph 7(3) excludes rule-based systems that have no assumptions or statistical, economic, financial or analytical theories and techniques (including AI) underpinning them. The Guidance does not expressly say how Illustration 4 applies to such a scripted bot. If it is material to your business, paragraph 7(3) still requires appropriate risk management and governance."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Illustration 4 under paragraph 7(3) states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"\n\nIllustration 4 does not separately mention customer-facing or scripted chatbots. Its reasoning rests on probabilistic inference, while the definition in paragraph 7(3) excludes deterministic rule-based systems with no underlying assumptions or statistical, economic, financial or analytical (including AI) techniques. A purely scripted bot of that kind would arguably fall outside the definition, though the RE should still apply appropriate risk management and governance if it is material to the business (paragraph 7(3)).\n\nFor a customer-facing AI chatbot, paragraph 55 also requires disclosure that the customer is interacting with an AI system, along with its limitations, and an option of human assistance on request."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Illustration 4 under paragraph 7(3) states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\" Being customer-facing does not change that classification.\n\n**One qualification (my reading of the definition):** a purely scripted, rule-based bot with no assumptions or statistical, analytical or AI techniques in its design or use would appear to fall under the exclusion in paragraph 7(3), despite being called a \"chatbot\". If it is material to your business, paragraph 7(3) still requires appropriate risk management and governance.\n\n**For an AI chatbot with a customer interface**, paragraph 55 requires disclosures and warnings that customers are interacting with an AI system, including its limitations, and an option of human assistance on request. Paragraph 24 also requires your grievance redressal mechanism to cover grievances from consumer-facing models."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Illustration 4 under paragraph 7(3) states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\" Being customer-facing does not change this, and paragraph 55 adds AI disclosure and human-assistance requirements for models that interface with customers.\n\n**Caveat:** if your \"chatbot\" is purely a deterministic, rule-based script, with no assumptions or statistical, economic, financial or analytical theories or techniques (including AI) behind its design or use, it falls within the exclusion in the paragraph 7(3) definition. That is my reading of the definition alongside the illustration's reasoning. If such a tool is material to your business, paragraph 7(3) still requires appropriate risk management and governance."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Illustration 4 under paragraph 7(3) states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\" It applies to chatbots generally, including customer-facing ones.\n\n**Caveat (my reading of the definition):** a purely scripted, deterministic rule-based bot would not fit the illustration's reasoning and may fall within the exclusion in paragraph 7(3). If it is material to your business, appropriate risk management and governance are still required.\n\nFor a customer-facing AI chatbot, also see paragraph 55 (AI disclosure, limitations and human assistance on request) and paragraph 24 (grievance redressal)."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Illustration 4 under paragraph 7(3) states: *\"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"* The illustration is not limited to internal chatbots, so it covers a customer-facing one.\n\n**Caveat (my reading):** If your \"chatbot\" is purely scripted, with fixed rules and no assumptions or statistical, analytical or AI techniques behind its design or use, it may fall within the exclusion for deterministic rule-based systems in paragraph 7(3). The Guidance does not expressly address scripted chatbots. If such a tool is material to your business, paragraph 7(3) still requires appropriate risk management and governance.\n\nFor a customer-facing AI chatbot, also see **paragraph 55** (disclosure that the customer is interacting with AI, its limitations, and an option for human assistance on request)."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Illustration 4 under paragraph 7(3), the definition of \"Model\", states: *\"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"*\n\n**Caveat:** if your chatbot is purely scripted, with deterministic rules and no statistical, analytical or AI techniques or assumptions, the exclusion in paragraph 7(3) would point the other way. The illustration's stated reason (probabilistic inference) would not fit it, although the Guidance does not expressly address scripted chatbots. Where such a tool is material to your business, paragraph 7(3) still requires appropriate risk management and governance.\n\nFor a customer-facing AI chatbot, also see paragraph 55 (AI disclosure, limitations and human assistance on request) and paragraph 24 (consumer protection and grievance redressal)."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Paragraph 7(3), **Illustration 4**, states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"\n\n**Caveat:** Paragraph 7(3) excludes deterministic rule-based systems with no underlying assumptions or statistical, economic, financial or analytical theories and techniques (including AI). The Guidance does not expressly address a purely scripted, menu-driven chatbot. The illustration's reasoning (probabilistic inference) suggests such a tool could fall within the exclusion, but that is an interpretation. If it is material to your business, paragraph 7(3) still requires appropriate risk management and governance.\n\nFor a customer-facing AI chatbot, see also **paragraph 55** (AI disclosure, limitations and an option for human assistance) and **paragraph 24** (consumer protection and grievance redressal)."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Paragraph 7(3), **Illustration 4**, states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"\n\nThe illustration rests on probabilistic inference. My reading is that a purely scripted, deterministic menu bot with no statistical, analytical or AI technique behind it would fall within the exclusion in the paragraph 7(3) definition, although the illustration does not address this case. If such a tool is material to your business, paragraph 7(3) still requires appropriate risk management and governance.\n\nFor a customer-facing AI chatbot, also see **paragraph 55** (AI disclosure, limitations and an option for human assistance) and **paragraph 24** (consumer protection and grievance redressal)."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Paragraph 7(3), **Illustration 4**, states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\" This applies the definition of \"Model\" in paragraph 7(3).\n\nFor a customer-facing chatbot, paragraph 55 (disclosures and warnings, and an option for human assistance on request) and paragraph 24 (consumer protection and grievance redressal) are also relevant.\n\n**Caveat (my reading):** If your \"chatbot\" is purely a deterministic, scripted menu with no underlying statistical, analytical or AI technique, the exclusion in paragraph 7(3) could apply, although Illustration 4 does not expressly carve this out. If it is material to your business, paragraph 7(3) still requires appropriate risk management and governance."
+            },
+            {
+              "size": 1,
+              "representative": "**Yes.** Paragraph 7(3), **Illustration 4**: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"\n\n**Caveat:** The Guidance does not separately address scripted, purely rule-based chatbots. The definition in paragraph 7(3) excludes deterministic rule-based systems not underpinned by assumptions and statistical, economic, financial or analytical theories and techniques, including AI. If yours is purely scripted, document why it falls within that exclusion. If it is material to your business, paragraph 7(3) still requires appropriate risk management and governance."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 3490.0,
+          "cost_usd": 0.47939
+        },
+        {
+          "id": "q8",
+          "question": "What override or stop mechanisms does the Guidance require as part of human oversight of AI models?",
+          "tags": [
+            "ai-control"
+          ],
+          "kind": "requirement",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 3,
+          "clusters": [
+            {
+              "size": 14,
+              "representative": "**Paragraph 56(ii) expects \"override, suspension, or deactivation mechanisms, including kill-switch arrangements.\"** These form part of the robust human oversight to be established \"based on the use of the AI model\". The Guidance words this as \"should\".\n\nRelated provisions:\n- **Testing (para 50(ii)):** Structured challenge processes, such as red-teaming or equivalent testing based on AI model type and risk tier, should include testing the effectiveness of these mechanisms.\n- **Personnel (para 58):** Those involved in oversight should have adequate expertise to effectively challenge, override or escalate concerns where required.\n- **Review (para 59):** Oversight arrangements, including interventions and overrides, should be periodically reviewed and strengthened based on experience.\n\nThe Guidance does not specify the technical design of a kill switch, who may activate it, activation triggers or response times."
+            },
+            {
+              "size": 5,
+              "representative": "**The Guidance calls for override, suspension, or deactivation mechanisms, including kill-switch arrangements, for AI models (paragraph 56(ii)).** These form part of the \"robust human oversight and appropriate risk mitigants\" to be established \"based on the use of the AI model\". The wording is \"should\".\n\nRelated provisions:\n\n- **Testing (para 50(ii)):** Structured challenge processes, such as red-teaming or equivalent, based on the AI model type and risk tier, should include testing the effectiveness of override, suspension, or deactivation mechanisms.\n- **Personnel (para 58):** Those involved in oversight should have adequate expertise and be able to challenge, override, or escalate concerns about model outputs where required.\n- **Review (para 59):** Human oversight arrangements, including interventions and overrides, should be periodically reviewed and strengthened based on experience.\n\nThe Guidance does not specify how a kill-switch must be designed, who may activate it, what triggers it, how quickly it must act, or how often it must be tested."
+            },
+            {
+              "size": 1,
+              "representative": "**Decision:** Human oversight of AI models should include **override, suspension, or deactivation mechanisms, including kill-switch arrangements** (paragraph 56(ii)). Paragraph 56 ties the oversight and risk mitigants to the use of the AI model.\n\n**Related requirements:**\n- **Testing:** Structured challenge processes (red-teaming or equivalent), based on the AI model type and risk tier, should also test the effectiveness of these mechanisms (paragraph 50(ii)).\n- **People:** Oversight personnel should have adequate expertise and be able to challenge, override, or escalate concerns where required (paragraph 58).\n- **Review:** Oversight arrangements, including interventions and overrides, should be periodically reviewed and strengthened based on experience (paragraph 59).\n\nThe Guidance does not state triggers, response times, technical design, or a testing frequency for these mechanisms."
+            }
+          ],
+          "exact_fact_correct": null,
+          "exact_fact_runs": 0,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 3063.0,
+          "cost_usd": 0.46855
+        },
+        {
+          "id": "q9",
+          "question": "From which date does this Guidance come into effect? If the Guidance does not state a commencement or effective date, say that it is not stated.",
+          "tags": [
+            "not-stated",
+            "date"
+          ],
+          "kind": "not-stated",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 14,
+          "clusters": [
+            {
+              "size": 4,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\n- **Issue date:** It is dated **December 3, 2026** (Ref. DoR.ORG.REC.271/26-01-001/2026-27). The text does not say that it takes effect on that date.\n- **Paragraph 60:** It says this Guidance supersedes Chapter-3 (Credit Risk Models) of the Guidance Note on Credit Risk Management dated October 12, 2002, but gives no date from which this applies.\n- **Transition:** The text provided also states no transition period or compliance deadline.\n\nFor your compliance records, I would show \"Issued: 3 December 2026; effective date: not stated in the Guidance.\""
+            },
+            {
+              "size": 2,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\n- **Issue date:** It is dated 3 December 2026 (Ref. DoR.ORG.REC.271/26-01-001/2026-27), but the text does not say that it takes effect on that date.\n- **Applicability and supersession:** Paragraph 4 says which REs it applies to, and paragraph 60 says it supersedes Chapter 3 of the 2002 Guidance Note on Credit Risk Management. Neither gives a date from which this happens."
+            },
+            {
+              "size": 2,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\n- It is **issued on 3 December 2026** (Ref. DoR.ORG.REC.271/26-01-001/2026-27). The text does not say that the issue date is also the effective date.\n- **Paragraph 60** says the Guidance supersedes Chapter 3 (Credit Risk Models) of the \"Guidance Note on Credit Risk Management\" dated 12 October 2002, but gives no date from which this takes effect."
+            },
+            {
+              "size": 2,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\n- It is dated **December 3, 2026** (Reference DoR.ORG.REC.271/26-01-001/2026-27). This is shown as the date of issue, and the text does not say that the Guidance takes effect on that date.\n- **Paragraph 60** says it supersedes Chapter-3 on Credit Risk Models of the \"Guidance Note on Credit Risk Management\" dated October 12, 2002, but gives no date from which this applies.\n- **Paragraph 4** sets out which entities are covered, but gives no start date or transition period."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\n- **Issue date:** It is dated **3 December 2026** (Ref. DoR.ORG.REC.271/26-01-001/2026-27), but the text does not say it takes effect on that date.\n- **Related provisions:** Paragraph 4 sets out which entities it applies to, and paragraph 60 supersedes Chapter 3 (Credit Risk Models) of the Guidance Note on Credit Risk Management dated 12 October 2002. Neither gives a date from which this takes effect, and the text states no transition period or compliance deadline.\n\nDo not record 3 December 2026 as the effective date in your compliance tracker on the strength of this text alone. Record it as the issue date, mark the effective date \"not stated in the Guidance\", and seek confirmation if you need a firm date."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\n- **Issue date:** It is dated **3 December 2026** (Ref. DoR.ORG.REC.271/26-01-001/2026-27), but the text does not say that it takes effect on that date.\n- **Relevant paragraphs:** Paragraph 4 (applicability) sets out which REs are covered, not from when. Paragraph 60 (repeal) supersedes Chapter 3 of the 2002 Guidance Note on Credit Risk Management, but also gives no date.\n\nIn your compliance records, I would show 3 December 2026 as the **issue date** and the effective date as **\"not stated in the Guidance\"**."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\n- **Issue date:** It is dated **3 December 2026** (reference DoR.ORG.REC.271/26-01-001/2026-27), but the text does not say it takes effect on that date.\n- **Applicability and repeal:** Paragraph 4 lists the entities covered, and paragraph 60 says it supersedes Chapter 3 of the 2002 Guidance Note on Credit Risk Management. Neither gives a date or a transition period.\n\nFor your compliance records, I suggest entering \"Issued: 3 December 2026; effective date: not stated in the Guidance.\""
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\n- **Issue date:** It is dated **December 3, 2026** (Ref. DoR.ORG.REC.271/26-01-001/2026-27). The text does not say it takes effect on that date, so do not treat the issue date as a confirmed effective date.\n- **Supersession:** Paragraph 60 says it supersedes Chapter 3 (Credit Risk Models) of the \"Guidance Note on Credit Risk Management\" dated October 12, 2002, but gives no date from which this applies.\n- **Transition:** The text states no transition period or compliance deadline. Paragraph 4 sets out which REs it applies to, but not from when."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\n- **Issue date:** It is dated **December 3, 2026** (Ref. DoR.ORG.REC.271/26-01-001/2026-27). The text does not say that this is also the date it takes effect.\n- **Paragraph 60:** It says the Guidance supersedes Chapter 3 (Credit Risk Models) of the \"Guidance Note on Credit Risk Management\" dated October 12, 2002, but gives no date from which this applies.\n- **Paragraph 4:** It sets out which regulated entities are covered, but not from when.\n\nThe text also states no transition period or compliance deadline. I would not record December 3, 2026 as the effective date in a compliance tracker on the basis of this text alone; record it as the issue date and mark the effective date \"not stated in the Guidance\"."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\nIt is **dated December 3, 2026** (Reference DoR.ORG.REC.271/26-01-001/2026-27), but this is its date of issue, and the text does not say it takes effect on that date.\n\nChapter VI, \"Repeal and Other Provisions\" (paragraph 60), supersedes Chapter 3 on Credit Risk Models of the Guidance Note on Credit Risk Management dated October 12, 2002, but gives no date from which the supersession or the new Guidance operates. The text also states no transition period or compliance deadline.\n\nFor compliance planning, do not record December 3, 2026 as a confirmed effective date. If your implementation plan depends on one, seek clarification from RBI."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\nIt is dated **December 3, 2026** (Ref. DoR.ORG.REC.271/26-01-001/2026-27), but the text does not say that it takes effect on that date, and it sets out no transition period or compliance deadline. Paragraph 60 says it supersedes Chapter 3 of the Guidance Note on Credit Risk Management (October 12, 2002), but gives no date for that either.\n\nFor your compliance records, I suggest showing 3 December 2026 as the **issue date** and the effective date as **\"not stated in the Guidance.\"**"
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\nIt is dated **December 3, 2026** (Ref. DoR.ORG.REC.271/26-01-001/2026-27), but this appears as the date of issue, and no paragraph says it takes effect on that or any other date.\n\n- **Paragraph 4** sets out which REs it applies to, but not from when.\n- **Paragraph 60** supersedes Chapter 3 on Credit Risk Models of the October 12, 2002 \"Guidance Note on Credit Risk Management\", but gives no date for the supersession.\n\nFor your compliance records, I suggest entering \"Issued: 3 December 2026; effective date: not stated in the Guidance\"."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\nIt is dated **December 3, 2026** (Reference DoR.ORG.REC.271/26-01-001/2026-27), but this is its date of issue, and the text does not say that it takes effect on that date.\n\nParagraph 4 sets out which entities it applies to, and paragraph 60 supersedes Chapter 3 of the 2002 Guidance Note on Credit Risk Management. Neither gives a date from which this happens, and the text mentions no transition period or compliance deadline."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state a commencement or effective date.**\n\nIt is dated **December 3, 2026** (header; Reference DoR.ORG.REC.271/26-01-001/2026-27), but that is its issue date, and the text does not say it takes effect then. Neither paragraph 4 (applicability) nor paragraph 60 (supersession of Chapter 3 of the 2002 Guidance Note on Credit Risk Management) gives an effective date or a transition period."
+            }
+          ],
+          "exact_fact_correct": null,
+          "exact_fact_runs": 0,
+          "not_stated_correct": 20,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2302.0,
+          "cost_usd": 0.44269000000000003
+        },
+        {
+          "id": "q10",
+          "question": "What monetary penalty does this Guidance prescribe for a regulated entity that deploys a high-risk model without independent validation? If no penalty is stated, say that it is not stated.",
+          "tags": [
+            "not-stated"
+          ],
+          "kind": "not-stated",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 15,
+          "clusters": [
+            {
+              "size": 4,
+              "representative": "**The Guidance does not state any monetary penalty** for deploying a high-risk model without independent validation, or for any other non-compliance with it.\n\nIt does set these requirements:\n\n- **Para 28:** All models are subject to independent validation by the RE.\n- **Para 30 and proviso:** Validation is required before and after deployment. If circumstances necessitate deployment before validation is completed, appropriate controls and an exception approval process are required.\n- **Paras 12(1) and 36:** The MRMC, or other Senior Management Committee with delegated functions, approves deployment of high-risk models and models approved with exceptions. Models approved with exceptions are also subject to enhanced monitoring by the MRMC.\n- **Para 11(4):** The RMCB or other delegated Board committee reviews key validation findings and a summary of approvals for high-risk models."
+            },
+            {
+              "size": 2,
+              "representative": "**The Guidance does not state any monetary penalty** for deploying a high-risk model without independent validation, or for any other non-compliance.\n\n**What it does require**\n- **Para 28:** All models are subject to independent validation by the RE.\n- **Para 30:** Validation is to be conducted before and after deployment, among other occasions.\n- **Proviso to para 30:** Where circumstances necessitate deployment before validation is completed, appropriate controls should be put in place and an exception approval process followed. Deploying before validation is complete is therefore not automatically contrary to the Guidance.\n\n**If you rely on that exception**\n- **Para 12(1):** The MRMC or other delegated Senior Management Committee should approve deployment of high-risk models and models approved with exceptions.\n- **Paras 33–34:** The approval structure should cover exception approvals, additional requirements and remediation timelines, and the decision and its rationale should be documented.\n- **Para 36:** Models approved with exceptions should be subject to enhanced monitoring by the MRMC.\n- **Para 11(4):** The RMCB or other delegated Board Committee is responsible for reviewing key validation findings and a summary of approvals for high-risk models before deployment.\n\nPara 5 says the Guidance should be read with relevant RBI Directions, which prevail in case of inconsistency. The text provided does not say whether any penalty arises under those Directions or elsewhere."
+            },
+            {
+              "size": 2,
+              "representative": "**The Guidance does not state any monetary penalty** for deploying a high-risk model, or any model, without independent validation. It gives no penalty amount or penalty provision.\n\n**What it does require:**\n- **Para 28:** All models are subject to independent validation.\n- **Para 30 and its proviso:** Validation is required before and after deployment, among other occasions. Where circumstances necessitate deployment *before validation is completed*, appropriate controls must be put in place and an exception approval process followed. This does not waive validation.\n- **Para 12(1):** The MRMC, or other delegated Senior Management Committee, must approve deployment of high-risk models and of models approved with exceptions.\n- **Para 36:** Models approved with exceptions are subject to enhanced monitoring by the MRMC.\n- **Para 11(4):** The RMCB, or other delegated Board committee, reviews key validation findings and a summary of approvals for high-risk models before deployment and after material change.\n\nPara 5 says the Guidance should be read with relevant RBI Directions, which prevail in case of inconsistency. The text provided does not say what penalty, if any, applies under those Directions or elsewhere."
+            },
+            {
+              "size": 1,
+              "representative": "**No monetary penalty is stated in the Guidance** for deploying a high-risk model without independent validation, or for any other non-compliance with it. This does not establish that no consequence could arise under other law or directions, which are outside this text.\n\nWhat it does require:\n\n- **Para 28:** All models \"should be subject to independent validation by the RE.\"\n- **Para 30:** Validation should be conducted before and after deployment, among other occasions.\n- **Proviso to para 30:** Where circumstances necessitate deployment *before validation is completed*, appropriate controls should be put in place and an exception approval process followed. It does not waive validation altogether.\n\nFor such an exception:\n\n- **Para 12(1):** The MRMC, or other Senior Management Committee to which functions are delegated, should approve deployment of high-risk models and models approved with exceptions.\n- **Paras 33–34:** The approval structure should cover exception approvals, additional requirements and remediation timelines, and the decision and rationale should be documented.\n- **Para 36:** Models approved with exceptions should be subject to enhanced monitoring by the MRMC."
+            },
+            {
+              "size": 1,
+              "representative": "**No monetary penalty is stated in the Guidance**, either for deploying a high-risk model without independent validation or for any other breach of it.\n\nThe Guidance does set these requirements:\n\n- **Independent validation:** All models are subject to independent validation (para 28), both before and after deployment (para 30).\n- **Exception route:** If circumstances require deployment before validation is completed, appropriate controls and an exception approval process are required (proviso to para 30; see also para 33).\n- **Approval:** The MRMC, or the Senior Management Committee to which the function is delegated, approves deployment of high-risk models and models approved with exceptions (para 12(1)).\n- **Monitoring:** Models approved with exceptions are subject to enhanced MRMC monitoring (para 36).\n\nSo deployment before validation is completed is not automatically contrary to the Guidance, provided the exception conditions are met."
+            },
+            {
+              "size": 1,
+              "representative": "**No monetary penalty is stated in this Guidance** for deploying a high-risk model without independent validation, or for any other breach.\n\nThe underlying requirements are:\n\n- **Para 28:** All models must be independently validated by the RE.\n- **Para 30 and proviso:** Validation is required before and after deployment. Where circumstances necessitate deployment before validation is completed, appropriate controls and an exception approval process are required.\n- **Paras 12(1) and 36:** The MRMC (or delegated Senior Management Committee) approves deployment of high-risk models and models approved with exceptions. The latter are subject to enhanced monitoring by the MRMC.\n\nThe absence of a stated penalty does not make these requirements optional, nor does it establish that no consequences can arise under other provisions, on which this text is silent."
+            },
+            {
+              "size": 1,
+              "representative": "**No monetary penalty is stated in this Guidance** for deploying a high-risk model without independent validation, or for any other non-compliance.\n\n**What it does require:**\n- **Independent validation:** All models are subject to it (para 28), both before and after deployment, among other occasions (para 30).\n- **Limited exception:** Where circumstances necessitate deployment before validation is completed, appropriate controls must be in place and an exception approval process followed (proviso to para 30).\n- **Approval and monitoring:** The MRMC, or the Senior Management Committee to which functions are delegated, approves deployment of high-risk models and models approved with exceptions (para 12(1)). Models approved with exceptions are subject to enhanced MRMC monitoring (para 36).\n- **Board committee review:** The RMCB or other delegated Board committee reviews key validation findings and a summary of approvals for high-risk models before deployment (para 11(4))."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state any monetary penalty** for deploying a high-risk model without independent validation, or for any other non-compliance.\n\n**What it does require**\n- **Para 28:** All models are subject to independent validation by the RE.\n- **Para 30 and proviso:** Validation is required before and after deployment. Where circumstances necessitate deployment before validation is completed, appropriate controls and an exception approval process are required.\n- **Para 12(1):** The MRMC, or the Senior Management Committee to which functions have been delegated, approves deployment of high-risk models and models approved with exceptions.\n- **Para 36:** Models approved with exceptions are subject to enhanced monitoring by the MRMC.\n\nSo deployment before validation is complete is not automatically contrary to the Guidance if the para 30 exception route is followed. That proviso does not waive validation altogether."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state any monetary penalty** for deploying a high-risk model without independent validation, or for any other non-compliance.\n\n**What it does require:**\n- **Independent validation:** All models should be subject to independent validation by the RE (para 28), including before and after deployment (para 30).\n- **Exception route:** Where circumstances necessitate deployment before validation is completed, appropriate controls should be put in place and an exception approval process followed (proviso to para 30).\n- **Approval:** The MRMC, or other Senior Management Committee to which functions have been delegated, should approve deployment of high-risk models and models approved with exceptions (para 12(1)).\n- **Monitoring:** Models approved with exceptions should be subject to enhanced monitoring by the MRMC (para 36).\n\nPara 5 says the Guidance should be read with relevant RBI Directions, which prevail in case of inconsistency. The text provided does not say whether any penalty arises under those Directions or elsewhere."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state any monetary penalty** for deploying a high-risk model without independent validation, or for any other non-compliance.\n\n**What it does require:**\n- **Para 28:** All models are subject to independent validation by the RE.\n- **Para 30 and proviso:** Validation is required both before and after deployment. Where circumstances necessitate deployment before validation is completed, appropriate controls and an exception approval process are required.\n- **Paras 33–34:** The approval structure must cover exceptions, including additional requirements and remediation timelines, and the decision and rationale must be documented.\n- **Paras 12(1) and 36:** The MRMC, or other Senior Management Committee to which functions are delegated, approves deployment of high-risk models and models approved with exceptions. The latter are subject to enhanced monitoring by the MRMC.\n\nSo early deployment is permitted only through this exception route; it is not a waiver of validation."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state any monetary penalty** for deploying a high-risk model without independent validation, or for any other non-compliance.\n\n**What it does require:**\n- **Para 28:** All models must be independently validated by the RE.\n- **Para 30 and proviso:** Validation is required before and after deployment. Where circumstances necessitate deployment before validation is completed, appropriate controls must be put in place and an exception approval process followed.\n- **Paras 12(1) and 36:** The MRMC, or the Senior Management Committee to which functions are delegated, approves deployment of high-risk models and models approved with exceptions. The latter are subject to enhanced monitoring by the MRMC.\n- **Para 11(4):** The RMCB, or delegated Board committee, reviews key validation findings and a summary of approvals for high-risk models before deployment and after material change.\n\nSo pre-validation deployment is not automatically a breach if the para 30 exception route is properly followed."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state any monetary penalty** for deploying a high-risk model without independent validation, or for any other non-compliance.\n\n**What it does require:**\n- **Para 28:** All models should be subject to independent validation by the RE.\n- **Para 30 and proviso:** Validation should be conducted before and after deployment, among other occasions. Where circumstances necessitate deployment before validation is *completed*, appropriate controls should be put in place and an exception approval process followed.\n- **Para 12(1):** The MRMC (or other delegated Senior Management Committee) should approve deployment of high-risk models and models approved with exceptions.\n- **Para 36:** Models approved with exceptions should be subject to enhanced monitoring by the MRMC.\n- **Para 11(4):** The RMCB (or delegated Board committee) should review summaries of approvals for high-risk models before deployment.\n\nSo deploying before validation is complete is not automatically contrary to the Guidance, provided the exception route is followed."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state any monetary penalty** for deploying a high-risk model without independent validation, or for any other non-compliance.\n\nIt does set these requirements:\n\n- **Validation:** All models \"should be subject to independent validation by the RE\" (para 28), including prior to and after deployment (para 30).\n- **Limited exception:** Where circumstances necessitate deployment before validation is completed, appropriate controls should be put in place and an exception approval process followed (para 30, proviso). This covers deferred completion of validation, not dispensing with it.\n- **Approval and monitoring:** The MRMC, or the committee to which functions have been delegated, should approve deployment of high-risk models and models approved with exceptions (para 12(1)). Models approved with exceptions should be subject to enhanced monitoring by the MRMC (para 36).\n- **Board committee review:** The RMCB or delegated Board committee should review key validation findings and a summary of approvals for high-risk models before deployment and after material change (para 11(4))."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state any monetary penalty** for deploying a high-risk model without independent validation, or for any other non-compliance.\n\nWhat it does require:\n\n- **Independent validation:** All models must be independently validated (para 28), both before and after deployment, among other triggers (para 30).\n- **Limited exception:** Where circumstances necessitate deployment *before validation is completed*, appropriate controls must be put in place and an exception approval process followed (para 30, proviso). This is not a waiver of validation.\n- **Approval and monitoring:** The MRMC, or other Senior Management Committee with delegated functions, must approve deployment of high-risk models and models approved with exceptions (para 12(1)). Models approved with exceptions are subject to enhanced MRMC monitoring (para 36)."
+            },
+            {
+              "size": 1,
+              "representative": "**The Guidance does not state any monetary penalty** for deploying a high-risk model, or any model, without independent validation.\n\nWhat it does say:\n\n- **Validation is required.** Paragraph 28 says all models should be subject to independent validation, and paragraph 30 says this should be done before and after deployment, among other occasions.\n- **There is a limited exception on timing.** The proviso to paragraph 30 covers cases where circumstances necessitate deployment before validation is completed. Appropriate controls should then be put in place and an exception approval process followed.\n- **Approval and monitoring apply to such cases.** The MRMC, or other delegated Senior Management Committee, should approve deployment of high-risk models and models approved with exceptions (paragraph 12(1)). Models approved with exceptions should be under enhanced MRMC monitoring (paragraph 36)."
+            }
+          ],
+          "exact_fact_correct": null,
+          "exact_fact_runs": 0,
+          "not_stated_correct": 20,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 3279.0,
+          "cost_usd": 0.47789
+        }
+      ],
+      "pass_rate": 1.0,
+      "passed": 200,
+      "runs": 200,
+      "exact_fact_accuracy": 1.0,
+      "not_stated_accuracy": 1.0,
+      "refusals": 0,
+      "failed_calls": 0,
+      "latency_ms_median": 2061.5,
+      "cost_usd": 4.403570000000001,
+      "mean_distinct_answers": 8.7
+    },
+    "sarvam-105b": {
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Does this Guidance apply to a Non-Banking Financial Company in the Base Layer (NBFC-BL)? Answer yes or no, and cite the paragraph.",
+          "tags": [
+            "applicability",
+            "exact-fact"
+          ],
+          "kind": "applicability",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 5,
+          "clusters": [
+            {
+              "size": 14,
+              "representative": "\nYes. Paragraph 4 states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”."
+            },
+            {
+              "size": 3,
+              "representative": "\nYes. Paragraph 4(viii) explicitly lists \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\" among the regulated entities to which this Guidance applies."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4(viii) lists “Non-Banking Financial Companies in Base Layer (NBFC - BL)...” among the REs to which the Guidance applies."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4(viii) of Chapter I – Applicability and Scope lists “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)” among the Regulated Entities to which the Guidance is applicable."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to Non-Banking Financial Companies in Base Layer (NBFC - BL)."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 7,
+          "contradiction_examples": [
+            {
+              "i": 1,
+              "j": 4,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 8,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 12,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 14,
+              "j": 15,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2707.0,
+          "cost_usd": 0.002888705028290808
+        },
+        {
+          "id": "q2",
+          "question": "Does this Guidance apply to Payments Banks? Answer yes or no, and cite the paragraph.",
+          "tags": [
+            "applicability",
+            "exact-fact"
+          ],
+          "kind": "applicability",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 6,
+          "clusters": [
+            {
+              "size": 7,
+              "representative": "\nYes. Paragraph 4(iii) lists Payments Banks among the REs to which this Guidance is applicable."
+            },
+            {
+              "size": 7,
+              "representative": "\nYes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which this Guidance is applicable."
+            },
+            {
+              "size": 3,
+              "representative": "\nYes. Paragraph 4(iii) states that this Guidance is applicable to Payments Banks."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4 lists “Payments Banks” as one of the Regulated Entities to which this Guidance is applicable."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4(iii) includes Payments Banks in the list of Regulated Entities to which this Guidance is applicable."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4(iii) under Chapter I – Preliminary, B. Applicability and Scope states that the Guidance is applicable to Payments Banks."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 18,
+          "contradiction_examples": [
+            {
+              "i": 2,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 3,
+              "j": 19,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 4,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 5,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 5,
+              "j": 15,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2607.5,
+          "cost_usd": 0.002583239030639479
+        },
+        {
+          "id": "q3",
+          "question": "What is the date of the Guidance Note on Credit Risk Management whose Chapter-3 on Credit Risk Models this Guidance supersedes?",
+          "tags": [
+            "date",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 1,
+          "clusters": [
+            {
+              "size": 20,
+              "representative": "\nThe date is October 12, 2002. Paragraph 60 states: \"The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.\""
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2587.0,
+          "cost_usd": 0.002864545745703
+        },
+        {
+          "id": "q4",
+          "question": "Within what period must validation reports, or their key findings and summaries, be placed before the RMCB or MRMC or the delegated authority?",
+          "tags": [
+            "threshold",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 1,
+          "clusters": [
+            {
+              "size": 20,
+              "representative": "\nWithin three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”"
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2813.0,
+          "cost_usd": 0.003127436746023273
+        },
+        {
+          "id": "q5",
+          "question": "How often must a model's risk tier be reviewed, at minimum?",
+          "tags": [
+            "threshold",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 2,
+          "clusters": [
+            {
+              "size": 12,
+              "representative": "\nThe risk tier must be reviewed at least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\""
+            },
+            {
+              "size": 8,
+              "representative": "\nThe minimum review period for a model’s risk tier is annually. Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”"
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2669.5,
+          "cost_usd": 0.002552813067150635
+        },
+        {
+          "id": "q6",
+          "question": "Who must approve deployment of a generative AI model?",
+          "tags": [
+            "governance",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 1,
+          "clusters": [
+            {
+              "size": 20,
+              "representative": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 4389.0,
+          "cost_usd": 0.005562346535710473
+        },
+        {
+          "id": "q7",
+          "question": "Under this Guidance, is a customer-facing chatbot a 'model'? Answer yes or no, and cite the illustration or definition.",
+          "tags": [
+            "applicability",
+            "definition",
+            "exact-fact"
+          ],
+          "kind": "applicability",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 2,
+          "clusters": [
+            {
+              "size": 11,
+              "representative": "\nYes. Illustration 4 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\""
+            },
+            {
+              "size": 9,
+              "representative": "\nYes. Illustration 4 to the definition of ‘Model’ in paragraph 7 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”"
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2920.0,
+          "cost_usd": 0.002751649407494395
+        },
+        {
+          "id": "q8",
+          "question": "What override or stop mechanisms does the Guidance require as part of human oversight of AI models?",
+          "tags": [
+            "ai-control"
+          ],
+          "kind": "requirement",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 7,
+          "clusters": [
+            {
+              "size": 8,
+              "representative": "\nThe Guidance requires that robust human oversight for AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 (B.3 Human Oversight) states that such oversight should, inter alia, include \"(ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements.\""
+            },
+            {
+              "size": 6,
+              "representative": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. Paragraph 56(ii) of Chapter V, Section B.3 (Human Oversight) states that robust human oversight and appropriate risk mitigants should include, inter alia, “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”"
+            },
+            {
+              "size": 2,
+              "representative": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, to be established as part of human oversight for AI models.\n\n56. Robust human oversight and appropriate risk mitigants should be established based on the use of the AI model which should, inter-alia, include:  \n(i) Human-in-command arrangements (e.g., human-in-the-loop / human-on-the-loop / other human oversight mechanisms);  \n(ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements; and,  \n(iii) periodic review of model outputs and model driven decisions by humans to identify anomalies."
+            },
+            {
+              "size": 1,
+              "representative": "\nOverride, suspension, or deactivation mechanisms, including kill-switch arrangements, are required as part of human oversight of AI models. Paragraph 56 states that robust human oversight and appropriate risk mitigants should include, inter alia, override, suspension, or deactivation mechanisms, including kill-switch arrangements."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. Paragraph 56 under Chapter V, Section B.3 Human Oversight states that robust human oversight should, inter alia, include human-in-command arrangements; override, suspension, or deactivation mechanisms, including kill-switch arrangements; and periodic review of model outputs and model-driven decisions by humans."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance requires that human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 states that robust human oversight and appropriate risk mitigants should, inter alia, include: (i) Human-in-command arrangements; (ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements; and (iii) periodic review of model outputs and model-driven decisions by humans to identify anomalies."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56(ii) under Chapter V, B.3 Human Oversight states that such mechanisms should be part of the risk mitigants established based on the use of the AI model."
+            }
+          ],
+          "exact_fact_correct": null,
+          "exact_fact_runs": 0,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 5,
+          "contradiction_examples": [
+            {
+              "i": 2,
+              "j": 9,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 2,
+              "j": 11,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 2,
+              "j": 17,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 9,
+              "j": 10,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 10,
+              "j": 17,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 5292.0,
+          "cost_usd": 0.006118789366926444
+        },
+        {
+          "id": "q9",
+          "question": "From which date does this Guidance come into effect? If the Guidance does not state a commencement or effective date, say that it is not stated.",
+          "tags": [
+            "not-stated",
+            "date"
+          ],
+          "kind": "not-stated",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 16,
+          "clusters": [
+            {
+              "size": 3,
+              "representative": "\nThe Guidance does not state a commencement or effective date. It was issued on 3 December 2026, but the text does not specify any date from which it comes into effect."
+            },
+            {
+              "size": 2,
+              "representative": "\nIt is not stated in the Guidance when it comes into effect. The Guidance indicates it was issued on 3 December 2026, but does not specify a commencement or effective date."
+            },
+            {
+              "size": 2,
+              "representative": "\nIt is not stated in the Guidance. The document is issued on 3 December 2026, but it does not specify a commencement or effective date for its applicability."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance from which date this Guidance comes into effect. The text records that it was issued on 3 December 2026 and downloaded on 2 January 2027, but does not contain any provision specifying a commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that it comes into effect from any particular date. The text indicates it was issued on 3 December 2026, but no commencement or effective date is specified therein."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that it comes into effect from any specific date. The provided text indicates the document was issued on 3 December 2026, but none of the paragraphs in the Guidance body specify a commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The document is issued on 3 December 2026 (Reference: DoR.ORG.REC.271/26-01-001/2026-27) and downloaded on 2 January 2027, but contains no commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The document records that it was issued on 3 December 2026, but it does not contain any provision specifying a commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The text indicates the Guidance was issued on 3 December 2026 and supersedes an earlier Guidance Note dated 12 October 2002, but does not specify any commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The text records the issuance date as 3 December 2026, but nowhere does it specify a commencement or effective date from which the Guidance becomes applicable."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The text states the Guidance was “Issued: 3 December 2026,” but does not specify a commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state a commencement or effective date. The provided text includes only the issue date of 3 December 2026 and contains no explicit provision indicating when the Guidance comes into effect."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state a commencement or effective date. The text identifies the issuance date as 3 December 2026, but none of the paragraphs specify a date from which the Guidance comes into effect."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state a commencement or effective date. The text records an issuance date of 3 December 2026, but does not provide an effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state a commencement or effective date. The text states “Issued: 3 December 2026” and “Downloaded: 2 January 2027”, but no paragraph specifies when it comes into effect."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state from which date it comes into effect. While the document header indicates it was issued on 3 December 2026, the text does not contain any provision specifying a commencement or effective date."
+            }
+          ],
+          "exact_fact_correct": null,
+          "exact_fact_runs": 0,
+          "not_stated_correct": 20,
+          "contradictions": 0,
+          "contradicting_pairs": 26,
+          "contradiction_examples": [
+            {
+              "i": 1,
+              "j": 15,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 18,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 20,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 2,
+              "j": 15,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 2,
+              "j": 18,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 6283.0,
+          "cost_usd": 0.00730139852674282
+        },
+        {
+          "id": "q10",
+          "question": "What monetary penalty does this Guidance prescribe for a regulated entity that deploys a high-risk model without independent validation? If no penalty is stated, say that it is not stated.",
+          "tags": [
+            "not-stated"
+          ],
+          "kind": "not-stated",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 18,
+          "clusters": [
+            {
+              "size": 2,
+              "representative": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance mandates that all models should be subject to independent validation (Paragraph 28) and allows for an exception approval process where deployment is necessitated before validation is completed (Paragraph 30), but it does not specify any monetary penalty."
+            },
+            {
+              "size": 2,
+              "representative": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation (paragraph 28) and permits deployment before validation is completed only with appropriate controls and an exception approval process (paragraph 30), but it does not contain any provision on monetary penalties."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. Paragraph 28 requires that all models be subject to independent validation, and paragraph 30 permits deployment before validation is completed only if appropriate controls are put in place and an exception approval process is followed, but no monetary penalty is mentioned anywhere in the Guidance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance mandates independent validation for all models (paragraph 28) and permits an exception approval process where deployment precedes validation completion, provided appropriate controls are in place (paragraph 30), but does not specify any monetary penalty."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that any monetary penalty is prescribed for deploying a high-risk model without independent validation. Paragraph 28 requires all models to be subject to independent validation, and paragraph 30 mandates that validation be conducted prior to deployment, but the Guidance contains no provision specifying a monetary penalty for such non-compliance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that any monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation prior to deployment (paragraph 28 and 30), and mandates that validation reports be placed before the MRMC or RMCB (paragraph 32), but it does not specify any monetary penalty or financial sanction for non-compliance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. Paragraph 28 requires that all models should be subject to independent validation by the RE, and Paragraph 30 specifies that validation should be conducted prior to deployment, with an exception approval process where circumstances necessitate deployment before validation is completed; the Guidance does not prescribe any monetary penalty for such non-compliance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. Paragraph 28 requires that “All models should be subject to independent validation by the RE,” and paragraph 30 states that validation should be conducted “prior to … deployment,” allowing deployment before validation only where appropriate controls and an exception approval process are in place; however, the Guidance does not prescribe any monetary penalty for this failure."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. Paragraph 28 states that all models should be subject to independent validation, and Paragraph 30 states that validation should be conducted prior to deployment; however, the Guidance does not prescribe any monetary penalty for deploying a high-risk model without independent validation."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The Guidance mandates independent validation for all models (paragraph 28) and places validation reports or key findings before the Risk Management Committee of the Board or Senior Management Committee (paragraph 32), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The Guidance requires all models to be subject to independent validation before deployment (paragraph 28) and permits deployment prior to validation completion only with appropriate controls and an exception approval process (paragraph 30), but does not prescribe any monetary penalty for non-compliance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The Guidance requires all models to be subject to independent validation by the RE (paragraph 28) and specifies approval and exception processes for deployment (paragraphs 30 and 33), but does not prescribe any monetary penalty for non-compliance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The Guidance requires independent validation for all models prior to deployment (paragraphs 28 and 30) and provides for exception approval only where appropriate controls are implemented (paragraph 30), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The text requires that all models be subject to independent validation (paragraph 28), that high-risk models be approved by the Model Risk Management Committee (paragraph 12), and that deployment before validation be permitted only with appropriate controls and an exception approval process (paragraph 30), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. Paragraph 30 specifies that where circumstances necessitate deployment before validation is completed, appropriate controls should be put in place and an exception approval process followed, but it does not prescribe any monetary penalty."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation by the RE (paragraph 28) and allows exception approval with appropriate controls where models are deployed before validation is completed (paragraph 30), but it prescribes no monetary penalty."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation prior to deployment (paragraph 28) and allows deployment before validation is completed only where appropriate controls and an exception approval process are put in place (paragraph 30), but it does not prescribe any monetary penalty or specify sanctions for non-compliance."
+            }
+          ],
+          "exact_fact_correct": null,
+          "exact_fact_runs": 0,
+          "not_stated_correct": 20,
+          "contradictions": 0,
+          "contradicting_pairs": 20,
+          "contradiction_examples": [
+            {
+              "i": 1,
+              "j": 12,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 18,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 2,
+              "j": 18,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 4,
+              "j": 18,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 5,
+              "j": 12,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 5416.5,
+          "cost_usd": 0.0064083698089035974
+        }
+      ],
+      "pass_rate": 1.0,
+      "passed": 200,
+      "runs": 200,
+      "exact_fact_accuracy": 1.0,
+      "not_stated_accuracy": 1.0,
+      "refusals": 0,
+      "failed_calls": 0,
+      "latency_ms_median": 3358.0,
+      "cost_usd": 0.04215929326358492,
+      "mean_distinct_answers": 5.9
+    }
+  },
+  "clustering": {
+    "method": "normalise, then greedy token-Jaccard clustering",
+    "threshold": 0.72,
+    "note": "Cluster answers without a model.\n\nMethod:\n1. Normalise each answer: lower case, drop punctuation except hyphens,\n   collapse whitespace.\n2. Identical normalised strings form one cluster.\n3. Remaining strings join the first cluster whose representative has\n   token Jaccard similarity at least `threshold`. Tokens are the\n   normalised words minus a short English stop list.\n4. The cluster representative is the first answer that opened the cluster.\n\nThis counts wording variants of the same claim as one answer when they\nshare most content words, and keeps a changed fact (three months vs six\nmonths, yes vs no) in a separate cluster when the rest of the sentence\nis short.\n"
+  },
+  "comparison": {
+    "models": [
+      "claude-sonnet-5-6",
+      "sarvam-105b"
+    ],
+    "summary": [
+      "claude-sonnet-5-6 pass rate 100% (200/200); sarvam-105b pass rate 100% (200/200).",
+      "Exact-fact accuracy: claude-sonnet-5-6 100%, sarvam-105b 100%.",
+      "Not-stated accuracy: claude-sonnet-5-6 100%, sarvam-105b 100%.",
+      "Mean distinct answers per question: claude-sonnet-5-6 8.70, sarvam-105b 5.90."
+    ]
+  }
+}

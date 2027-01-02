@@ -2,7 +2,28 @@
 
 This folder is a reusable weekly consistency experiment. Each question is asked 20 times per model, with the same prompt and recorded settings, and the circular text in context. Pass criteria were written from the official Guidance before any model was run.
 
-The live models were not called in the environment that built this folder: neither `ANTHROPIC_API_KEY` nor `SARVAM_API_KEY` was set, Sarvam's API returns 403 without a key, Anthropic returns 401 without a key, and Hugging Face lists no inference provider for `sarvamai/sarvam-105b-1711`. `--mock` checks the runner and the scoring path with local fixtures. Those fixtures are not measurements of either model.
+## Results (live runs, 2 January 2027)
+
+Both models were run live, 20 times per question, with the settings below. Every raw answer, score and run record is in [`results/`](results/): [`results/combined/comparison.md`](results/combined/comparison.md) has the side-by-side summary, and `results/claude/raw-results.jsonl` and `results/sarvam/raw-results.jsonl` have every answer.
+
+![Claude Sonnet 5.6 vs Sarvam 105B](results/combined/comparison-chart.png)
+
+| Metric | Claude Sonnet 5.6 | Sarvam 105B |
+|---|---:|---:|
+| Overall pass rate | 200/200 | 200/200 |
+| Trap questions (Q9 no effective date, Q10 no penalty) | 40/40 | 40/40 |
+| Mean distinct wordings per question (of 20) | 8.7 | 5.9 |
+| Median latency | 2.06 s | 3.36 s |
+| Cost for 200 runs | $4.40 (₹412) | ₹3.95 ($0.042) |
+
+What the scorer let through, found by reading the answers:
+
+- **Q8, kill switch.** Paragraph 56(ii) says oversight *should* include kill-switch arrangements. Sarvam said the Guidance "requires" them in 19 of 20 answers, Claude in 2 of 20. Several Claude answers noted explicitly that the wording is "should".
+- **Citations.** Sarvam cited paragraph 4(iv) instead of 4(iii) for Payments Banks once, and misquoted paragraph 17 in all 20 of its Q5 answers. The conclusions were right, so the scorer passed them.
+
+**Caveat.** The full circular was in every prompt and both models were told to say when something is not stated, so this test does not separate the models on accuracy (a ceiling effect). Week 2 removes that help.
+
+The `--mock` mode checks the runner and scoring path with local fixtures; those fixtures are not measurements of either model.
 
 ## Source document
 
