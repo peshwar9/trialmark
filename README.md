@@ -219,6 +219,12 @@ runs the same circular-to-obligations extraction 20 times and writes a one-page 
 of how often the required duties and deadlines stay the same. `python3
 examples/rbi-debit-hold-compliance/run_demo.py --mock` checks that path with no API key.
 
+A weekly public series lives in [`experiments/weekly/`](experiments/weekly). Week 1 asks
+Sarvam 105B and Claude Sonnet 5.6 the same ten questions about RBI's December 2026
+model-risk Guidance, 20 times each. `python3
+experiments/weekly/2027-01-week1-rbi-sarvam-vs-claude/run.py --mock --score` checks that
+path with no API key.
+
 ## Compare models on your own questions
 
 This configuration compares two Claude models, gives each the whole source document, and has a

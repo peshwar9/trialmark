@@ -7,3 +7,4 @@ build/
 .pytest_cache/
 examples/config-run-record.json
 examples/rbi-debit-hold-compliance/out/
+experiments/weekly/**/out/

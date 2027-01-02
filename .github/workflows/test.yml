@@ -17,6 +17,7 @@ jobs:
       - run: trialmark run examples/config.json --by-tag --yes
       - run: trialmark gate examples/config-run-record.json --model perfect-model
       - run: python3 examples/rbi-debit-hold-compliance/run_demo.py --mock --output-dir /tmp/rbi-debit-hold
+      - run: python3 experiments/weekly/2027-01-week1-rbi-sarvam-vs-claude/run.py --mock --score --output-dir /tmp/week1-rbi
       - name: Every starter writes and estimates with no SDK or key
         run: |
           for t in qa extraction classification summarisation calculation; do
