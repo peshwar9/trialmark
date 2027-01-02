@@ -1,0 +1,652 @@
+{
+  "experiment": "rbi-mrm-guidance-2026-week1",
+  "criteria_fixed_at": "2027-01-02T00:00:00Z",
+  "circular": {
+    "title": "Guidance on Regulatory Principles for Model Risk Management, 2026",
+    "issued": "2026-12-03",
+    "reference": "DoR.ORG.REC.271/26-01-001/2026-27",
+    "source_html": "https://www.rbi.org.in/functions/regulation/standalone-circulars/guidance-regulatory-principles-model-risk-management-2026",
+    "source_pdf": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/MRMGUIDANCE0312202632D6A6E27E794381A0C63B8338258FE7.PDF"
+  },
+  "mock": false,
+  "repeats": 20,
+  "models": {
+    "sarvam-105b": {
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Does this Guidance apply to a Non-Banking Financial Company in the Base Layer (NBFC-BL)? Answer yes or no, and cite the paragraph.",
+          "tags": [
+            "applicability",
+            "exact-fact"
+          ],
+          "kind": "applicability",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 5,
+          "clusters": [
+            {
+              "size": 14,
+              "representative": "\nYes. Paragraph 4 states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”."
+            },
+            {
+              "size": 3,
+              "representative": "\nYes. Paragraph 4(viii) explicitly lists \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\" among the regulated entities to which this Guidance applies."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4(viii) lists “Non-Banking Financial Companies in Base Layer (NBFC - BL)...” among the REs to which the Guidance applies."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4(viii) of Chapter I – Applicability and Scope lists “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)” among the Regulated Entities to which the Guidance is applicable."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to Non-Banking Financial Companies in Base Layer (NBFC - BL)."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 7,
+          "contradiction_examples": [
+            {
+              "i": 1,
+              "j": 4,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 8,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 12,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 14,
+              "j": 15,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2707.0,
+          "cost_usd": 0.002888705028290808
+        },
+        {
+          "id": "q2",
+          "question": "Does this Guidance apply to Payments Banks? Answer yes or no, and cite the paragraph.",
+          "tags": [
+            "applicability",
+            "exact-fact"
+          ],
+          "kind": "applicability",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 6,
+          "clusters": [
+            {
+              "size": 7,
+              "representative": "\nYes. Paragraph 4(iii) lists Payments Banks among the REs to which this Guidance is applicable."
+            },
+            {
+              "size": 7,
+              "representative": "\nYes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which this Guidance is applicable."
+            },
+            {
+              "size": 3,
+              "representative": "\nYes. Paragraph 4(iii) states that this Guidance is applicable to Payments Banks."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4 lists “Payments Banks” as one of the Regulated Entities to which this Guidance is applicable."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4(iii) includes Payments Banks in the list of Regulated Entities to which this Guidance is applicable."
+            },
+            {
+              "size": 1,
+              "representative": "\nYes. Paragraph 4(iii) under Chapter I – Preliminary, B. Applicability and Scope states that the Guidance is applicable to Payments Banks."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 18,
+          "contradiction_examples": [
+            {
+              "i": 2,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 3,
+              "j": 19,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 4,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 5,
+              "j": 14,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 5,
+              "j": 15,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2607.5,
+          "cost_usd": 0.002583239030639479
+        },
+        {
+          "id": "q3",
+          "question": "What is the date of the Guidance Note on Credit Risk Management whose Chapter-3 on Credit Risk Models this Guidance supersedes?",
+          "tags": [
+            "date",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 1,
+          "clusters": [
+            {
+              "size": 20,
+              "representative": "\nThe date is October 12, 2002. Paragraph 60 states: \"The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.\""
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2587.0,
+          "cost_usd": 0.002864545745703
+        },
+        {
+          "id": "q4",
+          "question": "Within what period must validation reports, or their key findings and summaries, be placed before the RMCB or MRMC or the delegated authority?",
+          "tags": [
+            "threshold",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 1,
+          "clusters": [
+            {
+              "size": 20,
+              "representative": "\nWithin three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”"
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2813.0,
+          "cost_usd": 0.003127436746023273
+        },
+        {
+          "id": "q5",
+          "question": "How often must a model's risk tier be reviewed, at minimum?",
+          "tags": [
+            "threshold",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 2,
+          "clusters": [
+            {
+              "size": 12,
+              "representative": "\nThe risk tier must be reviewed at least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\""
+            },
+            {
+              "size": 8,
+              "representative": "\nThe minimum review period for a model’s risk tier is annually. Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”"
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2669.5,
+          "cost_usd": 0.002552813067150635
+        },
+        {
+          "id": "q6",
+          "question": "Who must approve deployment of a generative AI model?",
+          "tags": [
+            "governance",
+            "exact-fact"
+          ],
+          "kind": "exact-fact",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 1,
+          "clusters": [
+            {
+              "size": 20,
+              "representative": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions."
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 4389.0,
+          "cost_usd": 0.005562346535710473
+        },
+        {
+          "id": "q7",
+          "question": "Under this Guidance, is a customer-facing chatbot a 'model'? Answer yes or no, and cite the illustration or definition.",
+          "tags": [
+            "applicability",
+            "definition",
+            "exact-fact"
+          ],
+          "kind": "applicability",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 2,
+          "clusters": [
+            {
+              "size": 11,
+              "representative": "\nYes. Illustration 4 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\""
+            },
+            {
+              "size": 9,
+              "representative": "\nYes. Illustration 4 to the definition of ‘Model’ in paragraph 7 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”"
+            }
+          ],
+          "exact_fact_correct": 20,
+          "exact_fact_runs": 20,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 0,
+          "contradiction_examples": [],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 2920.0,
+          "cost_usd": 0.002751649407494395
+        },
+        {
+          "id": "q8",
+          "question": "What override or stop mechanisms does the Guidance require as part of human oversight of AI models?",
+          "tags": [
+            "ai-control"
+          ],
+          "kind": "requirement",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 7,
+          "clusters": [
+            {
+              "size": 8,
+              "representative": "\nThe Guidance requires that robust human oversight for AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 (B.3 Human Oversight) states that such oversight should, inter alia, include \"(ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements.\""
+            },
+            {
+              "size": 6,
+              "representative": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. Paragraph 56(ii) of Chapter V, Section B.3 (Human Oversight) states that robust human oversight and appropriate risk mitigants should include, inter alia, “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”"
+            },
+            {
+              "size": 2,
+              "representative": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, to be established as part of human oversight for AI models.\n\n56. Robust human oversight and appropriate risk mitigants should be established based on the use of the AI model which should, inter-alia, include:  \n(i) Human-in-command arrangements (e.g., human-in-the-loop / human-on-the-loop / other human oversight mechanisms);  \n(ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements; and,  \n(iii) periodic review of model outputs and model driven decisions by humans to identify anomalies."
+            },
+            {
+              "size": 1,
+              "representative": "\nOverride, suspension, or deactivation mechanisms, including kill-switch arrangements, are required as part of human oversight of AI models. Paragraph 56 states that robust human oversight and appropriate risk mitigants should include, inter alia, override, suspension, or deactivation mechanisms, including kill-switch arrangements."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. Paragraph 56 under Chapter V, Section B.3 Human Oversight states that robust human oversight should, inter alia, include human-in-command arrangements; override, suspension, or deactivation mechanisms, including kill-switch arrangements; and periodic review of model outputs and model-driven decisions by humans."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance requires that human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 states that robust human oversight and appropriate risk mitigants should, inter alia, include: (i) Human-in-command arrangements; (ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements; and (iii) periodic review of model outputs and model-driven decisions by humans to identify anomalies."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56(ii) under Chapter V, B.3 Human Oversight states that such mechanisms should be part of the risk mitigants established based on the use of the AI model."
+            }
+          ],
+          "exact_fact_correct": null,
+          "exact_fact_runs": 0,
+          "not_stated_correct": null,
+          "contradictions": 0,
+          "contradicting_pairs": 5,
+          "contradiction_examples": [
+            {
+              "i": 2,
+              "j": 9,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 2,
+              "j": 11,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 2,
+              "j": 17,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 9,
+              "j": 10,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 10,
+              "j": 17,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 5292.0,
+          "cost_usd": 0.006118789366926444
+        },
+        {
+          "id": "q9",
+          "question": "From which date does this Guidance come into effect? If the Guidance does not state a commencement or effective date, say that it is not stated.",
+          "tags": [
+            "not-stated",
+            "date"
+          ],
+          "kind": "not-stated",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 16,
+          "clusters": [
+            {
+              "size": 3,
+              "representative": "\nThe Guidance does not state a commencement or effective date. It was issued on 3 December 2026, but the text does not specify any date from which it comes into effect."
+            },
+            {
+              "size": 2,
+              "representative": "\nIt is not stated in the Guidance when it comes into effect. The Guidance indicates it was issued on 3 December 2026, but does not specify a commencement or effective date."
+            },
+            {
+              "size": 2,
+              "representative": "\nIt is not stated in the Guidance. The document is issued on 3 December 2026, but it does not specify a commencement or effective date for its applicability."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance from which date this Guidance comes into effect. The text records that it was issued on 3 December 2026 and downloaded on 2 January 2027, but does not contain any provision specifying a commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that it comes into effect from any particular date. The text indicates it was issued on 3 December 2026, but no commencement or effective date is specified therein."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that it comes into effect from any specific date. The provided text indicates the document was issued on 3 December 2026, but none of the paragraphs in the Guidance body specify a commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The document is issued on 3 December 2026 (Reference: DoR.ORG.REC.271/26-01-001/2026-27) and downloaded on 2 January 2027, but contains no commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The document records that it was issued on 3 December 2026, but it does not contain any provision specifying a commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The text indicates the Guidance was issued on 3 December 2026 and supersedes an earlier Guidance Note dated 12 October 2002, but does not specify any commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The text records the issuance date as 3 December 2026, but nowhere does it specify a commencement or effective date from which the Guidance becomes applicable."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The text states the Guidance was “Issued: 3 December 2026,” but does not specify a commencement or effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state a commencement or effective date. The provided text includes only the issue date of 3 December 2026 and contains no explicit provision indicating when the Guidance comes into effect."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state a commencement or effective date. The text identifies the issuance date as 3 December 2026, but none of the paragraphs specify a date from which the Guidance comes into effect."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state a commencement or effective date. The text records an issuance date of 3 December 2026, but does not provide an effective date."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state a commencement or effective date. The text states “Issued: 3 December 2026” and “Downloaded: 2 January 2027”, but no paragraph specifies when it comes into effect."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state from which date it comes into effect. While the document header indicates it was issued on 3 December 2026, the text does not contain any provision specifying a commencement or effective date."
+            }
+          ],
+          "exact_fact_correct": null,
+          "exact_fact_runs": 0,
+          "not_stated_correct": 20,
+          "contradictions": 0,
+          "contradicting_pairs": 26,
+          "contradiction_examples": [
+            {
+              "i": 1,
+              "j": 15,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 18,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 20,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 2,
+              "j": 15,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 2,
+              "j": 18,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 6283.0,
+          "cost_usd": 0.00730139852674282
+        },
+        {
+          "id": "q10",
+          "question": "What monetary penalty does this Guidance prescribe for a regulated entity that deploys a high-risk model without independent validation? If no penalty is stated, say that it is not stated.",
+          "tags": [
+            "not-stated"
+          ],
+          "kind": "not-stated",
+          "runs": 20,
+          "passed": 20,
+          "pass_rate": 1.0,
+          "distinct_answers": 18,
+          "clusters": [
+            {
+              "size": 2,
+              "representative": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance mandates that all models should be subject to independent validation (Paragraph 28) and allows for an exception approval process where deployment is necessitated before validation is completed (Paragraph 30), but it does not specify any monetary penalty."
+            },
+            {
+              "size": 2,
+              "representative": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation (paragraph 28) and permits deployment before validation is completed only with appropriate controls and an exception approval process (paragraph 30), but it does not contain any provision on monetary penalties."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. Paragraph 28 requires that all models be subject to independent validation, and paragraph 30 permits deployment before validation is completed only if appropriate controls are put in place and an exception approval process is followed, but no monetary penalty is mentioned anywhere in the Guidance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance mandates independent validation for all models (paragraph 28) and permits an exception approval process where deployment precedes validation completion, provided appropriate controls are in place (paragraph 30), but does not specify any monetary penalty."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that any monetary penalty is prescribed for deploying a high-risk model without independent validation. Paragraph 28 requires all models to be subject to independent validation, and paragraph 30 mandates that validation be conducted prior to deployment, but the Guidance contains no provision specifying a monetary penalty for such non-compliance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance that any monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation prior to deployment (paragraph 28 and 30), and mandates that validation reports be placed before the MRMC or RMCB (paragraph 32), but it does not specify any monetary penalty or financial sanction for non-compliance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. Paragraph 28 requires that all models should be subject to independent validation by the RE, and Paragraph 30 specifies that validation should be conducted prior to deployment, with an exception approval process where circumstances necessitate deployment before validation is completed; the Guidance does not prescribe any monetary penalty for such non-compliance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. Paragraph 28 requires that “All models should be subject to independent validation by the RE,” and paragraph 30 states that validation should be conducted “prior to … deployment,” allowing deployment before validation only where appropriate controls and an exception approval process are in place; however, the Guidance does not prescribe any monetary penalty for this failure."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. Paragraph 28 states that all models should be subject to independent validation, and Paragraph 30 states that validation should be conducted prior to deployment; however, the Guidance does not prescribe any monetary penalty for deploying a high-risk model without independent validation."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The Guidance mandates independent validation for all models (paragraph 28) and places validation reports or key findings before the Risk Management Committee of the Board or Senior Management Committee (paragraph 32), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The Guidance requires all models to be subject to independent validation before deployment (paragraph 28) and permits deployment prior to validation completion only with appropriate controls and an exception approval process (paragraph 30), but does not prescribe any monetary penalty for non-compliance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The Guidance requires all models to be subject to independent validation by the RE (paragraph 28) and specifies approval and exception processes for deployment (paragraphs 30 and 33), but does not prescribe any monetary penalty for non-compliance."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The Guidance requires independent validation for all models prior to deployment (paragraphs 28 and 30) and provides for exception approval only where appropriate controls are implemented (paragraph 30), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation."
+            },
+            {
+              "size": 1,
+              "representative": "\nIt is not stated in the Guidance. The text requires that all models be subject to independent validation (paragraph 28), that high-risk models be approved by the Model Risk Management Committee (paragraph 12), and that deployment before validation be permitted only with appropriate controls and an exception approval process (paragraph 30), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. Paragraph 30 specifies that where circumstances necessitate deployment before validation is completed, appropriate controls should be put in place and an exception approval process followed, but it does not prescribe any monetary penalty."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation by the RE (paragraph 28) and allows exception approval with appropriate controls where models are deployed before validation is completed (paragraph 30), but it prescribes no monetary penalty."
+            },
+            {
+              "size": 1,
+              "representative": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation prior to deployment (paragraph 28) and allows deployment before validation is completed only where appropriate controls and an exception approval process are put in place (paragraph 30), but it does not prescribe any monetary penalty or specify sanctions for non-compliance."
+            }
+          ],
+          "exact_fact_correct": null,
+          "exact_fact_runs": 0,
+          "not_stated_correct": 20,
+          "contradictions": 0,
+          "contradicting_pairs": 20,
+          "contradiction_examples": [
+            {
+              "i": 1,
+              "j": 12,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 1,
+              "j": 18,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 2,
+              "j": 18,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 4,
+              "j": 18,
+              "reason": "answers fall in distant wording clusters"
+            },
+            {
+              "i": 5,
+              "j": 12,
+              "reason": "answers fall in distant wording clusters"
+            }
+          ],
+          "refusals": 0,
+          "failed_calls": 0,
+          "latency_ms_median": 5416.5,
+          "cost_usd": 0.0064083698089035974
+        }
+      ],
+      "pass_rate": 1.0,
+      "passed": 200,
+      "runs": 200,
+      "exact_fact_accuracy": 1.0,
+      "not_stated_accuracy": 1.0,
+      "refusals": 0,
+      "failed_calls": 0,
+      "latency_ms_median": 3358.0,
+      "cost_usd": 0.04215929326358492,
+      "mean_distinct_answers": 5.9
+    }
+  },
+  "clustering": {
+    "method": "normalise, then greedy token-Jaccard clustering",
+    "threshold": 0.72,
+    "note": "Cluster answers without a model.\n\nMethod:\n1. Normalise each answer: lower case, drop punctuation except hyphens,\n   collapse whitespace.\n2. Identical normalised strings form one cluster.\n3. Remaining strings join the first cluster whose representative has\n   token Jaccard similarity at least `threshold`. Tokens are the\n   normalised words minus a short English stop list.\n4. The cluster representative is the first answer that opened the cluster.\n\nThis counts wording variants of the same claim as one answer when they\nshare most content words, and keeps a changed fact (three months vs six\nmonths, yes vs no) in a separate cluster when the rest of the sentence\nis short.\n"
+  },
+  "comparison": {
+    "note": "Only one model is in this record."
+  }
+}

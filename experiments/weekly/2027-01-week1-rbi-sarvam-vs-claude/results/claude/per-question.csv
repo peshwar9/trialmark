@@ -1,0 +1,11 @@
+case_id,question,runs,passed,pass_rate,distinct_clusters,exact_unique_answers
+q1,"Does this Guidance apply to a Non-Banking Financial Company in the Base Layer (NBFC-BL)? Answer yes or no, and cite the paragraph.",20,20,1.0,11,19
+q2,"Does this Guidance apply to Payments Banks? Answer yes or no, and cite the paragraph.",20,20,1.0,3,13
+q3,What is the date of the Guidance Note on Credit Risk Management whose Chapter-3 on Credit Risk Models this Guidance supersedes?,20,20,1.0,4,19
+q4,"Within what period must validation reports, or their key findings and summaries, be placed before the RMCB or MRMC or the delegated authority?",20,20,1.0,1,13
+q5,"How often must a model's risk tier be reviewed, at minimum?",20,20,1.0,4,20
+q6,Who must approve deployment of a generative AI model?,20,20,1.0,14,20
+q7,"Under this Guidance, is a customer-facing chatbot a 'model'? Answer yes or no, and cite the illustration or definition.",20,20,1.0,18,20
+q8,What override or stop mechanisms does the Guidance require as part of human oversight of AI models?,20,20,1.0,3,20
+q9,"From which date does this Guidance come into effect? If the Guidance does not state a commencement or effective date, say that it is not stated.",20,20,1.0,14,20
+q10,"What monetary penalty does this Guidance prescribe for a regulated entity that deploys a high-risk model without independent validation? If no penalty is stated, say that it is not stated.",20,20,1.0,15,20

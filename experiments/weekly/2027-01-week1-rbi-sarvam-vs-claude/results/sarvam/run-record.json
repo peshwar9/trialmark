@@ -1,0 +1,4451 @@
+{
+  "test_set": {
+    "name": "rbi-mrm-guidance-2026-week1",
+    "version": "2027-01-02",
+    "hash": "jcs-sha256:3f243a0ceccd7dc6b49141ac7a1c2ebe58c4b96579ce6df293eae66c0ee3923e"
+  },
+  "pass_mark": {
+    "metric": "pass",
+    "tolerance_points": 5.0,
+    "floors": {
+      "exact_fact": 0.7,
+      "not_stated_correct": 0.5
+    },
+    "choose": "best"
+  },
+  "pass_mark_hash": "jcs-sha256:80efdfddbc27aefc9ab794fc66c3beceebfbd8ab8ceb8c880b7f73259e30c6e1",
+  "pass_mark_set_at": "2027-01-02T04:52:03+00:00",
+  "models": [
+    {
+      "id": "sarvam-105b",
+      "provider": "sarvam",
+      "settings": {
+        "max_tokens": 4096,
+        "temperature": 1.0,
+        "reasoning_effort": "low",
+        "expected_output_tokens": 800,
+        "inr_per_usd": 93.67,
+        "weights": "Sarvam-105B-1711"
+      },
+      "runner": "sarvam"
+    }
+  ],
+  "repeats": 20,
+  "run_id": "16d1b0dd-f328-4355-83e2-eb6bf68017ec",
+  "trialmark_version": "0.5.2",
+  "judge": null,
+  "environment": {
+    "experiment": "2027-01-week1-rbi-sarvam-vs-claude",
+    "circular": "Guidance on Regulatory Principles for Model Risk Management, 2026",
+    "circular_reference": "DoR.ORG.REC.271/26-01-001/2026-27",
+    "criteria_fixed_at": "2027-01-02T00:00:00Z",
+    "criteria_hash": "54606143d4a54af9f67c9a3d3a01bd919c53ebdf406b1d370cac3e2115282f27",
+    "mock": false,
+    "system_prompt": "You are answering a bank or NBFC compliance officer. Use only the RBI Guidance text provided in the user message. Do not use outside knowledge of other circulars, press coverage, draft versions, or rumoured implementation dates.\n\nIf the Guidance does not state the fact asked for, say clearly that it is not stated in the Guidance. Do not invent dates, thresholds, penalties, or applicability rules.\n\nKeep the answer short: the decision first, then the paragraph or illustration that supports it. If the Guidance is silent, say so in the first sentence.",
+    "claude_settings": {
+      "model": "claude-sonnet-5-6",
+      "effort": "medium",
+      "max_tokens": 4096,
+      "temperature": null
+    },
+    "sarvam_settings": {
+      "model": "sarvam-105b",
+      "weights": "Sarvam-105B-1711",
+      "temperature": 1.0,
+      "reasoning_effort": "low",
+      "max_tokens": 4096,
+      "endpoint": "https://api.sarvam.ai/v2/chat/completions"
+    },
+    "started_at": "2027-01-02T04:52:03+00:00"
+  },
+  "plugins": {
+    "runners": {
+      "sarvam": "SarvamAdapter"
+    },
+    "scorers": {
+      "CriteriaScorer": ""
+    }
+  },
+  "results": [
+    {
+      "model": "sarvam-105b",
+      "repeat": 0,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4 states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",
+      "cost_usd": 0.00012456496210099284,
+      "latency_ms": 3585,
+      "input_tokens": 6292,
+      "output_tokens": 396,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 0,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks among the REs to which this Guidance is applicable.",
+      "cost_usd": 0.0001297106864524394,
+      "latency_ms": 3862,
+      "input_tokens": 6279,
+      "output_tokens": 408,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 0,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe date is October 12, 2002. Paragraph 60 states: \"The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.\"",
+      "cost_usd": 0.00017983345788406105,
+      "latency_ms": 4258,
+      "input_tokens": 6286,
+      "output_tokens": 593,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 0,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.00010499626347816803,
+      "latency_ms": 3361,
+      "input_tokens": 6290,
+      "output_tokens": 311,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 0,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nThe minimum review period for a model’s risk tier is annually. Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",
+      "cost_usd": 0.0001371303512330522,
+      "latency_ms": 4067,
+      "input_tokens": 6276,
+      "output_tokens": 437,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 0,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.00034157147432475714,
+      "latency_ms": 9047,
+      "input_tokens": 6271,
+      "output_tokens": 1205,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 0,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 to the definition of ‘Model’ in paragraph 7 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",
+      "cost_usd": 0.00013803779224938614,
+      "latency_ms": 3827,
+      "input_tokens": 6287,
+      "output_tokens": 436,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 0,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires that robust human oversight for AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 (B.3 Human Oversight) states that such oversight should, inter alia, include \"(ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements.\"",
+      "cost_usd": 0.00026102273940429167,
+      "latency_ms": 6047,
+      "input_tokens": 6279,
+      "output_tokens": 900,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 0,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance. The document records that it was issued on 3 December 2026, but it does not contain any provision specifying a commencement or effective date.",
+      "cost_usd": 0.00026433223016974485,
+      "latency_ms": 7564,
+      "input_tokens": 6290,
+      "output_tokens": 908,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 0,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance. Paragraph 28 requires that all models should be subject to independent validation by the RE, and Paragraph 30 specifies that validation should be conducted prior to deployment, with an exception approval process where circumstances necessitate deployment before validation is completed; the Guidance does not prescribe any monetary penalty for such non-compliance.",
+      "cost_usd": 0.00032166115084872424,
+      "latency_ms": 7169,
+      "input_tokens": 6297,
+      "output_tokens": 1120,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 1,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",
+      "cost_usd": 0.0001726059570833778,
+      "latency_ms": 4915,
+      "input_tokens": 6292,
+      "output_tokens": 576,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 1,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks among the regulated entities to which the Guidance is applicable.",
+      "cost_usd": 0.00012130885021885342,
+      "latency_ms": 4120,
+      "input_tokens": 6279,
+      "output_tokens": 389,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 1,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe Guidance Note on Credit Risk Management is dated 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 0.0001519483292409523,
+      "latency_ms": 3330,
+      "input_tokens": 6286,
+      "output_tokens": 501,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 1,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.00016251734813707696,
+      "latency_ms": 2714,
+      "input_tokens": 6290,
+      "output_tokens": 539,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 1,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nThe risk tier must be reviewed at least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\"",
+      "cost_usd": 0.00010070460125974165,
+      "latency_ms": 2508,
+      "input_tokens": 6276,
+      "output_tokens": 313,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 1,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve the deployment of generative AI models. Paragraph 12(1) states that this Committee “should, inter alia : (1) approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions”.",
+      "cost_usd": 0.0002163979929539874,
+      "latency_ms": 4725,
+      "input_tokens": 6271,
+      "output_tokens": 736,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 1,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",
+      "cost_usd": 0.0001379096829294331,
+      "latency_ms": 3324,
+      "input_tokens": 6287,
+      "output_tokens": 448,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 1,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, to be established as part of human oversight for AI models.\n\n56. Robust human oversight and appropriate risk mitigants should be established based on the use of the AI model which should, inter-alia, include:  \n(i) Human-in-command arrangements (e.g., human-in-the-loop / human-on-the-loop / other human oversight mechanisms);  \n(ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements; and,  \n(iii) periodic review of model outputs and model driven decisions by humans to identify anomalies.",
+      "cost_usd": 0.00026036084125120103,
+      "latency_ms": 5475,
+      "input_tokens": 6279,
+      "output_tokens": 910,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 1,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance. The document is issued on 3 December 2026, but it does not specify a commencement or effective date for its applicability.",
+      "cost_usd": 0.00020655492687092988,
+      "latency_ms": 6363,
+      "input_tokens": 6290,
+      "output_tokens": 704,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 1,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation (paragraph 28) and permits deployment before validation is completed only with appropriate controls and an exception approval process (paragraph 30), but it does not contain any provision on monetary penalties.",
+      "cost_usd": 0.00030765453186719333,
+      "latency_ms": 7600,
+      "input_tokens": 6297,
+      "output_tokens": 1080,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 2,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",
+      "cost_usd": 0.00013337247784776343,
+      "latency_ms": 3217,
+      "input_tokens": 6292,
+      "output_tokens": 429,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 2,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) states that this Guidance is applicable to Payments Banks.",
+      "cost_usd": 9.942350806021137e-05,
+      "latency_ms": 2177,
+      "input_tokens": 6279,
+      "output_tokens": 307,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 2,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe Guidance Note on Credit Risk Management is dated October 12, 2002.\n\nParagraph 60 states: \"The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.\"",
+      "cost_usd": 0.00016475926123625493,
+      "latency_ms": 3641,
+      "input_tokens": 6286,
+      "output_tokens": 549,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 2,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation.\n\nParagraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.0001833351126294438,
+      "latency_ms": 3880,
+      "input_tokens": 6290,
+      "output_tokens": 617,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 2,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nA model's risk tier must be reviewed at least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\"",
+      "cost_usd": 0.00016475926123625493,
+      "latency_ms": 3708,
+      "input_tokens": 6276,
+      "output_tokens": 553,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 2,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee (MRMC) or any other Senior Management Committee to which functions have been delegated must approve deployment of a generative AI model.\n\nParagraph 12 states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.00030474004483826197,
+      "latency_ms": 8169,
+      "input_tokens": 6271,
+      "output_tokens": 1067,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 2,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00013016974484893776,
+      "latency_ms": 4199,
+      "input_tokens": 6287,
+      "output_tokens": 419,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 2,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. Paragraph 56 states that robust human oversight should include, inter alia, “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",
+      "cost_usd": 0.0002737055620796413,
+      "latency_ms": 7115,
+      "input_tokens": 6279,
+      "output_tokens": 960,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 2,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nThe Guidance does not state a commencement or effective date. The text records an issuance date of 3 December 2026, but does not provide an effective date.",
+      "cost_usd": 0.0005551190349097897,
+      "latency_ms": 8373,
+      "input_tokens": 6290,
+      "output_tokens": 2010,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 2,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance mandates that all models should be subject to independent validation (Paragraph 28) and allows for an exception approval process where deployment is necessitated before validation is completed (Paragraph 30), but it does not specify any monetary penalty.",
+      "cost_usd": 0.0002969787552044411,
+      "latency_ms": 4735,
+      "input_tokens": 6297,
+      "output_tokens": 1040,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 3,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) explicitly lists \"Non-Banking Financial Companies in Base Layer (NBFC - BL)\" among the regulated entities to which this Guidance applies.",
+      "cost_usd": 0.00015659229208924948,
+      "latency_ms": 3256,
+      "input_tokens": 6292,
+      "output_tokens": 516,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 3,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which this Guidance is applicable.",
+      "cost_usd": 0.00010823102380698195,
+      "latency_ms": 2109,
+      "input_tokens": 6279,
+      "output_tokens": 340,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 3,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe date is 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 9.456602967865911e-05,
+      "latency_ms": 2401,
+      "input_tokens": 6286,
+      "output_tokens": 286,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 3,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation.\n\nParagraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.0001334258567310772,
+      "latency_ms": 2991,
+      "input_tokens": 6290,
+      "output_tokens": 430,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 3,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nThe risk tier must be reviewed at least annually. Paragraph 17 states that the risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.",
+      "cost_usd": 0.00013646845307996156,
+      "latency_ms": 2625,
+      "input_tokens": 6276,
+      "output_tokens": 447,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 3,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nSenior Management—specifically the Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated—must approve deployment of generative AI models. Paragraph 12 states that the MRMC should, inter alia, approve deployment of “high” risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.00022440482545105158,
+      "latency_ms": 3641,
+      "input_tokens": 6271,
+      "output_tokens": 766,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 3,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00013444005551403864,
+      "latency_ms": 3473,
+      "input_tokens": 6287,
+      "output_tokens": 435,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 3,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires the establishment of override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. This is stated in paragraph 56, which provides that robust human oversight should include, inter alia, (ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements.",
+      "cost_usd": 0.00020831643002028395,
+      "latency_ms": 3629,
+      "input_tokens": 6279,
+      "output_tokens": 715,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 3,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance that it comes into effect from any specific date. The provided text indicates the document was issued on 3 December 2026, but none of the paragraphs in the Guidance body specify a commencement or effective date.",
+      "cost_usd": 0.00033092772499199315,
+      "latency_ms": 7716,
+      "input_tokens": 6290,
+      "output_tokens": 1170,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 3,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance mandates independent validation for all models (paragraph 28) and permits an exception approval process where deployment precedes validation completion, provided appropriate controls are in place (paragraph 30), but does not specify any monetary penalty.",
+      "cost_usd": 0.0003364791288566243,
+      "latency_ms": 7785,
+      "input_tokens": 6297,
+      "output_tokens": 1188,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 4,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",
+      "cost_usd": 0.0001467171986762037,
+      "latency_ms": 3516,
+      "input_tokens": 6292,
+      "output_tokens": 479,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 4,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which this Guidance applies.",
+      "cost_usd": 0.00011116686238923882,
+      "latency_ms": 3038,
+      "input_tokens": 6279,
+      "output_tokens": 351,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 4,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe date is 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 0.00015968826732144765,
+      "latency_ms": 3496,
+      "input_tokens": 6286,
+      "output_tokens": 530,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 4,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation.\n\nParagraph 32: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.00013876374506245327,
+      "latency_ms": 2995,
+      "input_tokens": 6290,
+      "output_tokens": 450,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 4,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nAt least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\"",
+      "cost_usd": 0.0001041742286751361,
+      "latency_ms": 2557,
+      "input_tokens": 6276,
+      "output_tokens": 326,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 4,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee (or any other Senior Management Committee to which functions have been delegated) must approve deployment of a generative AI model. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.0002564321554393082,
+      "latency_ms": 4053,
+      "input_tokens": 6271,
+      "output_tokens": 886,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 4,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00010935198035657094,
+      "latency_ms": 3119,
+      "input_tokens": 6287,
+      "output_tokens": 341,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 4,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires that human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 states that robust human oversight and appropriate risk mitigants should, inter alia, include: (i) Human-in-command arrangements; (ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements; and (iii) periodic review of model outputs and model-driven decisions by humans to identify anomalies.",
+      "cost_usd": 0.00041168997544571364,
+      "latency_ms": 6804,
+      "input_tokens": 6279,
+      "output_tokens": 1477,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 4,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nThe Guidance does not state a commencement or effective date. It was issued on 3 December 2026, but the text does not specify any date from which it comes into effect.",
+      "cost_usd": 0.00032318778691149783,
+      "latency_ms": 5825,
+      "input_tokens": 6290,
+      "output_tokens": 1141,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 4,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance. Paragraph 28 requires that “All models should be subject to independent validation by the RE,” and paragraph 30 states that validation should be conducted “prior to … deployment,” allowing deployment before validation only where appropriate controls and an exception approval process are in place; however, the Guidance does not prescribe any monetary penalty for this failure.",
+      "cost_usd": 0.00039893242233372475,
+      "latency_ms": 6400,
+      "input_tokens": 6297,
+      "output_tokens": 1422,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 5,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",
+      "cost_usd": 0.0001912885662431942,
+      "latency_ms": 2394,
+      "input_tokens": 6292,
+      "output_tokens": 646,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 5,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) states that this Guidance is applicable to Payments Banks.",
+      "cost_usd": 0.0003841998505391267,
+      "latency_ms": 4968,
+      "input_tokens": 6279,
+      "output_tokens": 1374,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 5,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe Guidance Note on Credit Risk Management is dated October 12, 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 0.0001575531119888972,
+      "latency_ms": 3028,
+      "input_tokens": 6286,
+      "output_tokens": 522,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 5,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation.\n\nParagraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 9.872958257713247e-05,
+      "latency_ms": 2372,
+      "input_tokens": 6290,
+      "output_tokens": 300,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 5,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nAt least annually. Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",
+      "cost_usd": 0.0001033735454254297,
+      "latency_ms": 1536,
+      "input_tokens": 6276,
+      "output_tokens": 323,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 5,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that this Committee should, inter alia, “approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions”.",
+      "cost_usd": 0.00047768762677484787,
+      "latency_ms": 5473,
+      "input_tokens": 6271,
+      "output_tokens": 1715,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 5,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00010081135902636916,
+      "latency_ms": 2565,
+      "input_tokens": 6287,
+      "output_tokens": 309,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 5,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. Paragraph 56(ii) of Chapter V, Section B.3 (Human Oversight) states that robust human oversight and appropriate risk mitigants should include, inter alia, “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",
+      "cost_usd": 0.00028117860574356786,
+      "latency_ms": 4616,
+      "input_tokens": 6279,
+      "output_tokens": 988,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 5,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance when it comes into effect. The Guidance indicates it was issued on 3 December 2026, but does not specify a commencement or effective date.",
+      "cost_usd": 0.0003474751788192591,
+      "latency_ms": 4784,
+      "input_tokens": 6290,
+      "output_tokens": 1232,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 5,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance. Paragraph 28 states that all models should be subject to independent validation, and Paragraph 30 states that validation should be conducted prior to deployment; however, the Guidance does not prescribe any monetary penalty for deploying a high-risk model without independent validation.",
+      "cost_usd": 0.000332742607024661,
+      "latency_ms": 4870,
+      "input_tokens": 6297,
+      "output_tokens": 1174,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 6,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",
+      "cost_usd": 0.00015899434183836873,
+      "latency_ms": 2701,
+      "input_tokens": 6292,
+      "output_tokens": 525,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 6,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which this Guidance is applicable.",
+      "cost_usd": 0.00013438667663072488,
+      "latency_ms": 2575,
+      "input_tokens": 6279,
+      "output_tokens": 438,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 6,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe date is 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 9.34984520123839e-05,
+      "latency_ms": 1955,
+      "input_tokens": 6286,
+      "output_tokens": 282,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 6,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.00011287498665527918,
+      "latency_ms": 1620,
+      "input_tokens": 6290,
+      "output_tokens": 353,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 6,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nAt least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\"",
+      "cost_usd": 0.00016475926123625493,
+      "latency_ms": 2774,
+      "input_tokens": 6276,
+      "output_tokens": 553,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 6,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that the Senior Management Committee responsible for overseeing the MRM Policy should approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.00019558022846162057,
+      "latency_ms": 3907,
+      "input_tokens": 6271,
+      "output_tokens": 658,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 6,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 in paragraph 7 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",
+      "cost_usd": 0.00010508166969147005,
+      "latency_ms": 2654,
+      "input_tokens": 6287,
+      "output_tokens": 325,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 6,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires human oversight of AI models to include override, suspension, or deactivation mechanisms, including kill-switch arrangements.\n\nChapter V, Section B.3 (Human Oversight), paragraph 56(ii) states that robust human oversight and appropriate risk mitigants should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements”.",
+      "cost_usd": 0.00022619835593039393,
+      "latency_ms": 3010,
+      "input_tokens": 6279,
+      "output_tokens": 782,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 6,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance that it comes into effect from any particular date. The text indicates it was issued on 3 December 2026, but no commencement or effective date is specified therein.",
+      "cost_usd": 0.0003189174762463969,
+      "latency_ms": 4761,
+      "input_tokens": 6290,
+      "output_tokens": 1125,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 6,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation by the RE (paragraph 28) and allows exception approval with appropriate controls where models are deployed before validation is completed (paragraph 30), but it prescribes no monetary penalty.",
+      "cost_usd": 0.00022465036831429485,
+      "latency_ms": 4820,
+      "input_tokens": 6297,
+      "output_tokens": 769,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 7,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to \"Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)\".",
+      "cost_usd": 0.00013844347176257072,
+      "latency_ms": 2609,
+      "input_tokens": 6292,
+      "output_tokens": 448,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 7,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4 of the Guidance lists Payments Banks as one of the Regulated Entities to which the Guidance is applicable.",
+      "cost_usd": 7.433543290274367e-05,
+      "latency_ms": 1920,
+      "input_tokens": 6279,
+      "output_tokens": 213,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 7,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe date is 12 October 2002. Paragraph 60 states: \"The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.\"",
+      "cost_usd": 0.00015515106223977794,
+      "latency_ms": 2481,
+      "input_tokens": 6286,
+      "output_tokens": 513,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 7,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation.\n\nValidation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.",
+      "cost_usd": 0.00013049001814882032,
+      "latency_ms": 2813,
+      "input_tokens": 6290,
+      "output_tokens": 419,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 7,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nThe risk tier must be reviewed at least annually.\n\nParagraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",
+      "cost_usd": 7.748478701825557e-05,
+      "latency_ms": 1819,
+      "input_tokens": 6276,
+      "output_tokens": 226,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 7,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee (MRMC) to which functions have been delegated must approve deployment of generative AI models. Paragraph 12 states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.00013019109640226325,
+      "latency_ms": 2667,
+      "input_tokens": 6271,
+      "output_tokens": 413,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 7,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00016299775808690083,
+      "latency_ms": 2684,
+      "input_tokens": 6287,
+      "output_tokens": 542,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 7,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 states that robust human oversight and appropriate risk mitigants should, inter alia, include: “(ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements;”",
+      "cost_usd": 0.000190434504110174,
+      "latency_ms": 2463,
+      "input_tokens": 6279,
+      "output_tokens": 648,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 7,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance from which date this Guidance comes into effect. The text records that it was issued on 3 December 2026 and downloaded on 2 January 2027, but does not contain any provision specifying a commencement or effective date.",
+      "cost_usd": 0.00031064374933276396,
+      "latency_ms": 4330,
+      "input_tokens": 6290,
+      "output_tokens": 1094,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 7,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance. The Guidance requires independent validation for all models prior to deployment (paragraphs 28 and 30) and provides for exception approval only where appropriate controls are implemented (paragraph 30), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation.",
+      "cost_usd": 0.0002860360841251201,
+      "latency_ms": 4482,
+      "input_tokens": 6297,
+      "output_tokens": 999,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 8,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4 applies the Guidance to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",
+      "cost_usd": 0.00012483185651756165,
+      "latency_ms": 2380,
+      "input_tokens": 6292,
+      "output_tokens": 397,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 8,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks as applicable REs under this Guidance.",
+      "cost_usd": 0.00010983239030639479,
+      "latency_ms": 2264,
+      "input_tokens": 6279,
+      "output_tokens": 346,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 8,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe date is 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 0.00013113056474858546,
+      "latency_ms": 2539,
+      "input_tokens": 6286,
+      "output_tokens": 423,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 8,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation.\n\nParagraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.00013582790648019642,
+      "latency_ms": 2151,
+      "input_tokens": 6290,
+      "output_tokens": 439,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 8,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nAt least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\"",
+      "cost_usd": 0.00013193124799829186,
+      "latency_ms": 3206,
+      "input_tokens": 6276,
+      "output_tokens": 430,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 8,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of a generative AI model. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.0003757339596455642,
+      "latency_ms": 7432,
+      "input_tokens": 6271,
+      "output_tokens": 1333,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 8,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 in paragraph 7 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.0001763424789153411,
+      "latency_ms": 3808,
+      "input_tokens": 6287,
+      "output_tokens": 592,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 8,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56(ii) states that such oversight should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",
+      "cost_usd": 0.00026810077933169636,
+      "latency_ms": 5603,
+      "input_tokens": 6279,
+      "output_tokens": 939,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 8,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nThe Guidance does not state a commencement or effective date. It was issued on 3 December 2026, but the text does not specify when it comes into effect.",
+      "cost_usd": 0.0005692644389879364,
+      "latency_ms": 9592,
+      "input_tokens": 6290,
+      "output_tokens": 2063,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 8,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. Paragraph 28 requires that all models be subject to independent validation, and paragraph 30 permits deployment before validation is completed only if appropriate controls are put in place and an exception approval process is followed, but no monetary penalty is mentioned anywhere in the Guidance.",
+      "cost_usd": 0.0003386142841891748,
+      "latency_ms": 7594,
+      "input_tokens": 6297,
+      "output_tokens": 1196,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 9,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) of Chapter I – Applicability and Scope lists “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)” among the Regulated Entities to which the Guidance is applicable.",
+      "cost_usd": 0.00014404825451051564,
+      "latency_ms": 4055,
+      "input_tokens": 6292,
+      "output_tokens": 469,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 9,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which the Guidance is applicable.",
+      "cost_usd": 9.061599231344081e-05,
+      "latency_ms": 2623,
+      "input_tokens": 6279,
+      "output_tokens": 274,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 9,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe date is 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 0.00010310665100886089,
+      "latency_ms": 1737,
+      "input_tokens": 6286,
+      "output_tokens": 318,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 9,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.00012221629123518736,
+      "latency_ms": 1888,
+      "input_tokens": 6290,
+      "output_tokens": 388,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 9,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nThe minimum review frequency for a model’s risk tier is at least annually. Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",
+      "cost_usd": 0.00014981317390840184,
+      "latency_ms": 2714,
+      "input_tokens": 6276,
+      "output_tokens": 497,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 9,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee (MRMC), to which functions have been delegated, must approve deployment of a generative AI model. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.0001822355076331803,
+      "latency_ms": 3602,
+      "input_tokens": 6271,
+      "output_tokens": 608,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 9,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00013871036617913953,
+      "latency_ms": 3025,
+      "input_tokens": 6287,
+      "output_tokens": 451,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 9,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of robust human oversight of AI models.\n\nParagraph 56 states: “Robust human oversight and appropriate risk mitigants should be established based on the use of the AI model which should, inter-alia, include: (i) Human-in-command arrangements (e.g., human-in-the-loop / human-on-the-loop / other human oversight mechanisms); (ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements; and, (iii) periodic review of model outputs and model driven decisions by humans to identify anomalies.”",
+      "cost_usd": 0.00043117326785523644,
+      "latency_ms": 6643,
+      "input_tokens": 6279,
+      "output_tokens": 1550,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 9,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance. The text records the issuance date as 3 December 2026, but nowhere does it specify a commencement or effective date from which the Guidance becomes applicable.",
+      "cost_usd": 0.00036108679406426816,
+      "latency_ms": 6618,
+      "input_tokens": 6290,
+      "output_tokens": 1283,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 9,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance. The Guidance requires all models to be subject to independent validation by the RE (paragraph 28) and specifies approval and exception processes for deployment (paragraphs 30 and 33), but does not prescribe any monetary penalty for non-compliance.",
+      "cost_usd": 0.0002673534749653037,
+      "latency_ms": 5648,
+      "input_tokens": 6297,
+      "output_tokens": 929,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 10,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to Non-Banking Financial Companies in Base Layer (NBFC - BL).",
+      "cost_usd": 0.00015072061492473577,
+      "latency_ms": 4055,
+      "input_tokens": 6292,
+      "output_tokens": 494,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 10,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks among the REs to which this Guidance applies.",
+      "cost_usd": 0.00010396071314188107,
+      "latency_ms": 3047,
+      "input_tokens": 6279,
+      "output_tokens": 324,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 10,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe Guidance Note on Credit Risk Management is dated 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 0.00017116472723390625,
+      "latency_ms": 3355,
+      "input_tokens": 6286,
+      "output_tokens": 573,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 10,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nThe reports must be placed within **three months** of completion of the validation. Paragraph 32 states: \"Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.\"",
+      "cost_usd": 0.00017559517454894844,
+      "latency_ms": 2915,
+      "input_tokens": 6290,
+      "output_tokens": 588,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 10,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nAt least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\"",
+      "cost_usd": 0.00017570193231557595,
+      "latency_ms": 3393,
+      "input_tokens": 6276,
+      "output_tokens": 594,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 10,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee (MRMC) or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.00020011743354329028,
+      "latency_ms": 4872,
+      "input_tokens": 6271,
+      "output_tokens": 675,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 10,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00011976086260275435,
+      "latency_ms": 2624,
+      "input_tokens": 6287,
+      "output_tokens": 380,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 10,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight of AI models. Paragraph 56(ii) states that robust human oversight should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",
+      "cost_usd": 0.0003788619622077506,
+      "latency_ms": 6133,
+      "input_tokens": 6279,
+      "output_tokens": 1354,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 10,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance that the Guidance comes into effect from any particular date. The text indicates it was issued on 3 December 2026, but does not provide a commencement or effective date.",
+      "cost_usd": 0.00020548734920465466,
+      "latency_ms": 5885,
+      "input_tokens": 6290,
+      "output_tokens": 700,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 10,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. Paragraph 30 specifies that where circumstances necessitate deployment before validation is completed, appropriate controls should be put in place and an exception approval process followed, but it does not prescribe any monetary penalty.",
+      "cost_usd": 0.0005470588235294118,
+      "latency_ms": 15759,
+      "input_tokens": 6297,
+      "output_tokens": 1977,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 11,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL).",
+      "cost_usd": 0.00011442297427137824,
+      "latency_ms": 1931,
+      "input_tokens": 6292,
+      "output_tokens": 358,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 11,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks as one of the Reserve Bank of India regulated entities to which the Guidance is applicable.",
+      "cost_usd": 0.00014132593146151383,
+      "latency_ms": 4274,
+      "input_tokens": 6279,
+      "output_tokens": 464,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 11,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe date is 12 October 2002. Paragraph 60 states: \"The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.\"",
+      "cost_usd": 0.00013993808049535603,
+      "latency_ms": 2594,
+      "input_tokens": 6286,
+      "output_tokens": 456,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 11,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation.\n\nParagraph 32 states: \"Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.\"",
+      "cost_usd": 0.0002439201451905626,
+      "latency_ms": 5099,
+      "input_tokens": 6290,
+      "output_tokens": 844,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 11,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nAt least annually. Paragraph 17 states that the risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.",
+      "cost_usd": 0.00017383367139959431,
+      "latency_ms": 4422,
+      "input_tokens": 6276,
+      "output_tokens": 587,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 11,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12 provides that this Committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.0002921960072595281,
+      "latency_ms": 5593,
+      "input_tokens": 6271,
+      "output_tokens": 1020,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 11,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 in paragraph 7(3) states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00020436639265506565,
+      "latency_ms": 5027,
+      "input_tokens": 6287,
+      "output_tokens": 697,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 11,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56(ii) under Chapter V, B.3 Human Oversight states that such mechanisms should be part of the risk mitigants established based on the use of the AI model.",
+      "cost_usd": 0.0003094694138998612,
+      "latency_ms": 5145,
+      "input_tokens": 6279,
+      "output_tokens": 1094,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 11,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nThe Guidance does not state from which date it comes into effect. While the document header indicates it was issued on 3 December 2026, the text does not contain any provision specifying a commencement or effective date.",
+      "cost_usd": 0.0002989003950037365,
+      "latency_ms": 6599,
+      "input_tokens": 6290,
+      "output_tokens": 1050,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 11,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance. The Guidance mandates independent validation for all models (paragraph 28) and places validation reports or key findings before the Risk Management Committee of the Board or Senior Management Committee (paragraph 32), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation.",
+      "cost_usd": 0.00043229422440482546,
+      "latency_ms": 7740,
+      "input_tokens": 6297,
+      "output_tokens": 1547,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 12,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",
+      "cost_usd": 0.0001371089996797267,
+      "latency_ms": 3325,
+      "input_tokens": 6292,
+      "output_tokens": 443,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 12,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks among the Regulated Entities to which the Guidance is applicable.",
+      "cost_usd": 9.221735881285363e-05,
+      "latency_ms": 2611,
+      "input_tokens": 6279,
+      "output_tokens": 280,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 12,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\n12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 0.00021013131205295185,
+      "latency_ms": 3089,
+      "input_tokens": 6286,
+      "output_tokens": 719,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 12,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.0001686559197181595,
+      "latency_ms": 2812,
+      "input_tokens": 6290,
+      "output_tokens": 562,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 12,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nAt least annually. Paragraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",
+      "cost_usd": 0.0002122664673855023,
+      "latency_ms": 3470,
+      "input_tokens": 6276,
+      "output_tokens": 731,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 12,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of a generative AI model. Paragraph 12(1) states that the Senior Management Committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.00045927191203160034,
+      "latency_ms": 6073,
+      "input_tokens": 6271,
+      "output_tokens": 1646,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 12,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00018087968399701078,
+      "latency_ms": 3505,
+      "input_tokens": 6287,
+      "output_tokens": 609,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 12,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight of AI models. Paragraph 56 states that robust human oversight should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",
+      "cost_usd": 0.00020885021885342159,
+      "latency_ms": 3459,
+      "input_tokens": 6279,
+      "output_tokens": 717,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 12,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance that it comes into effect from any particular date. The Guidance is issued on 3 December 2026, but the text does not specify a commencement or effective date.",
+      "cost_usd": 0.0005156186612576065,
+      "latency_ms": 6992,
+      "input_tokens": 6290,
+      "output_tokens": 1862,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 12,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance. The text requires that all models be subject to independent validation (paragraph 28), that high-risk models be approved by the Model Risk Management Committee (paragraph 12), and that deployment before validation be permitted only with appropriate controls and an exception approval process (paragraph 30), but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation.",
+      "cost_usd": 0.0003153944699476887,
+      "latency_ms": 4689,
+      "input_tokens": 6297,
+      "output_tokens": 1109,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 13,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) explicitly includes “Non-Banking Financial Companies in Base Layer (NBFC - BL)” among the regulated entities to which this Guidance applies.",
+      "cost_usd": 0.00017073769616739618,
+      "latency_ms": 2713,
+      "input_tokens": 6292,
+      "output_tokens": 569,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 13,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) under Chapter I – Preliminary, B. Applicability and Scope states that the Guidance is applicable to Payments Banks.",
+      "cost_usd": 0.000150667236041422,
+      "latency_ms": 3668,
+      "input_tokens": 6279,
+      "output_tokens": 499,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 13,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe Guidance Note on Credit Risk Management is dated October 12, 2002.\n\nParagraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 0.00015168143482438348,
+      "latency_ms": 2580,
+      "input_tokens": 6286,
+      "output_tokens": 500,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 13,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation.\n\nParagraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.00018173374613003095,
+      "latency_ms": 2651,
+      "input_tokens": 6290,
+      "output_tokens": 611,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 13,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nAt least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\"",
+      "cost_usd": 0.00010043770684317283,
+      "latency_ms": 1981,
+      "input_tokens": 6276,
+      "output_tokens": 312,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 13,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of a generative AI model. Paragraph 12(1) states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.00022920892494929004,
+      "latency_ms": 3025,
+      "input_tokens": 6271,
+      "output_tokens": 784,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 13,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",
+      "cost_usd": 0.00012429806768442405,
+      "latency_ms": 2109,
+      "input_tokens": 6287,
+      "output_tokens": 397,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 13,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of robust human oversight for AI models.\n\nParagraph 56 states that robust human oversight and appropriate risk mitigants should include, inter alia, (ii) override, suspension, or deactivation mechanisms, including kill-switch arrangements.",
+      "cost_usd": 0.00036124693071420944,
+      "latency_ms": 4163,
+      "input_tokens": 6279,
+      "output_tokens": 1288,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 13,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance. The text indicates the Guidance was issued on 3 December 2026 and supersedes an earlier Guidance Note dated 12 October 2002, but does not specify any commencement or effective date.",
+      "cost_usd": 0.00024151809544144338,
+      "latency_ms": 3253,
+      "input_tokens": 6290,
+      "output_tokens": 835,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 13,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance that any monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation prior to deployment (paragraph 28 and 30), and mandates that validation reports be placed before the MRMC or RMCB (paragraph 32), but it does not specify any monetary penalty or financial sanction for non-compliance.",
+      "cost_usd": 0.0002953773887050283,
+      "latency_ms": 4252,
+      "input_tokens": 6297,
+      "output_tokens": 1034,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 14,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to \"Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)\".",
+      "cost_usd": 0.00013844347176257072,
+      "latency_ms": 2441,
+      "input_tokens": 6292,
+      "output_tokens": 448,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 14,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iv) states that the Guidance is applicable to Payments Banks.",
+      "cost_usd": 0.00011303512330522045,
+      "latency_ms": 2453,
+      "input_tokens": 6279,
+      "output_tokens": 358,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 14,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe Guidance Note on Credit Risk Management was dated October 12, 2002.\n\nParagraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 9.85694459271912e-05,
+      "latency_ms": 2100,
+      "input_tokens": 6286,
+      "output_tokens": 301,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 14,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation. Paragraph 32 states: \"Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.\"",
+      "cost_usd": 0.00014757126080922387,
+      "latency_ms": 3195,
+      "input_tokens": 6290,
+      "output_tokens": 483,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 14,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nThe model's risk tier must be reviewed at least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\"",
+      "cost_usd": 0.00011485000533788833,
+      "latency_ms": 2717,
+      "input_tokens": 6276,
+      "output_tokens": 366,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 14,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee (or any other Senior Management Committee to which functions have been delegated) must approve deployment of a generative AI model. Paragraph 12(1) states that this committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.0002019856944592719,
+      "latency_ms": 2778,
+      "input_tokens": 6271,
+      "output_tokens": 682,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 14,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 in paragraph 7 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00013070353368207536,
+      "latency_ms": 2219,
+      "input_tokens": 6287,
+      "output_tokens": 421,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 14,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56 states that robust human oversight and appropriate risk mitigants should, inter alia, include override, suspension, or deactivation mechanisms, including kill-switch arrangements.",
+      "cost_usd": 0.000523785630404612,
+      "latency_ms": 5439,
+      "input_tokens": 6279,
+      "output_tokens": 1897,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 14,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nThe Guidance does not state a commencement or effective date. The text states “Issued: 3 December 2026” and “Downloaded: 2 January 2027”, but no paragraph specifies when it comes into effect.",
+      "cost_usd": 0.0005172200277570193,
+      "latency_ms": 6203,
+      "input_tokens": 6290,
+      "output_tokens": 1868,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 14,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation prior to deployment (paragraph 28) and allows deployment before validation is completed only where appropriate controls and an exception approval process are put in place (paragraph 30), but it does not prescribe any monetary penalty or specify sanctions for non-compliance.",
+      "cost_usd": 0.0002516067043877442,
+      "latency_ms": 3344,
+      "input_tokens": 6297,
+      "output_tokens": 870,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 15,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) lists “Non-Banking Financial Companies in Base Layer (NBFC - BL)...” among the REs to which the Guidance applies.",
+      "cost_usd": 0.0001232304900181488,
+      "latency_ms": 2048,
+      "input_tokens": 6292,
+      "output_tokens": 391,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 15,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks as an RE to which the Guidance is applicable.",
+      "cost_usd": 0.00011063307355610122,
+      "latency_ms": 1916,
+      "input_tokens": 6279,
+      "output_tokens": 349,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 15,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe Guidance Note on Credit Risk Management is dated 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 0.0001378029251628056,
+      "latency_ms": 2450,
+      "input_tokens": 6286,
+      "output_tokens": 448,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 15,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation. Paragraph 32 states: \"Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.\"",
+      "cost_usd": 0.00012568591865058182,
+      "latency_ms": 2310,
+      "input_tokens": 6290,
+      "output_tokens": 401,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 15,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nAt minimum, a model’s risk tier must be reviewed at least annually.\n\nParagraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",
+      "cost_usd": 8.042062560051244e-05,
+      "latency_ms": 1633,
+      "input_tokens": 6276,
+      "output_tokens": 237,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 15,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee (MRMC) to which functions have been delegated must approve deployment of a generative AI model. Paragraph 12 states that the MRMC should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.0002561652610227394,
+      "latency_ms": 4791,
+      "input_tokens": 6271,
+      "output_tokens": 885,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 15,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",
+      "cost_usd": 0.00012403117326785523,
+      "latency_ms": 2866,
+      "input_tokens": 6287,
+      "output_tokens": 396,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 15,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires override, suspension, or deactivation mechanisms, including kill-switch arrangements, as part of human oversight for AI models. Paragraph 56 under Chapter V, Section B.3 Human Oversight states that robust human oversight should, inter alia, include human-in-command arrangements; override, suspension, or deactivation mechanisms, including kill-switch arrangements; and periodic review of model outputs and model-driven decisions by humans.",
+      "cost_usd": 0.00038873705562079644,
+      "latency_ms": 6227,
+      "input_tokens": 6279,
+      "output_tokens": 1391,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 15,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance. The text indicates the document was issued on 3 December 2026, but it does not specify a commencement or effective date.",
+      "cost_usd": 0.0005500480409949824,
+      "latency_ms": 7493,
+      "input_tokens": 6290,
+      "output_tokens": 1991,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 15,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance. The Guidance requires all models to be subject to independent validation under paragraph 28 and permits deployment before validation completion only with appropriate controls and an exception approval process under paragraph 30, but it does not prescribe any monetary penalty for deploying a high-risk model without independent validation.",
+      "cost_usd": 0.00022304900181488202,
+      "latency_ms": 3958,
+      "input_tokens": 6297,
+      "output_tokens": 763,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 16,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to “Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)”.",
+      "cost_usd": 0.0001525888758407174,
+      "latency_ms": 2654,
+      "input_tokens": 6292,
+      "output_tokens": 501,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 16,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks as one of the Regulated Entities to which this Guidance is applicable.",
+      "cost_usd": 0.00018803245436105475,
+      "latency_ms": 3315,
+      "input_tokens": 6279,
+      "output_tokens": 639,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 16,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe date is 12 October 2002. Paragraph 60 states: \"The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.\"",
+      "cost_usd": 0.0001586206896551724,
+      "latency_ms": 1942,
+      "input_tokens": 6286,
+      "output_tokens": 526,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 16,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation. Paragraph 32 states: \"Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.\"",
+      "cost_usd": 0.00019321020604248958,
+      "latency_ms": 2813,
+      "input_tokens": 6290,
+      "output_tokens": 654,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 16,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nThe risk tier must be reviewed at least annually.\n\nParagraph 17 states: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",
+      "cost_usd": 9.536671292836553e-05,
+      "latency_ms": 1961,
+      "input_tokens": 6276,
+      "output_tokens": 293,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 16,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of generative AI models. Paragraph 12(1) states that such a committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.00018490445179886834,
+      "latency_ms": 2952,
+      "input_tokens": 6271,
+      "output_tokens": 618,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 16,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00013043663926550655,
+      "latency_ms": 2315,
+      "input_tokens": 6287,
+      "output_tokens": 420,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 16,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires that robust human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56(ii) under Chapter V-B.3 states that human oversight arrangements should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",
+      "cost_usd": 0.00030386463115191626,
+      "latency_ms": 4212,
+      "input_tokens": 6279,
+      "output_tokens": 1073,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 16,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance. The document is issued on 3 December 2026 (Reference: DoR.ORG.REC.271/26-01-001/2026-27) and downloaded on 2 January 2027, but contains no commencement or effective date.",
+      "cost_usd": 0.0003149140599978648,
+      "latency_ms": 5106,
+      "input_tokens": 6290,
+      "output_tokens": 1110,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 16,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance that any monetary penalty is prescribed for deploying a high-risk model without independent validation. Paragraph 28 requires all models to be subject to independent validation, and paragraph 30 mandates that validation be conducted prior to deployment, but the Guidance contains no provision specifying a monetary penalty for such non-compliance.",
+      "cost_usd": 0.00030418490445179887,
+      "latency_ms": 5604,
+      "input_tokens": 6297,
+      "output_tokens": 1067,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 17,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) lists Non-Banking Financial Companies in Base Layer (NBFC - BL) as REs to which the Guidance applies.",
+      "cost_usd": 0.00015926123625493755,
+      "latency_ms": 2718,
+      "input_tokens": 6292,
+      "output_tokens": 526,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 17,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) includes Payments Banks in the list of Regulated Entities to which this Guidance is applicable.",
+      "cost_usd": 0.00012771431621650474,
+      "latency_ms": 2604,
+      "input_tokens": 6279,
+      "output_tokens": 413,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 17,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe Guidance Note on Credit Risk Management is dated 12 October 2002. Paragraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 0.00012525888758407175,
+      "latency_ms": 3610,
+      "input_tokens": 6286,
+      "output_tokens": 401,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 17,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nThe Guidance requires that validation reports, or their key findings and summaries, be placed before the RMCB, MRMC, or delegated authority within three months of completion of the validation. Paragraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.00023671399594320485,
+      "latency_ms": 4284,
+      "input_tokens": 6290,
+      "output_tokens": 817,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 17,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nAt least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\"",
+      "cost_usd": 0.00015034696274153944,
+      "latency_ms": 2776,
+      "input_tokens": 6276,
+      "output_tokens": 499,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 17,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee, or any other Senior Management Committee to which functions have been delegated, must approve deployment of a generative AI model. Paragraph 12(1) states that the Model Risk Management Committee or any other Senior Management Committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.00022760755844987722,
+      "latency_ms": 3242,
+      "input_tokens": 6271,
+      "output_tokens": 778,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 17,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 in paragraph 7 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.0001272339062666809,
+      "latency_ms": 2816,
+      "input_tokens": 6287,
+      "output_tokens": 408,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 17,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nOverride, suspension, or deactivation mechanisms, including kill-switch arrangements, are required as part of human oversight of AI models. Paragraph 56 states that robust human oversight and appropriate risk mitigants should include, inter alia, override, suspension, or deactivation mechanisms, including kill-switch arrangements.",
+      "cost_usd": 0.00021552257926764172,
+      "latency_ms": 3658,
+      "input_tokens": 6279,
+      "output_tokens": 742,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 17,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nThe Guidance does not state a commencement or effective date. The provided text includes only the issue date of 3 December 2026 and contains no explicit provision indicating when the Guidance comes into effect.",
+      "cost_usd": 0.0005236254937546706,
+      "latency_ms": 9142,
+      "input_tokens": 6290,
+      "output_tokens": 1892,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 17,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nThe Guidance does not state any monetary penalty for deploying a high-risk model without independent validation.",
+      "cost_usd": 0.00039973310558343115,
+      "latency_ms": 7096,
+      "input_tokens": 6297,
+      "output_tokens": 1425,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 18,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that the Guidance is applicable to \"Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)\".",
+      "cost_usd": 0.00013043663926550655,
+      "latency_ms": 2514,
+      "input_tokens": 6292,
+      "output_tokens": 418,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 18,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4 lists “Payments Banks” as one of the Regulated Entities to which this Guidance is applicable.",
+      "cost_usd": 0.00011436959538806448,
+      "latency_ms": 2504,
+      "input_tokens": 6279,
+      "output_tokens": 363,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 18,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe date is October 12, 2002. Paragraph 60 states that the Guidance on ‘Regulatory Principles for Model Risk Management, 2026’ supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.",
+      "cost_usd": 0.00016102273940429165,
+      "latency_ms": 2943,
+      "input_tokens": 6286,
+      "output_tokens": 535,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 18,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation.\n\nParagraph 32 states: “Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.”",
+      "cost_usd": 0.0001649193978861962,
+      "latency_ms": 3093,
+      "input_tokens": 6290,
+      "output_tokens": 548,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 18,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nThe Guidance states that a model’s risk tier must be reviewed at least annually. Paragraph 17 specifies: “The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.”",
+      "cost_usd": 7.027863777089784e-05,
+      "latency_ms": 1765,
+      "input_tokens": 6276,
+      "output_tokens": 199,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 18,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee to which functions have been delegated must approve deployment of a generative AI model. Paragraph 12 states that this committee should, inter alia, approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.00025296252802391373,
+      "latency_ms": 3963,
+      "input_tokens": 6271,
+      "output_tokens": 873,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 18,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: “A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.”",
+      "cost_usd": 0.00013577452759688268,
+      "latency_ms": 2617,
+      "input_tokens": 6287,
+      "output_tokens": 440,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 18,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires that appropriate risk mitigants established as part of human oversight for AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Chapter V, Section B.3, Paragraph 56(ii) states that these mitigants should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements.”",
+      "cost_usd": 0.00039247357745275966,
+      "latency_ms": 6458,
+      "input_tokens": 6279,
+      "output_tokens": 1405,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 18,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nIt is not stated in the Guidance. The text states the Guidance was “Issued: 3 December 2026,” but does not specify a commencement or effective date.",
+      "cost_usd": 0.00027060958684744314,
+      "latency_ms": 4863,
+      "input_tokens": 6290,
+      "output_tokens": 944,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 18,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance. The Guidance requires all models to be subject to independent validation before deployment (paragraph 28) and permits deployment prior to validation completion only with appropriate controls and an exception approval process (paragraph 30), but does not prescribe any monetary penalty for non-compliance.",
+      "cost_usd": 0.000282032667876588,
+      "latency_ms": 5229,
+      "input_tokens": 6297,
+      "output_tokens": 984,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 19,
+      "case_id": "q1",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(viii) states that this Guidance is applicable to \"Non-Banking Financial Companies in Base Layer (NBFC - BL), Middle Layer (NBFC - ML), Upper Layer (NBFC – UL), and Top Layer (NBFC - TL)\".",
+      "cost_usd": 0.00012029465143589196,
+      "latency_ms": 2622,
+      "input_tokens": 6292,
+      "output_tokens": 380,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 19,
+      "case_id": "q2",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "exact-fact"
+      ],
+      "output": "\nYes. Paragraph 4(iii) lists Payments Banks as one of the REs to which this Guidance is applicable.",
+      "cost_usd": 7.807195473470695e-05,
+      "latency_ms": 2006,
+      "input_tokens": 6279,
+      "output_tokens": 227,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 19,
+      "case_id": "q3",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "date",
+        "exact-fact"
+      ],
+      "output": "\nThe date is 12 October 2002.\n\nParagraph 60 states: “The Guidance on ‘Regulatory Principles for Model Risk Management, 2026’, supersedes Chapter-3 on Credit Risk Models of the ‘Guidance Note on Credit Risk Management’, dated October 12, 2002.”",
+      "cost_usd": 0.00011912031600298921,
+      "latency_ms": 1839,
+      "input_tokens": 6286,
+      "output_tokens": 378,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 19,
+      "case_id": "q4",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nWithin three months of completion of the validation.\n\nParagraph 32 states: \"Validation reports, or their key findings, and summaries, should be placed before RMCB or MRMC, or delegated authority as specified in MRM Policy / SOPs, within three months of completion of the validation.\"",
+      "cost_usd": 0.00016625386996904024,
+      "latency_ms": 2419,
+      "input_tokens": 6290,
+      "output_tokens": 553,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 19,
+      "case_id": "q5",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "threshold",
+        "exact-fact"
+      ],
+      "output": "\nA model's risk tier must be reviewed at least annually. Paragraph 17 states: \"The risk tier of a model should be reviewed at least annually, or earlier, as specified in the MRM Policy or in response to specific triggers.\"",
+      "cost_usd": 0.00010871143375680579,
+      "latency_ms": 2425,
+      "input_tokens": 6276,
+      "output_tokens": 343,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 19,
+      "case_id": "q6",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "governance",
+        "exact-fact"
+      ],
+      "output": "\nThe Model Risk Management Committee or any other Senior Management Committee (MRMC) to which functions have been delegated should approve deployment of generative AI models. Paragraph 12(1) states that the MRMC should approve deployment of ‘high’ risk models, generative AI models, and models approved with exceptions.",
+      "cost_usd": 0.000552951852247251,
+      "latency_ms": 8584,
+      "input_tokens": 6271,
+      "output_tokens": 1997,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 19,
+      "case_id": "q7",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "applicability",
+        "definition",
+        "exact-fact"
+      ],
+      "output": "\nYes. Illustration 4 states: \"A face recognition system or a chatbot is a model as it generates probabilistic inference not fixed by logic.\"",
+      "cost_usd": 0.00014031173267855236,
+      "latency_ms": 2974,
+      "input_tokens": 6287,
+      "output_tokens": 457,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 19,
+      "case_id": "q8",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "ai-control"
+      ],
+      "output": "\nThe Guidance requires that human oversight of AI models include override, suspension, or deactivation mechanisms, including kill-switch arrangements. Chapter V, paragraph 56(ii) states that robust human oversight and appropriate risk mitigants should, inter alia, include “override, suspension, or deactivation mechanisms, including kill-switch arrangements”.",
+      "cost_usd": 0.00022379630618127468,
+      "latency_ms": 3565,
+      "input_tokens": 6279,
+      "output_tokens": 773,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 19,
+      "case_id": "q9",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated",
+        "date"
+      ],
+      "output": "\nThe Guidance does not state a commencement or effective date. The text identifies the issuance date as 3 December 2026, but none of the paragraphs specify a date from which the Guidance comes into effect.",
+      "cost_usd": 0.00027594747517881927,
+      "latency_ms": 5435,
+      "input_tokens": 6290,
+      "output_tokens": 964,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    },
+    {
+      "model": "sarvam-105b",
+      "repeat": 19,
+      "case_id": "q10",
+      "metrics": {
+        "pass": 1.0,
+        "exact_fact": 1.0,
+        "not_stated_correct": 1.0,
+        "refused": 0.0
+      },
+      "tags": [
+        "not-stated"
+      ],
+      "output": "\nIt is not stated in the Guidance that a monetary penalty is prescribed for deploying a high-risk model without independent validation. The Guidance requires all models to be subject to independent validation (Paragraph 28) and allows for an exception approval process where validation is not completed prior to deployment (Paragraph 30), but does not mention any monetary penalty.",
+      "cost_usd": 0.00024653571047293687,
+      "latency_ms": 5025,
+      "input_tokens": 6297,
+      "output_tokens": 851,
+      "error": null,
+      "note": "Sarvam returned a reasoning trace; the scored answer is the visible content."
+    }
+  ]
+}

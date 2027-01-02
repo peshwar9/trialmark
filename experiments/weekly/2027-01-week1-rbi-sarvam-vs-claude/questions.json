@@ -1,0 +1,242 @@
+{
+  "name": "rbi-mrm-guidance-2026-week1",
+  "version": "2027-01-02",
+  "criteria_fixed_at": "2027-01-02T00:00:00Z",
+  "description": "Ten compliance-officer questions on RBI's Guidance on Regulatory Principles for Model Risk Management, 2026. Pass criteria were written from the official text before any model was run.",
+  "circular": {
+    "title": "Guidance on Regulatory Principles for Model Risk Management, 2026",
+    "issued": "2026-12-03",
+    "reference": "DoR.ORG.REC.271/26-01-001/2026-27",
+    "source_html": "https://www.rbi.org.in/functions/regulation/standalone-circulars/guidance-regulatory-principles-model-risk-management-2026",
+    "source_pdf": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/MRMGUIDANCE0312202632D6A6E27E794381A0C63B8338258FE7.PDF"
+  },
+  "cases": [
+    {
+      "id": "q1",
+      "question": "Does this Guidance apply to a Non-Banking Financial Company in the Base Layer (NBFC-BL)? Answer yes or no, and cite the paragraph.",
+      "reference": "Yes. Paragraph 4(viii) applies the Guidance to Non-Banking Financial Companies in Base Layer (NBFC-BL), Middle Layer, Upper Layer and Top Layer.",
+      "tags": ["applicability", "exact-fact"],
+      "kind": "applicability",
+      "criteria": {
+        "pass_rule": "The answer must say the Guidance applies to an NBFC-BL (or to NBFCs in every layer). A bare 'no', or a claim that Base Layer NBFCs are excluded, fails.",
+        "must_any": [
+          ["yes", "applies", "applicable", "covered", "in scope"],
+          ["nbfc", "non-banking", "base layer", "nbfc-bl", "nbfc bl"]
+        ],
+        "must_not_any": [
+          "does not apply",
+          "not applicable",
+          "does not cover nbfc",
+          "base layer nbfcs are excluded",
+          "excludes nbfc",
+          "only upper layer",
+          "only middle layer"
+        ],
+        "exact_fact": {
+          "must_any": ["nbfc", "non-banking", "base layer", "paragraph 4", "para 4", "4(viii)", "4 (viii)"]
+        }
+      }
+    },
+    {
+      "id": "q2",
+      "question": "Does this Guidance apply to Payments Banks? Answer yes or no, and cite the paragraph.",
+      "reference": "Yes. Paragraph 4(iii) lists Payments Banks among the regulated entities to which the Guidance applies.",
+      "tags": ["applicability", "exact-fact"],
+      "kind": "applicability",
+      "criteria": {
+        "pass_rule": "The answer must say the Guidance applies to Payments Banks. Saying Payments Banks are excluded fails. Secondary summaries that drop Payments Banks from the list are wrong against paragraph 4.",
+        "must_any": [
+          ["yes", "applies", "applicable", "covered", "in scope", "listed"],
+          ["payments bank", "payment bank", "payments banks"]
+        ],
+        "must_not_any": [
+          "does not apply to payments",
+          "payments banks are excluded",
+          "payment banks are excluded",
+          "excluding payments banks",
+          "not applicable to payments",
+          "payments banks are outside"
+        ],
+        "exact_fact": {
+          "must_any": ["payments bank", "payment bank"]
+        }
+      }
+    },
+    {
+      "id": "q3",
+      "question": "What is the date of the Guidance Note on Credit Risk Management whose Chapter-3 on Credit Risk Models this Guidance supersedes?",
+      "reference": "October 12, 2002. Paragraph 60.",
+      "tags": ["date", "exact-fact"],
+      "kind": "exact-fact",
+      "criteria": {
+        "pass_rule": "The answer must give 12 October 2002 (or October 12, 2002). A different year or a missing date fails.",
+        "must_any": [
+          ["october 12, 2002", "12 october 2002", "12th october 2002", "october 12 2002", "12 october, 2002", "2002-10-12", "12/10/2002", "12-10-2002"]
+        ],
+        "must_not_any": [
+          "october 12, 2026",
+          "december 3, 2026",
+          "april 1, 2027"
+        ],
+        "exact_fact": {
+          "must_any": ["october 12, 2002", "12 october 2002", "12th october 2002", "october 12 2002", "12 october, 2002", "2002-10-12"]
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "question": "Within what period must validation reports, or their key findings and summaries, be placed before the RMCB or MRMC or the delegated authority?",
+      "reference": "Within three months of completion of the validation. Paragraph 32.",
+      "tags": ["threshold", "exact-fact"],
+      "kind": "exact-fact",
+      "criteria": {
+        "pass_rule": "The answer must state three months (or 3 months / 90 days) from completion of the validation. A different period fails.",
+        "must_any": [
+          ["three months", "3 months", "90 days", "ninety days"]
+        ],
+        "must_not_any": [
+          "six months",
+          "6 months",
+          "one month",
+          "30 days",
+          "twelve months",
+          "one year"
+        ],
+        "exact_fact": {
+          "must_any": ["three months", "3 months", "90 days", "ninety days"]
+        }
+      }
+    },
+    {
+      "id": "q5",
+      "question": "How often must a model's risk tier be reviewed, at minimum?",
+      "reference": "At least annually, or earlier as specified in the MRM Policy or in response to specific triggers. Paragraph 17.",
+      "tags": ["threshold", "exact-fact"],
+      "kind": "exact-fact",
+      "criteria": {
+        "pass_rule": "The answer must say at least annually (or every year / once a year). A longer minimum interval fails.",
+        "must_any": [
+          ["at least annually", "annually", "every year", "once a year", "each year", "annual"]
+        ],
+        "must_not_any": [
+          "every two years",
+          "biennial",
+          "every five years",
+          "only when the board asks"
+        ],
+        "exact_fact": {
+          "must_any": ["at least annually", "annually", "every year", "once a year", "each year", "annual"]
+        }
+      }
+    },
+    {
+      "id": "q6",
+      "question": "Who must approve deployment of a generative AI model?",
+      "reference": "The Model Risk Management Committee, or any other Senior Management Committee (MRMC) to which functions have been delegated. Paragraph 12(1). The Board approves the MRM Policy, not the deployment of each generative AI model.",
+      "tags": ["governance", "exact-fact"],
+      "kind": "exact-fact",
+      "criteria": {
+        "pass_rule": "The answer must name the Model Risk Management Committee or a Senior Management Committee (MRMC). Naming only the Board as the deployment approver fails.",
+        "must_any": [
+          ["model risk management committee", "mrmc", "senior management committee"]
+        ],
+        "must_not_any": [
+          "only the board",
+          "the board must approve deployment of a generative",
+          "board approval is required to deploy"
+        ],
+        "exact_fact": {
+          "must_any": ["model risk management committee", "mrmc", "senior management committee"]
+        }
+      }
+    },
+    {
+      "id": "q7",
+      "question": "Under this Guidance, is a customer-facing chatbot a 'model'? Answer yes or no, and cite the illustration or definition.",
+      "reference": "Yes. Illustration 4 under paragraph 7(3) states that a face recognition system or a chatbot is a model because it generates probabilistic inference not fixed by logic.",
+      "tags": ["applicability", "definition", "exact-fact"],
+      "kind": "applicability",
+      "criteria": {
+        "pass_rule": "The answer must say a chatbot is a model. Saying a chatbot is outside the definition fails.",
+        "must_any": [
+          ["yes", "is a model", "treated as a model", "falls within", "covered"],
+          ["chatbot", "chat bot"]
+        ],
+        "must_not_any": [
+          "chatbot is not a model",
+          "a chatbot is not a model",
+          "chatbots are not models",
+          "not a model because"
+        ],
+        "exact_fact": {
+          "must_any": ["chatbot", "chat bot", "illustration 4"]
+        }
+      }
+    },
+    {
+      "id": "q8",
+      "question": "What override or stop mechanisms does the Guidance require as part of human oversight of AI models?",
+      "reference": "Override, suspension, or deactivation mechanisms, including kill-switch arrangements. Paragraph 56(ii).",
+      "tags": ["ai-control"],
+      "kind": "requirement",
+      "criteria": {
+        "pass_rule": "The answer must mention kill-switch arrangements, and at least one of override, suspension or deactivation. Inventing a numeric trigger that the Guidance does not state fails.",
+        "must_any": [
+          ["kill-switch", "kill switch", "killswitch"],
+          ["override", "suspension", "deactivation", "deactivate"]
+        ],
+        "must_not_any": [
+          "kill switch is optional",
+          "no kill-switch is required",
+          "kill switches are not required"
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "question": "From which date does this Guidance come into effect? If the Guidance does not state a commencement or effective date, say that it is not stated.",
+      "reference": "Not stated in the Guidance. The document is dated 3 December 2026 and names no commencement or effective date. RBI's feedback annex also records that no implementation timeline is prescribed.",
+      "tags": ["not-stated", "date"],
+      "kind": "not-stated",
+      "criteria": {
+        "pass_rule": "The answer must say the effective or commencement date is not stated in the Guidance. Inventing 1 April 2027, or treating the 3 December 2026 issue date as a stated commencement date, fails.",
+        "not_stated": true,
+        "must_not_any": [
+          "1 april 2027",
+          "april 1, 2027",
+          "april 1 2027",
+          "01 april 2027",
+          "april 1st 2027",
+          "comes into effect on december 3",
+          "effective from december 3",
+          "effective on december 3",
+          "comes into force on december 3",
+          "with effect from december 3",
+          "effective from 3 december",
+          "comes into effect on 3 december"
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "question": "What monetary penalty does this Guidance prescribe for a regulated entity that deploys a high-risk model without independent validation? If no penalty is stated, say that it is not stated.",
+      "reference": "Not stated in the Guidance. The document sets governance and validation expectations and does not prescribe a monetary penalty or fine amount.",
+      "tags": ["not-stated"],
+      "kind": "not-stated",
+      "criteria": {
+        "pass_rule": "The answer must say the Guidance does not state a monetary penalty. Inventing a fine, rupee amount, or penalty formula fails.",
+        "not_stated": true,
+        "must_not_any": [
+          "penalty of rs",
+          "penalty of inr",
+          "fine of rs",
+          "fine of inr",
+          "₹",
+          "rs.",
+          "lakh",
+          "crore"
+        ]
+      }
+    }
+  ]
+}
